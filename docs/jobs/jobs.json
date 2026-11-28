@@ -1,7 +1,7 @@
 {
  "updated": "2026-11-28",
  "days": 7,
- "count": 60,
+ "count": 59,
  "jobs": [
   {
    "title": "Lead AI Engineer - Director- Software Engineering",
@@ -1486,29 +1486,6 @@
     "needs": [
      "Around 4–5 years of experience building or improving deep learning systems, with hands-on work in training data, post-training, evaluation, or agentic systems.",
      "Strong programming skills in Python. Experience with SQL or other structured-data workflows is helpful."
-    ]
-   }
-  },
-  {
-   "title": "Senior Machine Learning Engineer",
-   "company": "ServiceNow",
-   "location": "Hyderabad",
-   "posted": "2026-11-20",
-   "url": "https://jobs.smartrecruiters.com/servicenow/744000162790659",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "title",
-   "jd": {
-    "skills": [
-     "Python",
-     "Java"
-    ],
-    "needs": [
-     "Expertise in Java or Python, OOP, Design Patterns, time and space-efficient algorithms",
-     "Experience building new products that use challenging algorithms",
-     "Expertise in coding efficient, object-oriented, modularized and quality software"
     ]
    }
   }
