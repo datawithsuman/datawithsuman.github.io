@@ -1,9 +1,18 @@
 {
- "updated": "2026-11-28T15:30+00:00",
+ "updated": "2026-11-28T23:40+00:00",
  "days": 7,
- "count": 36,
+ "count": 37,
  "sources": 16,
  "items": [
+  {
+   "src": "Simon Willison",
+   "ab": "SW",
+   "at": "2026-11-28T17:45+00:00",
+   "topic": "agents",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "sum": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors."
+  },
   {
    "src": "LangChain",
    "ab": "LC",
