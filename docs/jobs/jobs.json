@@ -1,7 +1,7 @@
 {
  "updated": "2026-11-29",
  "days": 7,
- "count": 57,
+ "count": 55,
  "jobs": [
   {
    "title": "Lead AI Engineer - Director- Software Engineering",
@@ -557,32 +557,6 @@
    }
   },
   {
-   "title": "Senior Applied Scientist",
-   "company": "Microsoft",
-   "location": "Bengaluru",
-   "posted": "2026-11-25",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978488",
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "Deep learning",
-     "Causal inference",
-     "Reinforcement learning",
-     "Python",
-     "PyTorch"
-    ],
-    "needs": [
-     "Bachelor's Degree in Statistics, Econometrics, Computer Science, Electrical or Computer Engineering, or related field AND 8+ years related experience (e.g., statistics…",
-     "OR Master's Degree in Statistics, Econometrics, Computer Science, Electrical or Computer Engineering, or related field AND 6+ years related experience (e.g., statistics…"
-    ]
-   }
-  },
-  {
    "title": "Sr Data Scientist",
    "company": "GE Vernova",
    "location": "Bengaluru",
@@ -1006,12 +980,12 @@
    "location": "Bengaluru",
    "posted": "2026-11-24",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557078622",
-   "jd": {},
    "exp": [
     8,
     null
    ],
-   "exp_from": "title"
+   "exp_from": "title",
+   "jd": {}
   },
   {
    "title": "Research Engineer - Power Systems",
@@ -1325,33 +1299,6 @@
      "7 years of relevant experience in AI and data science",
      "Master's degree or PhD in a quantitative discipline",
      "Hands-on experience with agentic engineering, including agentic coding tools, specification-driven or evaluation-driven development, or multi-agent orchestration"
-    ]
-   }
-  },
-  {
-   "title": "Senior Applied Scientist (Machine Learning)",
-   "company": "Expedia",
-   "location": "Bengaluru",
-   "posted": "2026-11-23",
-   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Senior-Applied-Scientist--Machine-Learning-_R-111151-1",
-   "exp": [
-    6,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Time series",
-     "MLOps",
-     "A/B testing",
-     "Causal inference",
-     "Python",
-     "SQL"
-    ],
-    "needs": [
-     "You have a master's degree or Ph.D. in Computer Science, Statistics, Mathematics, Economics, Engineering, or a related technical field; or equivalent related…",
-     "You have 6+ years (with a master's degree) or 4+ years (with a Ph.D.) of industry experience applying machine learning to solve real-world problems.",
-     "You have hands-on fluency in Python and its data science ecosystem (e.g., PySpark, scikit-learn, pandas), and SQL."
     ]
    }
   },
