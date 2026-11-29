@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-28T23:40+00:00",
+ "updated": "2026-11-29T07:26+00:00",
  "days": 7,
- "count": 37,
- "sources": 16,
+ "count": 36,
+ "sources": 15,
  "items": [
   {
    "src": "Simon Willison",
@@ -329,15 +329,6 @@
    "title": "Lessons from 12 evals: where they break and what to measure instead",
    "url": "https://eugeneyan.com/writing/public-evals",
    "sum": "A teardown of 12 public evals. In eight of them the grader failed work that should have passed, and many measure what is easy to measure. Ends with what to measure instead."
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-11-21T00:14+00:00",
-   "topic": "infer",
-   "title": "Cut self-hosted LLM cost and latency with the distributed KV caching agent skill",
-   "url": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/",
-   "sum": "Sharing the KV cache through ElastiCache avoids recomputing the same context on every turn. AWS says it cuts inference cost by up to 40% and time to first token by up to 80%, and a coding-agent skill sets it up."
   }
  ]
 }
