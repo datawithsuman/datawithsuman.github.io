@@ -1,8 +1,288 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "days": 7,
- "count": 55,
+ "count": 66,
  "jobs": [
+  {
+   "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
+   "company": "Salesforce",
+   "location": "2 locations in India",
+   "posted": "2026-11-30",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
+   "jd": {
+    "skills": [
+     "Fine-tuning",
+     "LLMs",
+     "Optimisation",
+     "Agents",
+     "Python",
+     "PyTorch"
+    ],
+    "needs": [
+     "10+ years of software engineering experience, including technical leadership on production systems.",
+     "Strong Python engineering experience building and maintaining reliable production systems.",
+     "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
+    ]
+   },
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Senior AI/ML Engineer",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Bengaluru",
+   "posted": "2026-11-30",
+   "url": "https://careers.unitedhealthgroup.com/job/bengaluru/senior-ai-ml-engineer/34088/100102546944",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "AWS",
+     "GCP",
+     "Azure",
+     "RAG",
+     "NLP"
+    ],
+    "needs": [
+     "Bachelor's degree or higher in computer science engineering",
+     "10+ years of experience in AI ML roles",
+     "Proficiency in Python, pytorch , SQL and other programming languages for data analysis and modeling with atleast 5+ years of experience"
+    ]
+   },
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Manager, Data Scientist",
+   "company": "Mastercard",
+   "location": "Gurugram",
+   "posted": "2026-11-30",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Gurgaon-India/Manager--Data-Scientist_R-284573",
+   "jd": {
+    "skills": [
+     "Optimisation",
+     "Statistics",
+     "Python",
+     "SQL",
+     "Spark",
+     "Airflow"
+    ],
+    "needs": [
+     "Experience in data management, mining, analytics, reporting, product development, and quantitative analysis.",
+     "Proficiency in Python, Spark, Hadoop platforms (Hive, Impala, Airflow, NiFi), and SQL.",
+     "Familiarity with machine learning frameworks, libraries, data structures, and software architecture."
+    ]
+   },
+   "exp": [
+    7,
+    null
+   ],
+   "exp_from": "title"
+  },
+  {
+   "title": "Data Scientist Associate - Payments Data & Analytics",
+   "company": "JPMorgan Chase",
+   "location": "Mumbai",
+   "posted": "2026-11-30",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790720",
+   "jd": {
+    "skills": [
+     "RAG",
+     "Agents",
+     "SQL",
+     "Spark",
+     "AWS",
+     "Databricks"
+    ],
+    "needs": [
+     "4+ years of experience delivering data science and analytics solutions, from problem framing through production deployment.",
+     "Bachelor’s degree in Engineering, Computer Science, Statistics, Mathematics, or a related quantitative field (or equivalent practical experience).",
+     "Strong hands-on experience with modern data/analytics platforms and tooling (e.g., Databricks, PySpark/Spark, SQL) and data visualization/BI tools (e.g., Tableau)."
+    ]
+   },
+   "exp": [
+    4,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "AI Model Optimization Engineer",
+   "company": "Intel",
+   "location": "Bengaluru",
+   "posted": "2026-11-30",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0288109-1",
+   "jd": {
+    "skills": [
+     "Optimisation",
+     "Python",
+     "PyTorch",
+     "TensorFlow",
+     "LLMs",
+     "Generative AI"
+    ],
+    "needs": [
+     "Bachelor's degree in a relevant field with 3+ years of hands-on experience in AI frameworks, algorithms, and programming OR Master's degree in a relevant field with 2+…",
+     "Familiarity with at least one deep learning framework (e.g., PyTorch, TensorFlow).",
+     "Experience with GenAI models (LLM, VLM, VLA) or OpenVINO."
+    ]
+   },
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Research Engineer - Inspection Technologies",
+   "company": "GE Vernova",
+   "location": "Bengaluru",
+   "posted": "2026-11-30",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Engineer---Inspection-Technologies_R5050441-2",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "A/B testing",
+     "Optimisation"
+    ],
+    "needs": [
+     "PhD degree in Physics/ Engineering with 2 plus years of post Ph.D experience in NDE or Masters degree in Sciences/Engineering with 5 plus year of Post Masters experience",
+     "Fundamental knowledge of NDE concepts and techniques, with hands-on and deep domain expertise in eddy current, ultrasound, microwave and other inspection modalities.",
+     "Hands-on experience with ability to set up and run experiments. Basic background on hardware and instrumentation is essential."
+    ]
+   },
+   "exp_from": "none"
+  },
+  {
+   "title": "Research Engineer - Power Systems",
+   "company": "GE Vernova",
+   "location": "Bengaluru",
+   "posted": "2026-11-30",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Engineer---Power-Systems_R5059492-2",
+   "jd": {
+    "skills": [
+     "Optimisation",
+     "Python",
+     "C++"
+    ],
+    "needs": [
+     "Doctorate degree in Electrical Engineering or related field with atleast 1 year of experience or a Master’s degree in Electrical Engineering or related field with at…",
+     "Demonstrated expertise in power system operation and optimization.",
+     "Strong expertise in power system simulation and analysis"
+    ]
+   },
+   "exp": [
+    1,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Staff Data Scientist - AI",
+   "company": "GE Aerospace",
+   "location": "Bengaluru",
+   "posted": "2026-11-30",
+   "url": "https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Bengaluru/Staff-Data-Scientist---AI_R5043830-1",
+   "jd": {
+    "skills": [
+     "Agents",
+     "RAG",
+     "LLMs",
+     "Generative AI",
+     "AWS",
+     "GCP"
+    ],
+    "needs": [
+     "Bachelor's in Engineering/Technology/Aerospace or \"STEM\" Majors with a minimum of 8 years of experience",
+     "Hands-on with modern AI development tooling: GitHub Copilot, Claude Code/Desktop, LLM orchestration frameworks, agent frameworks, vector databases, and…",
+     "Experience developing MCP-based applications, servers, or integrations, including connecting agents with tools and data while addressing security and access-control…"
+    ]
+   },
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Data Scientist",
+   "company": "EXL",
+   "location": "India",
+   "posted": "2026-11-30",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23225",
+   "jd": {
+    "skills": [
+     "Statistics"
+    ],
+    "needs": [
+     "Bachelor's/Master's in Engineering 2-5 years Data Scientists design and implement data analysis processes to derive actionable insights."
+    ]
+   },
+   "exp": [
+    2,
+    5
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "AI or ML Engineer",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Hyderabad",
+   "posted": "2026-11-29",
+   "url": "https://careers.unitedhealthgroup.com/job/hyderabad/ai-or-ml-engineer/34088/103973035264",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "RAG",
+     "Agents",
+     "Python",
+     "Docker",
+     "AWS"
+    ],
+    "needs": [
+     "Bachelor's degree or higher in computer science engineering. Overall 7+ years of experience in AI ML roles",
+     "Experience in implementing real projects and developing AI Agents using Gen AI, Fine tuning LLMs , RAG",
+     "Experience in AIDLC framework and AI tools like Claude, Codex, CoPilot etc."
+    ]
+   },
+   "exp": [
+    7,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Data Scientist",
+   "company": "HP",
+   "location": "Bengaluru",
+   "posted": "2026-11-29",
+   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Scientist_3170577-1",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "Python",
+     "SQL",
+     "GCP",
+     "Azure",
+     "Databricks"
+    ],
+    "needs": [
+     "Experience in working collaboratively with cross-functional teams to develop appropriate analytical models and identify incremental revenue margin/ productivity…",
+     "Experience in marketing/sales strategies, analyzing data and identifying insights to optimize and develop campaigns, identifying opportunities to improve campaign…",
+     "3+ years of work experience in related field."
+    ]
+   },
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd"
+  },
   {
    "title": "Lead AI Engineer - Director- Software Engineering",
    "company": "Morgan Stanley",
