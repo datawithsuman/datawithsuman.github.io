@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T20:30+00:00",
+ "updated": "2026-11-30T08:21+00:00",
  "days": 7,
- "count": 36,
- "sources": 15,
+ "count": 32,
+ "sources": 14,
  "items": [
   {
    "src": "Simon Willison",
@@ -268,24 +268,6 @@
    "sum": "How LangChain keeps its agents' company knowledge current: agents flag what is missing, and a curator agent fixes it in the background."
   },
   {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-11-23T10:12+00:00",
-   "topic": "models",
-   "title": "Sarvam Defends Hosting Chinese AI Models, Releases Upgraded 105B Model",
-   "url": "https://analyticsindiamag.com/ai-news/sarvam-defends-hosting-chinese-ai-models-releases-upgraded-105b-model",
-   "sum": "Sarvam released an upgraded version of its 105B model and defended serving Chinese open-weight models on Token Factory, its inference platform hosted in India."
-  },
-  {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-11-23T08:49+00:00",
-   "topic": "models",
-   "title": "Bolna Builds Its Own Speech Model to Catch What Voice AI Misses",
-   "url": "https://analyticsindiamag.com/ai-startups/bolna-builds-its-own-speech-model-to-catch-what-voice-ai-misses",
-   "sum": "Bengaluru's Bolna AI launched Syl, its own speech recognition model, so voice agents handle short replies and conversational nuance in Indian conversations better."
-  },
-  {
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-11-23T08:00+00:00",
@@ -311,24 +293,6 @@
    "title": "How to build and maintain an agentic evaluation",
    "url": "https://huggingface.co/blog/agentic-evals",
    "sum": "How to build an agent evaluation in the open and keep it useful, using the Hub's new support for agent traces and benchmarks. The Hub now hosts about 17,000 eval datasets, 16x more than a year ago."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-11-22T00:00+00:00",
-   "topic": "research",
-   "title": "Perplexity and Intelligence",
-   "url": "https://openai.com/index/perplexity-and-intelligence",
-   "sum": "OpenAI argues that perplexity can track progress in AI models and proposes it as a shared way for developers to evaluate emerging capabilities."
-  },
-  {
-   "src": "Eugene Yan",
-   "ab": "EY",
-   "at": "2026-11-22T00:00+00:00",
-   "topic": "research",
-   "title": "Lessons from 12 evals: where they break and what to measure instead",
-   "url": "https://eugeneyan.com/writing/public-evals",
-   "sum": "A teardown of 12 public evals. In eight of them the grader failed work that should have passed, and many measure what is easy to measure. Ends with what to measure instead."
   }
  ]
 }
