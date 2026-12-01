@@ -1,9 +1,217 @@
 {
- "updated": "2026-11-30T08:21+00:00",
+ "updated": "2026-12-01T02:00+00:00",
  "days": 7,
- "count": 32,
- "sources": 14,
+ "count": 44,
+ "sources": 18,
  "items": [
+  {
+   "src": "Cloudflare",
+   "ab": "CF",
+   "at": "2026-12-01T01:04+00:00",
+   "topic": "research",
+   "title": "Post-quantum cryptography is still safe",
+   "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+   "sum": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows."
+  },
+  {
+   "src": "Phil Schmid",
+   "ab": "PS",
+   "at": "2026-12-01T00:00+00:00",
+   "topic": "agents",
+   "title": "What Are Agent Swarms?",
+   "url": "https://www.philschmid.de/what-are-agent-swarms",
+   "sum": "Agent swarms run isolated peer agents in parallel around a shared message board with an independent verifier—using extra compute for parallel execution, clean context windows, and flexible model routing."
+  },
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-11-30T22:15+00:00",
+   "topic": "tools",
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "sum": "We share our analysis of the overarching open source ecosystem: both community activity on Hugging Face across metrics as well as adjacent topics, such as publications, off of the Hugging Face platform."
+  },
+  {
+   "src": "Google Research",
+   "ab": "GR",
+   "at": "2026-11-30T19:25+00:00",
+   "topic": "research",
+   "title": "Bringing climate risk into focus with GenFocal",
+   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+   "sum": "Climate models project how the Earth will warm over coming decades, yet their coarse grids blur out the storms and heatwaves that local communities face."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-11-30T18:55+00:00",
+   "topic": "models",
+   "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+   "sum": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation."
+  },
+  {
+   "src": "GitHub",
+   "ab": "GH",
+   "at": "2026-11-30T17:30+00:00",
+   "topic": "agents",
+   "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+   "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+   "sum": "How Copilot code review combines independent AI reviewers to find more bugs with less noise."
+  },
+  {
+   "src": "Google",
+   "ab": "G",
+   "at": "2026-11-30T17:00+00:00",
+   "topic": "agents",
+   "title": "How agents are reshaping software engineering",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "sum": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
+  },
+  {
+   "src": "NVIDIA",
+   "ab": "NV",
+   "at": "2026-11-30T17:00+00:00",
+   "topic": "agents",
+   "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+   "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+   "sum": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is..."
+  },
+  {
+   "src": "Microsoft Research",
+   "ab": "MSR",
+   "at": "2026-11-30T17:00+00:00",
+   "topic": "research",
+   "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+   "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+   "sum": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts."
+  },
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-11-30T16:17+00:00",
+   "topic": "research",
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "url": "https://huggingface.co/blog/allenai/olmicro",
+   "sum": "Today we’re releasing Olmicro , a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters. Built for research and experimentation, Olmicro gives researchers and developers a way to study and adapt modern language models with modest compute resources."
+  },
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-11-30T15:10+00:00",
+   "topic": "models",
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "sum": "Documents are more than text. Tables, formulas, code, lists, pictures and the order you read them in all carry meaning, and most conversion tools lose some of it on the way."
+  },
+  {
+   "src": "Latent Space",
+   "ab": "LS",
+   "at": "2026-11-30T15:00+00:00",
+   "topic": "agents",
+   "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+   "url": "https://latent.space/p/canva/",
+   "sum": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs."
+  },
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-11-30T13:56+00:00",
+   "topic": "models",
+   "title": "AutoFA: Towards Targeted AI Improvement",
+   "url": "https://huggingface.co/blog/nvidia/autofa",
+   "sum": "Failure taxonomies help bridge this gap by organizing failures into a shared set of error categories. However, predefined categories often obscure distinct underlying mechanisms that require different fixes."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-11-30T12:00+00:00",
+   "topic": "research",
+   "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+   "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+   "sum": "Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed machines."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-11-30T12:00+00:00",
+   "topic": "tools",
+   "title": "Claude projects are now in beta on Team and Enterprise plans",
+   "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+   "sum": "Start one conversation, and Claude runs the work in parallel threads."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-11-30T12:00+00:00",
+   "topic": "models",
+   "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+   "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+   "sum": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US)."
+  },
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-11-30T11:16+00:00",
+   "topic": "tools",
+   "title": "Edge AI in wonderland",
+   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "sum": "Imagine sitting at an airport, on a plane, on a train, or traveling somewhere where connectivity is unreliable, slow, or simply non-existent. Your device doesn’t suddenly become useless. It still carries intelligence with it, ready to help whenever you need it."
+  },
+  {
+   "src": "The Verge",
+   "ab": "VG",
+   "at": "2026-11-30T08:14-05:00",
+   "topic": "agents",
+   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+   "sum": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace.",
+   "also": "TechCrunch"
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-11-30T08:00+00:00",
+   "topic": "prod",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "sum": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-11-30T05:00+00:00",
+   "topic": "agents",
+   "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
+   "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+   "sum": "Agents can now investigate firewall traffic and manage OWASP, Bot Protection, and AI Bots rulesets with the Vercel CLI."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-11-30T00:00+00:00",
+   "topic": "tools",
+   "title": "People must remain in control of the future",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "sum": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-11-30T00:00+00:00",
+   "topic": "prod",
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "sum": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-11-30T00:00+00:00",
+   "topic": "tools",
+   "title": "Step 5 now available on AI Gateway",
+   "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+   "sum": "Call StepFun's Step 5 through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and traces on every request."
+  },
   {
    "src": "Simon Willison",
    "ab": "SW",
@@ -30,15 +238,6 @@
    "title": "BharatGen Launches Patram 1.5, a 7B Vision-Language Model for Document Processing",
    "url": "https://analyticsindiamag.com/ai-news/bharatgen-launches-patram-15-a-7b-vision-language-model-for-document-processing",
    "sum": "BharatGen's Patram 1.5 is a 7B vision-language model for documents. It handles English and English mixed with Indian languages, takes up to 32,000 tokens and several images per request."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-11-26T05:05+00:00",
-   "topic": "models",
-   "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-   "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-   "sum": "NVIDIA released synthetic training data, a fine-tuning recipe and a faster speculative decoder for Parse 3.5, which turns document pages into ordered, labelled content with tables and charts as structured records."
   },
   {
    "src": "Hugging Face",
@@ -167,6 +366,24 @@
    "sum": "A forecasting agent post-trained from Inkling 2 Small on Tinker is about as accurate as strong frontier models at a fraction of the cost, cheap enough to make 100,000 forecasts about the S&P 500."
   },
   {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-11-24T08:16+00:00",
+   "topic": "agents",
+   "title": "Anthropic Introduces Claude Ship to Bring AI Agents Into Code Approval",
+   "url": "https://analyticsindiamag.com/ai-news/anthropics-claude-ship-brings-ai-agents-into-code-approval",
+   "sum": "The new suite of AI tools can review code, fix errors and approve routine changes based on rules set by development teams."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-11-24T05:01+00:00",
+   "topic": "models",
+   "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
+   "sum": "Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs."
+  },
+  {
    "src": "Vercel",
    "ab": "V",
    "at": "2026-11-24T05:00+00:00",
@@ -183,116 +400,6 @@
    "title": "How iFood scales coding agents across 15,000 repositories",
    "url": "https://openai.com/business/customer-stories/ifood",
    "sum": "iFood runs a cloud coding agent, called through an API, across more than 15,000 repositories for jobs like enforcing internal standards, fixing vulnerable dependencies and running analyses. Security was its first big user."
-  },
-  {
-   "src": "Simon Willison",
-   "ab": "SW",
-   "at": "2026-11-23T23:40+00:00",
-   "topic": "models",
-   "title": "GLM-5.4: Z.ai's first loop transformer",
-   "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
-   "sum": "Z.ai's GLM-5.4 is its first model with a looped transformer: a group of weight-shared layers runs several times per forward pass, refining the hidden state each time."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-11-23T21:20+00:00",
-   "topic": "tools",
-   "title": "OpenAI and Cisco introduce Shirudo",
-   "url": "https://openai.com/index/introducing-shirudo",
-   "sum": "OpenAI and Cisco released Shirudo, an open-source Linux runtime that blocks exploits with temporary safeguards while teams roll out patches, without taking services offline."
-  },
-  {
-   "src": "Google Research",
-   "ab": "GR",
-   "at": "2026-11-23T17:21+00:00",
-   "topic": "research",
-   "title": "Supercharging transformer residual connections",
-   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-   "sum": "DeepCrossAttention replaces plain residual connections with learned, depth-wise cross-attention over earlier layers' outputs. Google says models reach the same quality up to three times faster."
-  },
-  {
-   "src": "Google DeepMind",
-   "ab": "GDM",
-   "at": "2026-11-23T16:59+00:00",
-   "topic": "research",
-   "title": "Finding faster quantum algorithms with agents and formal verification",
-   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "sum": "DeepMind used teams of agents together with formal verification to find faster quantum algorithms for fusion and chemistry problems."
-  },
-  {
-   "src": "Google",
-   "ab": "G",
-   "at": "2026-11-23T16:12+00:00",
-   "topic": "agents",
-   "title": "Introducing file slicing controls in the Gemini API",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
-   "sum": "New file slicing controls and native Office file support in the Gemini API let agents inspect targeted slices across Google AI Studio and Vertex AI while paying only for…"
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-11-23T12:00+00:00",
-   "topic": "tools",
-   "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-   "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
-   "sum": "Enterprise Frontier Safeguards is now in public beta, providing detection of sophisticated misuse while remaining compatible with zero data retention.",
-   "also": "AWS"
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-11-23T12:00+00:00",
-   "topic": "agents",
-   "title": "The enterprise guide to securing coding agents",
-   "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
-   "sum": "How security and technical leaders can understand and bound risk as they scale Claude Code"
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-11-23T12:00+00:00",
-   "topic": "tools",
-   "title": "Introducing Claude Ship",
-   "url": "https://claude.com/resources/articles/introducing-claude-ship",
-   "sum": "Claude can now review pull requests, fix them and approve the ones a team's policy allows, so developers can open a pull request and get back to building.",
-   "also": "Analytics India Mag"
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-11-23T11:15+00:00",
-   "topic": "agents",
-   "title": "How to build a knowledge factory for AI agents",
-   "url": "https://www.langchain.com/blog/knowledge-factory",
-   "sum": "How LangChain keeps its agents' company knowledge current: agents flag what is missing, and a curator agent fixes it in the background."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-11-23T08:00+00:00",
-   "topic": "prod",
-   "title": "Richpanel helps companies automate 50% of support in 30 days",
-   "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-   "sum": "Richpanel's support agents use GPT-6 Astra and GPT-6.1 Sol for tools and procedures and GPT-6 Luna for conversations, automating half of support within 30 days."
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-11-23T05:00+00:00",
-   "topic": "models",
-   "title": "AI Gateway now supports extraction models",
-   "url": "https://vercel.com/changelog/ai-gateway-now-supports-extraction-models",
-   "sum": "AI Gateway now supports extraction models: pull typed fields from text, images, and PDFs with confidence scores, starting with ScaleDown Extract-1."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-11-23T00:00+00:00",
-   "topic": "research",
-   "title": "How to build and maintain an agentic evaluation",
-   "url": "https://huggingface.co/blog/agentic-evals",
-   "sum": "How to build an agent evaluation in the open and keep it useful, using the Hub's new support for agent traces and benchmarks. The Hub now hosts about 17,000 eval datasets, 16x more than a year ago."
   }
  ]
 }
