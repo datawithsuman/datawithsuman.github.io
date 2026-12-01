@@ -61,7 +61,25 @@ async function workspace(Q) {
   const TIME_LIMIT = 8000;
   const showLeft = tabs(document.querySelector(".sqa-left .sqa-tabs"));
   const showConsole = tabs(document.querySelector(".sqa-console .sqa-tabs"));
-  const markSolved = () => { document.getElementById("sqlSolved").hidden = !solved.has(Q.id); };
+  const markSolved = () => {
+    document.getElementById("sqlSolved").hidden = !solved.has(Q.id);
+    document.querySelectorAll("#sqlDrawerList [data-sql-id]").forEach((a) => a.classList.toggle("is-solved", solved.has(a.dataset.sqlId)));
+    const all = document.querySelectorAll("#sqlDrawerList [data-sql-id]").length;
+    document.getElementById("sqlDrawerSolved").textContent = `${[...solved].length} / ${all} solved`;
+  };
+  // --- problem list drawer (like LeetCode's)
+  const drawer = document.getElementById("sqlDrawer");
+  document.getElementById("sqlDrawerOpen").addEventListener("click", () => {
+    drawer.showModal();
+    const cur = drawer.querySelector('[aria-current="page"]');
+    if (cur) { cur.scrollIntoView({ block: "center" }); cur.focus(); }
+  });
+  document.getElementById("sqlDrawerClose").addEventListener("click", () => drawer.close());
+  drawer.addEventListener("click", (e) => { if (e.target === drawer) drawer.close(); });
+  drawer.querySelectorAll("[data-dr]").forEach((btn) => btn.addEventListener("click", () => {
+    drawer.querySelectorAll("[data-dr]").forEach((x) => x.setAttribute("aria-pressed", String(x === btn)));
+    drawer.querySelectorAll("#sqlDrawerList li").forEach((li) => { li.hidden = btn.dataset.dr !== "all" && !li.querySelector(`.sql-${btn.dataset.dr.toLowerCase()}`); });
+  }));
   markSolved();
 
   // --- resizable panes (sizes remembered on this device)
