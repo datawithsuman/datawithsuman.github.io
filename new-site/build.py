@@ -17,6 +17,7 @@ import ai_engineering
 import maths_for_ml
 import ab_testing
 import ml_import
+import sql_pages
 from lesson_plans import CHECKED_ON, PAPER_PLANS, PLANS
 from content import BODIES, TOKENS, TRACKS, WEIGHTS
 
@@ -100,7 +101,7 @@ for _m in mocks.MOCKS:
 
 import hashlib  # noqa: E402
 # Changes with every edit to the shared files or lessons, so browsers fetch the new copy at once.
-ASSET_V = hashlib.md5(b"".join((HERE / "assets" / n).read_bytes() for n in ("site.css", "site.js", "roadmap.js", "experiences.js"))
+ASSET_V = hashlib.md5(b"".join((HERE / "assets" / n).read_bytes() for n in ("site.css", "site.js", "roadmap.js", "experiences.js", "sql.js", "sql-worker.js", "sql-core.js", "sql-editor.js"))
                       + json.dumps(RM).encode() + json.dumps([l["key"] for l in ORDERED]).encode()).hexdigest()[:8]
 
 
@@ -167,9 +168,9 @@ def preview_tags(title, desc, path):
 
 
 def head_html(title, desc, root, active=None, page="home", extra_head="", path=None):
-    if page in ("home", "jobs", "roadmap", "quiz", "mock", "experiences", "news"):
+    if page in ("home", "jobs", "roadmap", "quiz", "mock", "experiences", "news", "sql"):
         nav = (f'<nav class="links" aria-label="Main"><a href="{root}#tracks">Tracks</a>'
-               f'<a href="{root}roadmap/"{' aria-current="page"' if page == "roadmap" else ""}>Roadmap</a><a href="{root}mock/"{' aria-current="page"' if page == "mock" else ""}>Mock interviews</a>{EXP_NAV(root, page)}<a href="{root}jobs/"{' aria-current="page"' if page == "jobs" else ""}>Jobs</a></nav>')
+               f'<a href="{root}roadmap/"{' aria-current="page"' if page == "roadmap" else ""}>Roadmap</a><a href="{root}mock/"{' aria-current="page"' if page == "mock" else ""}>Mock interviews</a><a href="{root}sql/"{' aria-current="page"' if page == "sql" else ""}>SQL practice</a>{EXP_NAV(root, page)}<a href="{root}jobs/"{' aria-current="page"' if page == "jobs" else ""}>Jobs</a></nav>')
     else:
         tabs = "".join(
             f'<a class="t-{t["id"]}{" active" if t is active else ""}" href="{root}tracks/{t["id"]}/"'
@@ -201,7 +202,7 @@ def head_html(title, desc, root, active=None, page="home", extra_head="", path=N
 <header class="site-head"><div class="{width} head-inner">
 <a class="brand" href="{root}">{LOGO}<span>AIML Rounds</span></a>
 {nav}
-{"" if page in ("home", "jobs", "roadmap", "quiz", "mock", "experiences", "news") else f'<a class="head-link" href="{root}roadmap/">Roadmap</a><a class="head-link" href="{root}mock/">Mocks</a>{EXP_HEAD(root)}<a class="head-link" href="{root}jobs/">Jobs</a>'}
+{"" if page in ("home", "jobs", "roadmap", "quiz", "mock", "experiences", "news", "sql") else f'<a class="head-link" href="{root}roadmap/">Roadmap</a><a class="head-link" href="{root}mock/">Mocks</a><a class="head-link" href="{root}sql/">SQL</a>{EXP_HEAD(root)}<a class="head-link" href="{root}jobs/">Jobs</a>'}
 <button type="button" class="search-btn" id="searchOpen" aria-haspopup="dialog">{SEARCH_ICON}<span class="search-label">Search lessons</span><kbd>Ctrl K</kbd></button>
 </div></header>
 """
@@ -933,6 +934,8 @@ def search_index():
     for tid in quizzes.READY:
         quiz_page(tid)
     mock_pages()
+    import sys
+    sql_pages.build(sys.modules[__name__])
     jobs_page()
     news_page()
     if EXPERIENCES_PUBLIC:
@@ -1228,8 +1231,8 @@ def privacy_page():
     html = head_html("Privacy · AIML Rounds", desc, root, path="privacy/")
     html += f"""<main id="main"><div class="page about">
 <section class="hero-roadmaps"><p class="eyebrow">PRIVACY</p><h1 class="h1-home">Privacy, in plain words.</h1><p class="lead">{desc}</p></section>
-<section class="panel block"><h2>What the site itself keeps</h2><ul class="about-list"><li>There are no accounts or ads. {SIGNUP_NOTE}</li><li>We count visits with <b>Cloudflare Web Analytics</b>: anonymous page views, which pages are popular and which sites send visitors. It sets no cookies and doesn't track you across other sites.</li>{EXP_PRIV1}<li>Your lesson progress, the days you studied, the quiz and mock answers you've opened, and which sections you've opened are saved in your own browser, using local storage. They aren't sent to the site. Clearing your browser data removes them.</li></ul></section>
-<section class="panel block"><h2>Outside services</h2><p>Like most websites, pages load through other services, and these can see basic request details such as your IP address:</p><ul class="about-list"><li><b>GitHub Pages</b> hosts the site.</li><li><b>Google Fonts</b> provides the fonts.</li><li><b>cdnjs</b>, from Cloudflare, provides the maths display on lesson pages.</li><li><b>Cloudflare Web Analytics</b> counts page visits, as described above.</li>{EXP_PRIV2}<li><b>Links to other sites</b> follow those sites' own policies once you click them.</li></ul></section>
+<section class="panel block"><h2>What the site itself keeps</h2><ul class="about-list"><li>There are no accounts or ads. {SIGNUP_NOTE}</li><li>We count visits with <b>Cloudflare Web Analytics</b>: anonymous page views, which pages are popular and which sites send visitors. It sets no cookies and doesn't track you across other sites.</li>{EXP_PRIV1}<li>Your lesson progress, the days you studied, the quiz and mock answers you've opened, your SQL practice queries and solved questions, and which sections you've opened are saved in your own browser, using local storage. They aren't sent to the site. Clearing your browser data removes them.</li></ul></section>
+<section class="panel block"><h2>Outside services</h2><p>Like most websites, pages load through other services, and these can see basic request details such as your IP address:</p><ul class="about-list"><li><b>GitHub Pages</b> hosts the site.</li><li><b>Google Fonts</b> provides the fonts.</li><li><b>cdnjs</b>, from Cloudflare, provides the maths display on lesson pages.</li><li><b>jsDelivr</b> provides PostgreSQL (PGlite) on the SQL practice pages. Your queries run in your own browser and are never sent anywhere.</li><li><b>Cloudflare Web Analytics</b> counts page visits, as described above.</li>{EXP_PRIV2}<li><b>Links to other sites</b> follow those sites' own policies once you click them.</li></ul></section>
 <section class="panel block"><h2>Questions</h2><p>Email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p></section>
 </div></main>
 """
@@ -1385,7 +1388,7 @@ def site_files():
     write(".well-known/mcptry-verify.txt", "mcptry-verify=vAJPsebNMK1sdfr33vxeyEUH9qZ_kYgx\n")
     write(".well-known/mcp-registry-auth", (Path(__file__).parent / "mcp" / "mcp-registry-auth").read_text(encoding="utf-8"))
     base = BASE
-    urls = ["", "about/", "new/", "progress/", "roadmap/", "jobs/", "news/"] + (["experiences/"] if EXPERIENCES_PUBLIC else []) + ["mock/"] + [f'mock/{m["id"]}/' for m in mocks.MOCKS] + [f'mock/{m["id"]}/{r["id"]}/' for m in mocks.MOCKS for r in m["rounds"]] + [f"quiz/{s}/" for s in QUIZ_SLUG.values()] + (["mcp/"] if MCP_PUBLIC else []) + ["privacy/"] + [f'tracks/{t["id"]}/' for t in TRACKS] + [l["url"] for l in ORDERED]
+    urls = ["", "about/", "new/", "progress/", "roadmap/", "jobs/", "news/"] + (["experiences/"] if EXPERIENCES_PUBLIC else []) + ["mock/"] + [f'mock/{m["id"]}/' for m in mocks.MOCKS] + [f'mock/{m["id"]}/{r["id"]}/' for m in mocks.MOCKS for r in m["rounds"]] + sql_pages.urls() + [f"quiz/{s}/" for s in QUIZ_SLUG.values()] + (["mcp/"] if MCP_PUBLIC else []) + ["privacy/"] + [f'tracks/{t["id"]}/' for t in TRACKS] + [l["url"] for l in ORDERED]
     rows = "".join(f"<url><loc>{base}{u}</loc></url>" for u in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{rows}</urlset>\n')
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n")
