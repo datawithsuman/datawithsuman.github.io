@@ -1,13 +1,409 @@
 {
  "updated": "2026-12-01",
  "days": 7,
- "count": 66,
+ "count": 75,
  "jobs": [
+  {
+   "title": "Manager – Data Science & Engineering",
+   "company": "eBay",
+   "location": "Bengaluru",
+   "posted": "2026-12-01",
+   "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Manager---Data-Science---Engineering_R0077569",
+   "jd": {
+    "skills": [
+     "Optimisation",
+     "Python",
+     "SQL",
+     "Spark",
+     "Kafka",
+     "Agents"
+    ],
+    "needs": [
+     "Experience: Master's degree with 8+ years or Bachelor's degree with 10+ years of experience in data engineering, large-scale data warehousing, or analytics platform…",
+     "Data Engineering: Hands-on experience with Python, Scala, or Java; advanced SQL; distributed processing frameworks (Spark, Kafka, or equivalent); and ETL/ELT pipeline…",
+     "Traffic Analytics: Hands-on experience analyzing clickstream data, web sessions, page views, referral traffic, traffic attribution, and user behavior datasets."
+    ]
+   },
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Applied AI Engineer, Proof of Values, Neurips APAC",
+   "company": "Mistral AI",
+   "location": "Mumbai, Delhi",
+   "posted": "2026-12-01",
+   "url": "https://jobs.ashbyhq.com/mistral.ai/e0061bf9-af3b-4fc4-b39c-5b9928abd184",
+   "jd": {
+    "skills": [
+     "Python",
+     "Generative AI",
+     "RAG"
+    ],
+    "needs": [
+     "What we're looking for At least 2 years building and deploying production AI products or systems.",
+     "Strong experience with AI assisted (vibe) coding tools, with high standards for clean code and architecture."
+    ]
+   },
+   "exp": [
+    2,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Principal Applied Scientist - Applied ML/ NLP",
+   "company": "Microsoft",
+   "location": "Hyderabad",
+   "posted": "2026-12-01",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557099764",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "Python",
+     "LLMs",
+     "RAG",
+     "Agents",
+     "NLP"
+    ],
+    "needs": [
+     "Bachelor's Degree in Statistics, Econometrics, Computer Science, Electrical or Computer Engineering, or related field AND 6+ years related experience (e.g., statistics…",
+     "OR Master's Degree in Statistics, Econometrics, Computer Science, Electrical or Computer Engineering, or related field AND 4+ years related experience (e.g., statistics…"
+    ]
+   },
+   "exp": [
+    6,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Senior Data Scientist",
+   "company": "Microsoft",
+   "location": "Bengaluru",
+   "posted": "2026-12-01",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557079034",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "Optimisation",
+     "Python",
+     "SQL"
+    ],
+    "needs": [
+     "OR Master's Degree in Data Science, Mathematics, Statistics, Econometrics, Economics, Operations Research, Computer Science, or related field AND 3+ years data-science…",
+     "OR Bachelor's Degree in Data Science, Mathematics, Statistics, Econometrics, Economics, Operations Research, Computer Science, or related field AND 5+ years data-science…"
+    ]
+   },
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Principal AI Engineer",
+   "company": "Mastercard",
+   "location": "2 locations in India",
+   "posted": "2026-12-01",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Gurgaon-India/Principal-AI-Engineer_R-293551-1",
+   "jd": {
+    "skills": [
+     "Spark",
+     "RAG",
+     "Agents",
+     "LLMs",
+     "Vector databases"
+    ]
+   },
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "title"
+  },
+  {
+   "title": "Assistant Manager - Cloud & AI Architect",
+   "company": "KPMG",
+   "location": "Bengaluru",
+   "posted": "2026-12-01",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30051868",
+   "jd": {
+    "skills": [
+     "GCP",
+     "LLMs",
+     "Generative AI",
+     "RAG",
+     "Python",
+     "Agents"
+    ],
+    "needs": [
+     "Good to have skills and experience: Hands ‑ on experience in Python development with the ability to design and build proof-of-concept (POC) Generative AI and Agentic AI…",
+     "Demonstrated experience in designing resilient and fault-tolerant network architecture for datacenter and cloud infrastructure solutions."
+    ]
+   },
+   "exp": [
+    7,
+    9
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Assistant Manager - Cloud & AI Architect",
+   "company": "KPMG",
+   "location": "Bengaluru",
+   "posted": "2026-12-01",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30051870",
+   "jd": {
+    "skills": [
+     "GCP",
+     "Azure",
+     "Python",
+     "LLMs",
+     "Generative AI",
+     "RAG"
+    ],
+    "needs": [
+     "Nutanix and RedHat OpenShift Virtualization Platforms – Familiarity with designing hybrid/private cloud architectures leveraging RedHat OpenShift, Nutanix platforms with…",
+     "Networking Architecture – Demonstrated experience in designing resilient and fault-tolerant network architecture for datacenter and cloud infrastructure solutions."
+    ]
+   },
+   "exp": [
+    7,
+    10
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Assistant Manager - Cloud & AI Architect",
+   "company": "KPMG",
+   "location": "Bengaluru",
+   "posted": "2026-12-01",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30051871",
+   "jd": {
+    "skills": [
+     "GCP",
+     "Azure",
+     "Python",
+     "LLMs",
+     "Generative AI",
+     "RAG"
+    ],
+    "needs": [
+     "Nutanix and RedHat OpenShift Virtualization Platforms – Familiarity with designing hybrid/private cloud architectures leveraging RedHat OpenShift, Nutanix platforms with…",
+     "Networking Architecture – Demonstrated experience in designing resilient and fault-tolerant network architecture for datacenter and cloud infrastructure solutions."
+    ]
+   },
+   "exp": [
+    7,
+    10
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Assistant Manager - Cloud & AI Architect",
+   "company": "KPMG",
+   "location": "Bengaluru",
+   "posted": "2026-12-01",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30051872",
+   "jd": {
+    "skills": [
+     "GCP",
+     "LLMs",
+     "Generative AI",
+     "RAG",
+     "Python",
+     "Agents"
+    ],
+    "needs": [
+     "A bachelor’s or master’s degree or equivalent B.Tech 7-9 years of experience with architecting, designing and implementing end-to-end cloud infrastructure solutions on…",
+     "Strong hands-on experience in GCP networking and connectivity, including VPC design, Shared VPC, VPC Service Controls, Private Service Connect, Cloud VPN, Cloud…"
+    ]
+   },
+   "exp": [
+    7,
+    9
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Assistant Manager - Cloud & AI Architect",
+   "company": "KPMG",
+   "location": "Bengaluru",
+   "posted": "2026-12-01",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30051875",
+   "jd": {
+    "skills": [
+     "GCP",
+     "LLMs",
+     "Generative AI",
+     "RAG",
+     "Python",
+     "Agents"
+    ],
+    "needs": [
+     "A bachelor’s or master’s degree or equivalent B.Tech 7-9 years of experience with architecting, designing and implementing end-to-end cloud infrastructure solutions on…",
+     "Strong hands-on experience in GCP networking and connectivity, including VPC design, Shared VPC, VPC Service Controls, Private Service Connect, Cloud VPN, Cloud…"
+    ]
+   },
+   "exp": [
+    7,
+    9
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "ML Senior Software Engineering Manager, Payments",
+   "company": "Google",
+   "location": "Hyderabad",
+   "posted": "2026-12-01",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/108351460655145670",
+   "jd": {
+    "skills": [
+     "NLP",
+     "Fine-tuning",
+     "MLOps",
+     "Recommender systems",
+     "Search and ranking"
+    ],
+    "needs": [
+     "8 years of experience with software development.",
+     "5 years of experience building and deploying recommendation systems models (e.g., retrieval, prediction, ranking, embedding) in production and experience building…",
+     "5 years of experience in a technical leadership role."
+    ]
+   },
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Software Engineering - Data, Lakehouse and AI Data Platform Engineer-Bangalore-Associate",
+   "company": "Goldman Sachs",
+   "location": "Bengaluru",
+   "posted": "2026-12-01",
+   "url": "https://higher.gs.com/roles/169324",
+   "jd": {},
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Manager, RAG/LLM Specialist",
+   "company": "EXL",
+   "location": "Gurugram",
+   "posted": "2026-12-01",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/18655",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "RAG",
+     "Optimisation",
+     "Fine-tuning",
+     "Vector databases",
+     "Python"
+    ],
+    "needs": [
+     "GenAI Skills: Deep expertise in advanced RAG (HyDE, parent-document retrieval), prompt optimization, and parameter-efficient fine-tuning."
+    ]
+   },
+   "exp": [
+    4,
+    7
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Full Stack and Generative AI Engineer - Vice President",
+   "company": "Citi",
+   "location": "Pune",
+   "posted": "2026-12-01",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Full-Stack-and-Generative-AI-Engineer---Vice-President_261011291",
+   "jd": {
+    "skills": [
+     "Generative AI",
+     "Agents",
+     "NLP",
+     "LLMs",
+     "Java",
+     "SQL"
+    ],
+    "needs": [
+     "10+ years in application development or systems analysis, with strong experience architecting enterprise-scale applications.",
+     "Strong Experience in designing and implementing Enterprise highly scalable applications in production environment.",
+     "Strong hands-on experience designing modern UI frameworks with React, including conversational or chat-based interfaces."
+    ]
+   },
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Senior Python AI Engineer",
+   "company": "Citi",
+   "location": "Pune",
+   "posted": "2026-12-01",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Senior-Python-AI-Engineer_261008764",
+   "jd": {
+    "skills": [
+     "Agents",
+     "Kubernetes",
+     "RAG",
+     "Python",
+     "Kafka",
+     "LLMs"
+    ],
+    "needs": [
+     "Core Engineering: 7+ years of strong hands-on experience of designing and building enterprise distributed application using Python , AI, ML, agentic AI framework, micro…",
+     "Agentic AI & LLMs: Hands-on experience with multi-agent orchestration (LangGraph, LlamaIndex, Google ADK, or equivalent), function calling, tool use, RAG, Knowledge…",
+     "Distributed Architecture: Deep experience in event-driven design, containerized microservices, and Kubernetes/OpenShift."
+    ]
+   },
+   "exp": [
+    7,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Data Scientist II, International Seller Services",
+   "company": "Amazon",
+   "location": "Hyderabad",
+   "posted": "2026-12-01",
+   "url": "https://www.amazon.jobs/en/jobs/10617553/data-scientist-ii-international-seller-services",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "Python",
+     "LLMs",
+     "NLP",
+     "SQL",
+     "Generative AI"
+    ],
+    "needs": [
+     "2+ years of data scientist experience",
+     "3+ years of data querying languages (e.g. SQL), scripting languages (e.g. Python) or statistical/mathematical software (e.g. R, SAS, Matlab, etc.) experience",
+     "3+ years of machine learning/statistical modeling data analysis tools and techniques, and parameters that affect their performance experience"
+    ]
+   },
+   "exp": [
+    2,
+    null
+   ],
+   "exp_from": "jd"
+  },
   {
    "title": "Manager, Data Science & Analytics(Ads)",
    "company": "eBay",
    "location": "Bengaluru",
-   "posted": "2026-12-01",
+   "posted": "2026-11-30",
    "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Manager--Data-Science---Analytics-2_R0075171-1",
    "exp": [
     9,
@@ -34,7 +430,7 @@
    "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
    "company": "Salesforce",
    "location": "2 locations in India",
-   "posted": "2026-12-01",
+   "posted": "2026-11-30",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
    "exp": [
     10,
@@ -54,158 +450,6 @@
      "10+ years of software engineering experience, including technical leadership on production systems.",
      "Strong Python engineering experience building and maintaining reliable production systems.",
      "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
-    ]
-   }
-  },
-  {
-   "title": "Data Scientist II, Product Data & Analytics",
-   "company": "Mastercard",
-   "location": "Gurugram",
-   "posted": "2026-12-01",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Gurgaon-India/Data-Scientist-II--Product-Data---Analytics_R-292062",
-   "exp": [
-    3,
-    5
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "SQL",
-     "Python",
-     "Spark",
-     "Airflow",
-     "Databricks",
-     "Snowflake"
-    ],
-    "needs": [
-     "3–5 years of experience in data engineering and management, data mining, data analytics, reporting, data product development, or quantitative analysis.",
-     "Experience with platforms and environments such as Databricks, Cloudera Hadoop, big data technology stacks, SQL Server, Microsoft BI Stack, cloud platforms, Snowflake…",
-     "Experience with at least one data visualization tool, such as Power BI, Tableau, or a similar platform."
-    ]
-   }
-  },
-  {
-   "title": "Manager, Data Scientist",
-   "company": "Mastercard",
-   "location": "Gurugram",
-   "posted": "2026-12-01",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Gurgaon-India/Manager--Data-Scientist_R-284573",
-   "exp": [
-    7,
-    null
-   ],
-   "exp_from": "title",
-   "jd": {
-    "skills": [
-     "Optimisation",
-     "Statistics",
-     "Python",
-     "SQL",
-     "Spark",
-     "Airflow"
-    ],
-    "needs": [
-     "Experience in data management, mining, analytics, reporting, product development, and quantitative analysis.",
-     "Proficiency in Python, Spark, Hadoop platforms (Hive, Impala, Airflow, NiFi), and SQL.",
-     "Familiarity with machine learning frameworks, libraries, data structures, and software architecture."
-    ]
-   }
-  },
-  {
-   "title": "AI Model Optimization Engineer",
-   "company": "Intel",
-   "location": "Bengaluru",
-   "posted": "2026-12-01",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0288109-1",
-   "exp": [
-    3,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Optimisation",
-     "Python",
-     "PyTorch",
-     "TensorFlow",
-     "LLMs",
-     "Generative AI"
-    ],
-    "needs": [
-     "Bachelor's degree in a relevant field with 3+ years of hands-on experience in AI frameworks, algorithms, and programming OR Master's degree in a relevant field with 2+…",
-     "Familiarity with at least one deep learning framework (e.g., PyTorch, TensorFlow).",
-     "Experience with GenAI models (LLM, VLM, VLA) or OpenVINO."
-    ]
-   }
-  },
-  {
-   "title": "Research Engineer - Inspection Technologies",
-   "company": "GE Vernova",
-   "location": "Bengaluru",
-   "posted": "2026-12-01",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Engineer---Inspection-Technologies_R5050441-2",
-   "exp_from": "none",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "A/B testing",
-     "Optimisation"
-    ],
-    "needs": [
-     "PhD degree in Physics/ Engineering with 2 plus years of post Ph.D experience in NDE or Masters degree in Sciences/Engineering with 5 plus year of Post Masters experience",
-     "Fundamental knowledge of NDE concepts and techniques, with hands-on and deep domain expertise in eddy current, ultrasound, microwave and other inspection modalities.",
-     "Hands-on experience with ability to set up and run experiments. Basic background on hardware and instrumentation is essential."
-    ]
-   }
-  },
-  {
-   "title": "Research Engineer - Power Systems",
-   "company": "GE Vernova",
-   "location": "Bengaluru",
-   "posted": "2026-12-01",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Engineer---Power-Systems_R5059492-2",
-   "exp": [
-    1,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Optimisation",
-     "Python",
-     "C++"
-    ],
-    "needs": [
-     "Doctorate degree in Electrical Engineering or related field with atleast 1 year of experience or a Master’s degree in Electrical Engineering or related field with at…",
-     "Demonstrated expertise in power system operation and optimization.",
-     "Strong expertise in power system simulation and analysis"
-    ]
-   }
-  },
-  {
-   "title": "Staff Data Scientist - AI",
-   "company": "GE Aerospace",
-   "location": "Bengaluru",
-   "posted": "2026-12-01",
-   "url": "https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Bengaluru/Staff-Data-Scientist---AI_R5043830-1",
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Agents",
-     "RAG",
-     "LLMs",
-     "Generative AI",
-     "AWS",
-     "GCP"
-    ],
-    "needs": [
-     "Bachelor's in Engineering/Technology/Aerospace or \"STEM\" Majors with a minimum of 8 years of experience",
-     "Hands-on with modern AI development tooling: GitHub Copilot, Claude Code/Desktop, LLM orchestration frameworks, agent frameworks, vector databases, and…",
-     "Experience developing MCP-based applications, servers, or integrations, including connecting agents with tools and data while addressing security and access-control…"
     ]
    }
   },
@@ -290,6 +534,60 @@
    }
   },
   {
+   "title": "Data Scientist II, Product Data & Analytics",
+   "company": "Mastercard",
+   "location": "Gurugram",
+   "posted": "2026-11-30",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Gurgaon-India/Data-Scientist-II--Product-Data---Analytics_R-292062",
+   "exp": [
+    3,
+    5
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "SQL",
+     "Python",
+     "Spark",
+     "Airflow",
+     "Databricks",
+     "Snowflake"
+    ],
+    "needs": [
+     "3–5 years of experience in data engineering and management, data mining, data analytics, reporting, data product development, or quantitative analysis.",
+     "Experience with platforms and environments such as Databricks, Cloudera Hadoop, big data technology stacks, SQL Server, Microsoft BI Stack, cloud platforms, Snowflake…",
+     "Experience with at least one data visualization tool, such as Power BI, Tableau, or a similar platform."
+    ]
+   }
+  },
+  {
+   "title": "Manager, Data Scientist",
+   "company": "Mastercard",
+   "location": "Gurugram",
+   "posted": "2026-11-30",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Gurgaon-India/Manager--Data-Scientist_R-284573",
+   "exp": [
+    7,
+    null
+   ],
+   "exp_from": "title",
+   "jd": {
+    "skills": [
+     "Optimisation",
+     "Statistics",
+     "Python",
+     "SQL",
+     "Spark",
+     "Airflow"
+    ],
+    "needs": [
+     "Experience in data management, mining, analytics, reporting, product development, and quantitative analysis.",
+     "Proficiency in Python, Spark, Hadoop platforms (Hive, Impala, Airflow, NiFi), and SQL.",
+     "Familiarity with machine learning frameworks, libraries, data structures, and software architecture."
+    ]
+   }
+  },
+  {
    "title": "Data Scientist Associate - Payments Data & Analytics",
    "company": "JPMorgan Chase",
    "location": "Mumbai",
@@ -313,33 +611,6 @@
      "4+ years of experience delivering data science and analytics solutions, from problem framing through production deployment.",
      "Bachelor’s degree in Engineering, Computer Science, Statistics, Mathematics, or a related quantitative field (or equivalent practical experience).",
      "Strong hands-on experience with modern data/analytics platforms and tooling (e.g., Databricks, PySpark/Spark, SQL) and data visualization/BI tools (e.g., Tableau)."
-    ]
-   }
-  },
-  {
-   "title": "Data Scientist",
-   "company": "HP",
-   "location": "Bengaluru",
-   "posted": "2026-11-30",
-   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Scientist_3170577-1",
-   "exp": [
-    3,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "Python",
-     "SQL",
-     "GCP",
-     "Azure",
-     "Databricks"
-    ],
-    "needs": [
-     "Experience in working collaboratively with cross-functional teams to develop appropriate analytical models and identify incremental revenue margin/ productivity…",
-     "Experience in marketing/sales strategies, analyzing data and identifying insights to optimize and develop campaigns, identifying opportunities to improve campaign…",
-     "3+ years of work experience in related field."
     ]
    }
   },
@@ -391,6 +662,77 @@
      "8 years of experience in an Infrastructure-as-a-Service (IaaS) or Platform-as-a-Service (PaaS) sales role.",
      "5 years of experience in software engineering leadership in ML Infrastructure, ML, or product-focused AI.",
      "5 years of experience with large-scale distributed systems."
+    ]
+   }
+  },
+  {
+   "title": "Research Engineer - Inspection Technologies",
+   "company": "GE Vernova",
+   "location": "Bengaluru",
+   "posted": "2026-11-30",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Engineer---Inspection-Technologies_R5050441-2",
+   "exp_from": "none",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "A/B testing",
+     "Optimisation"
+    ],
+    "needs": [
+     "PhD degree in Physics/ Engineering with 2 plus years of post Ph.D experience in NDE or Masters degree in Sciences/Engineering with 5 plus year of Post Masters experience",
+     "Fundamental knowledge of NDE concepts and techniques, with hands-on and deep domain expertise in eddy current, ultrasound, microwave and other inspection modalities.",
+     "Hands-on experience with ability to set up and run experiments. Basic background on hardware and instrumentation is essential."
+    ]
+   }
+  },
+  {
+   "title": "Research Engineer - Power Systems",
+   "company": "GE Vernova",
+   "location": "Bengaluru",
+   "posted": "2026-11-30",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Engineer---Power-Systems_R5059492-2",
+   "exp": [
+    1,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "Optimisation",
+     "Python",
+     "C++"
+    ],
+    "needs": [
+     "Doctorate degree in Electrical Engineering or related field with atleast 1 year of experience or a Master’s degree in Electrical Engineering or related field with at…",
+     "Demonstrated expertise in power system operation and optimization.",
+     "Strong expertise in power system simulation and analysis"
+    ]
+   }
+  },
+  {
+   "title": "Staff Data Scientist - AI",
+   "company": "GE Aerospace",
+   "location": "Bengaluru",
+   "posted": "2026-11-30",
+   "url": "https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Bengaluru/Staff-Data-Scientist---AI_R5043830-1",
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "Agents",
+     "RAG",
+     "LLMs",
+     "Generative AI",
+     "AWS",
+     "GCP"
+    ],
+    "needs": [
+     "Bachelor's in Engineering/Technology/Aerospace or \"STEM\" Majors with a minimum of 8 years of experience",
+     "Hands-on with modern AI development tooling: GitHub Copilot, Claude Code/Desktop, LLM orchestration frameworks, agent frameworks, vector databases, and…",
+     "Experience developing MCP-based applications, servers, or integrations, including connecting agents with tools and data while addressing security and access-control…"
     ]
    }
   },
@@ -463,10 +805,37 @@
    }
   },
   {
+   "title": "Data Scientist",
+   "company": "HP",
+   "location": "Bengaluru",
+   "posted": "2026-11-29",
+   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Scientist_3170577-1",
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "Python",
+     "SQL",
+     "GCP",
+     "Azure",
+     "Databricks"
+    ],
+    "needs": [
+     "Experience in working collaboratively with cross-functional teams to develop appropriate analytical models and identify incremental revenue margin/ productivity…",
+     "Experience in marketing/sales strategies, analyzing data and identifying insights to optimize and develop campaigns, identifying opportunities to improve campaign…",
+     "3+ years of work experience in related field."
+    ]
+   }
+  },
+  {
    "title": "Machine Learning Engineer",
    "company": "HP",
    "location": "Bengaluru",
-   "posted": "2026-11-28",
+   "posted": "2026-11-27",
    "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Machine-Learning-Engineer_3171594-1",
    "exp": [
     2,
@@ -485,144 +854,6 @@
     "needs": [
      "Four-year or Graduate Degree in Computer Science, Statistics, Mathematics, Data Science, or any other related discipline or commensurate work experience or demonstrated…",
      "Typically has 2-4 years of work experience, preferably in computer programming languages, machine learning, algorithms, statistical methods, or a related field or an…"
-    ]
-   }
-  },
-  {
-   "title": "Senior Engineer AI-ML",
-   "company": "Citi",
-   "location": "Pune",
-   "posted": "2026-11-28",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Senior-Engineer-AI-ML_26986557",
-   "exp": [
-    6,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Generative AI",
-     "Python",
-     "Agents",
-     "NLP",
-     "PyTorch",
-     "TensorFlow"
-    ],
-    "needs": [
-     "6+ years of relevant experience in AL, ML with strong proficiency in Python programming and experience with libraries such as NumPy, Pandas, Scikit-learn, TensorFlow…",
-     "Hands-on experience with Machine Learning, Generative AI, and Agentic AI systems.",
-     "Experience with Natural Language Processing (NLP), computer vision, or other AI domains."
-    ]
-   }
-  },
-  {
-   "title": "SENIOR, DATA SCIENTIST",
-   "company": "Walmart Global Tech",
-   "location": "Bengaluru",
-   "posted": "2026-11-27",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/SENIOR--DATA-SCIENTIST_R-2698727",
-   "exp": [
-    1,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Optimisation",
-     "Statistics",
-     "Time series"
-    ],
-    "needs": [
-     "Minimum Qualifications:Option 1- Bachelor's degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology, or related field and 3…",
-     "Option 2- Master's degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology, or related field and 1 years' experience in an…"
-    ]
-   }
-  },
-  {
-   "title": "Sr Data Scientist",
-   "company": "PayPal",
-   "location": "2 locations in India",
-   "posted": "2026-11-27",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Data-Scientist_R0139152",
-   "exp": [
-    3,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "needs": [
-     "3+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience.",
-     "A strong understanding of fraud risk, including how fraud patterns evolve and how to respond to emerging threats."
-    ]
-   }
-  },
-  {
-   "title": "GenAI and ML Ops Engineer",
-   "company": "GE HealthCare",
-   "location": "Bengaluru",
-   "posted": "2026-11-27",
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/GenAI-and-ML-Ops-Engineer_R4049991-1",
-   "exp_from": "none",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "Python",
-     "Optimisation"
-    ],
-    "needs": [
-     "Education Qualification Bachelor's Degree in Computer Science or “STEM” Majors (Science, Technology, Engineering and Math) with advanced experience."
-    ]
-   }
-  },
-  {
-   "title": "Machine Learning Engineer III",
-   "company": "Expedia",
-   "location": "Bengaluru",
-   "posted": "2026-11-27",
-   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Machine-Learning-Engineer-III_R-111412",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "PyTorch",
-     "TensorFlow",
-     "Spark",
-     "Deep learning",
-     "MLOps"
-    ],
-    "needs": [
-     "5+ years of relevant professional experience with end-to-end machine learning engineering pipelines in production (feature engineering, model training, validation…",
-     "Bachelor’s or Master’s degree in a technical field (e.g., Computer Science) or equivalent relevant work experience.",
-     "Proficiency with ML libraries such as PyTorch and/or TensorFlow, and experience integrating models into production services for inference at scale."
-    ]
-   }
-  },
-  {
-   "title": "Data Scientist II",
-   "company": "Expedia",
-   "location": "Bengaluru",
-   "posted": "2026-11-27",
-   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II_R-110969",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "Causal inference",
-     "A/B testing",
-     "Python",
-     "SQL",
-     "scikit-learn"
-    ],
-    "needs": [
-     "5+ years of hands-on industry experience applying statistics, causal inference, or experimentation to real-world business or product problems.",
-     "Experimentation & Causal Inference: Deep expertise in experimental design (A/B testing, sequential testing, power analysis) and causal inference methods (e.g.…"
     ]
    }
   },
@@ -654,29 +885,29 @@
    }
   },
   {
-   "title": "Lead AI Engineer - Vice President",
-   "company": "Deutsche Bank",
-   "location": "Bengaluru",
+   "title": "Senior Engineer AI-ML",
+   "company": "Citi",
+   "location": "Pune",
    "posted": "2026-11-27",
-   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Bangalore-Velankani-ISC/Lead-AI-Engineer---Vice-President_R0420386-1",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Senior-Engineer-AI-ML_26986557",
    "exp": [
-    8,
+    6,
     null
    ],
-   "exp_from": "title",
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Generative AI",
+     "Python",
      "Agents",
-     "LLMs",
-     "RAG",
-     "A/B testing",
-     "Python"
+     "NLP",
+     "PyTorch",
+     "TensorFlow"
     ],
     "needs": [
-     "Relevant professional experience designing and implementing production technology solutions, including recent hands-on delivery of AI, machine-learning or generative-AI…",
-     "Bachelor’s or master’s degree in computer science, Engineering",
-     "Strong hands-on software engineering experience in Python and API/service development, with disciplined use of source control, automated testing and code review."
+     "6+ years of relevant experience in AL, ML with strong proficiency in Python programming and experience with libraries such as NumPy, Pandas, Scikit-learn, TensorFlow…",
+     "Hands-on experience with Machine Learning, Generative AI, and Agentic AI systems.",
+     "Experience with Natural Language Processing (NLP), computer vision, or other AI domains."
     ]
    }
   },
@@ -752,78 +983,43 @@
    }
   },
   {
-   "title": "Data Scientist",
-   "company": "eBay",
-   "location": "Bengaluru",
-   "posted": "2026-11-26",
-   "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Data-Scientist_R0077651",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Python",
-     "SQL",
-     "LLMs",
-     "Agents",
-     "NLP"
-    ],
-    "needs": [
-     "Educational Background & Experience : BA/BS degree with 5+ years (or Masters/PhD with 3+ years) of relevant experience across at least two areas such as Quantitative…",
-     "Technical Skills : Proficiency in programming (Python/R) and data querying (SQL), and experience building dashboards and self-serve reporting in BI tools.",
-     "Prior experience in customer experience, customer service or contact center operations, or service analytics."
-    ]
-   }
-  },
-  {
-   "title": "SENIOR MANAGER, DATA SCIENCE",
+   "title": "SENIOR, DATA SCIENTIST",
    "company": "Walmart Global Tech",
    "location": "Bengaluru",
    "posted": "2026-11-26",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR-MANAGER--DATA-SCIENCE_R-2688549",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/SENIOR--DATA-SCIENTIST_R-2698727",
    "exp": [
-    13,
+    1,
     null
    ],
    "exp_from": "jd",
    "jd": {
     "skills": [
+     "Optimisation",
      "Statistics",
-     "Python",
-     "Generative AI",
-     "Deep learning",
-     "PyTorch",
-     "TensorFlow"
+     "Time series"
     ],
     "needs": [
-     "You have 13+ years experience in design, development, deployment, and maintenance of highly scalable, robust, and user-centric GenAI /AI /ML products and applications",
-     "You have a bachelors/masters degree in computer science, information technology, engineering, statistics, economics, mathematics, or related area",
-     "You have excellent industry experience in production-grade AI/ML system development with major technology companies or AI-native start-ups."
+     "Minimum Qualifications:Option 1- Bachelor's degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology, or related field and 3…",
+     "Option 2- Master's degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology, or related field and 1 years' experience in an…"
     ]
    }
   },
   {
-   "title": "Research Engineer",
-   "company": "Quantiphi",
+   "title": "Sr Data Scientist",
+   "company": "PayPal",
    "location": "2 locations in India",
    "posted": "2026-11-26",
-   "url": "https://quantiphi.wd1.myworkdayjobs.com/Careers_at_Quantiphi/job/IN-KA-Bengaluru/Research-Engineer_JR10775",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Data-Scientist_R0139152",
    "exp": [
     3,
     null
    ],
    "exp_from": "jd",
    "jd": {
-    "skills": [
-     "Python",
-     "AWS",
-     "Optimisation"
-    ],
     "needs": [
-     "Required Skills Bachelor’s or Master’s degree with 3+ years of relevant industry experience, or a PhD in Quantum Computing, Physics, Chemistry, Computer Science…",
-     "Strong hands-on engineering experience in Python and modern software development practices, including clean code, testing, version control, documentation, and…"
+     "3+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience.",
+     "A strong understanding of fraud risk, including how fraud patterns evolve and how to respond to emerging threats."
     ]
    }
   },
@@ -909,11 +1105,29 @@
    }
   },
   {
-   "title": "Sr Data Scientist",
-   "company": "GE Vernova",
+   "title": "GenAI and ML Ops Engineer",
+   "company": "GE HealthCare",
    "location": "Bengaluru",
    "posted": "2026-11-26",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Sr-Data-Scientist_R5059764",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/GenAI-and-ML-Ops-Engineer_R4049991-1",
+   "exp_from": "none",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "Python",
+     "Optimisation"
+    ],
+    "needs": [
+     "Education Qualification Bachelor's Degree in Computer Science or “STEM” Majors (Science, Technology, Engineering and Math) with advanced experience."
+    ]
+   }
+  },
+  {
+   "title": "Machine Learning Engineer III",
+   "company": "Expedia",
+   "location": "Bengaluru",
+   "posted": "2026-11-26",
+   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Machine-Learning-Engineer-III_R-111412",
    "exp": [
     5,
     null
@@ -921,125 +1135,69 @@
    "exp_from": "jd",
    "jd": {
     "skills": [
-     "MLOps",
-     "LLMs",
-     "Generative AI",
-     "RAG",
-     "Agents",
-     "SQL"
+     "PyTorch",
+     "TensorFlow",
+     "Spark",
+     "Deep learning",
+     "MLOps"
     ],
     "needs": [
-     "Bachelor’s degree in Computer Science or a STEM field with a minimum of 5 years of relevant experience. A Master’s or PhD in a quantitative field is preferred.",
-     "DevOps & Containerization: Working knowledge of containerization, orchestration, and software engineering principles (e.g., Docker, Kubernetes).",
-     "Services Integration: Experience translating complex algorithms into commercially viable APIs, microservices, and integrated production services; familiarity with…"
+     "5+ years of relevant professional experience with end-to-end machine learning engineering pipelines in production (feature engineering, model training, validation…",
+     "Bachelor’s or Master’s degree in a technical field (e.g., Computer Science) or equivalent relevant work experience.",
+     "Proficiency with ML libraries such as PyTorch and/or TensorFlow, and experience integrating models into production services for inference at scale."
     ]
    }
   },
   {
-   "title": "Staff AI Application Engineer",
-   "company": "GE HealthCare",
+   "title": "Data Scientist II",
+   "company": "Expedia",
    "location": "Bengaluru",
    "posted": "2026-11-26",
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Staff-AI-Application-Engineer_R4049717-1",
+   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II_R-110969",
    "exp": [
-    3,
-    5
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "AWS",
-     "Azure",
-     "LLMs",
-     "LangChain",
-     "Docker",
-     "GCP"
-    ],
-    "needs": [
-     "Education: Master’s or PhD degree (or equivalent experience) in Computer Science, Software Engineering, Artificial Intelligence, or related STEM field.",
-     "Experience: 3–5 years of hands-on experience developing and deploying AI-powered or data-driven applications in enterprise environments.",
-     "Experience: 3–5 years of hands-on experience developing and deploying AI-powered or data-driven applications in enterprise environments."
-    ]
-   }
-  },
-  {
-   "title": "Senior Data Scientist (5 to 8 Years)",
-   "company": "Fractal Analytics",
-   "location": "5 locations in India",
-   "posted": "2026-11-26",
-   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Senior-Data-Scientist--Data-Scientist--3-to-9yrs_SR-21926",
-   "exp": [
-    6,
+    5,
     null
    ],
    "exp_from": "jd",
    "jd": {
     "skills": [
-     "GCP",
-     "MLOps",
+     "Statistics",
+     "Causal inference",
+     "A/B testing",
      "Python",
-     "Spark",
-     "Azure",
-     "Databricks"
-    ],
-    "needs": [
-     "Brings 6+ years of deep data science experience.",
-     "Strong knowledge of machine learning and statistical modeling techniques in a in a clouds-based environment such as GCP, Azure, Amazon, Databricks",
-     "Experience with programming languages such as Python, R, Spark"
-    ]
-   }
-  },
-  {
-   "title": "Generative AI Software Engineer",
-   "company": "Citi",
-   "location": "Pune",
-   "posted": "2026-11-26",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Generative-AI-Software-Engineer_261001423",
-   "exp": [
-    7,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "Generative AI",
-     "Python",
-     "Agents",
-     "LangChain",
+     "SQL",
      "scikit-learn"
     ],
     "needs": [
-     "7+ years of software engineering experience building enterprise-grade applications and platforms.",
-     "Strong proficiency in Python and modern AI development frameworks such as FastAPI, Flask, Pandas, Scikit-learn, Hugging Face, LangChain, and LangGraph.",
-     "Hands-on experience building Generative AI applications using proprietary and open-weight LLMs."
+     "5+ years of hands-on industry experience applying statistics, causal inference, or experimentation to real-world business or product problems.",
+     "Experimentation & Causal Inference: Deep expertise in experimental design (A/B testing, sequential testing, power analysis) and causal inference methods (e.g.…"
     ]
    }
   },
   {
-   "title": "GenAI Agentic AI Engg Lead- AVP - PUNE",
-   "company": "Citi",
-   "location": "Pune",
+   "title": "Lead AI Engineer - Vice President",
+   "company": "Deutsche Bank",
+   "location": "Bengaluru",
    "posted": "2026-11-26",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/GenAI-Agentic-AI-Engg-Lead--AVP---PUNE_261007454",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Bangalore-Velankani-ISC/Lead-AI-Engineer---Vice-President_R0420386-1",
    "exp": [
     8,
     null
    ],
-   "exp_from": "jd",
+   "exp_from": "title",
    "jd": {
     "skills": [
-     "RAG",
-     "Agents",
-     "Deep learning",
      "Generative AI",
-     "NLP",
-     "Fine-tuning"
+     "Agents",
+     "LLMs",
+     "RAG",
+     "A/B testing",
+     "Python"
     ],
     "needs": [
-     "Strong understanding of Model Risk Management (MRM) and Fair Lending (FL) guidelines for LLM based solutions",
-     "8+ years of experience in machine learning and deep learning, with a focus on generative AI solution design and development.",
-     "Strong proficiency in Python and deep learning frameworks such as TensorFlow, PyTorch, or Keras."
+     "Relevant professional experience designing and implementing production technology solutions, including recent hands-on delivery of AI, machine-learning or generative-AI…",
+     "Bachelor’s or master’s degree in computer science, Engineering",
+     "Strong hands-on software engineering experience in Python and API/service development, with disciplined use of source control, automated testing and code review."
     ]
    }
   },
@@ -1053,36 +1211,64 @@
    "jd": {}
   },
   {
-   "title": "STAFF, DATA SCIENTIST",
-   "company": "Walmart Global Tech",
+   "title": "Data Scientist",
+   "company": "eBay",
    "location": "Bengaluru",
    "posted": "2026-11-25",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--DATA-SCIENTIST_R-2713980",
+   "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Data-Scientist_R0077651",
    "exp": [
-    4,
+    5,
     null
    ],
    "exp_from": "jd",
    "jd": {
     "skills": [
-     "Optimisation",
-     "Statistics",
      "Python",
-     "SQL"
+     "SQL",
+     "LLMs",
+     "Agents",
+     "NLP"
     ],
     "needs": [
-     "Hands-on experience applying data science and analytics to retail inventory problems, such as inventory optimization, replenishment, safety stock, or product…",
-     "Strong understanding of retail inventory and replenishment concepts, including demand, lead times, service levels, inventory flow, and the trade-offs between inventory…",
-     "Experience designing, building, and validating statistical, optimization, or simulation models to solve inventory or supply chain problems."
+     "Educational Background & Experience : BA/BS degree with 5+ years (or Masters/PhD with 3+ years) of relevant experience across at least two areas such as Quantitative…",
+     "Technical Skills : Proficiency in programming (Python/R) and data querying (SQL), and experience building dashboards and self-serve reporting in BI tools.",
+     "Prior experience in customer experience, customer service or contact center operations, or service analytics."
     ]
    }
   },
   {
-   "title": "Sr Machine Learning Engineer",
-   "company": "PayPal",
+   "title": "SENIOR MANAGER, DATA SCIENCE",
+   "company": "Walmart Global Tech",
    "location": "Bengaluru",
    "posted": "2026-11-25",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Machine-Learning-Engineer_R0139032",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR-MANAGER--DATA-SCIENCE_R-2688549",
+   "exp": [
+    13,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "Python",
+     "Generative AI",
+     "Deep learning",
+     "PyTorch",
+     "TensorFlow"
+    ],
+    "needs": [
+     "You have 13+ years experience in design, development, deployment, and maintenance of highly scalable, robust, and user-centric GenAI /AI /ML products and applications",
+     "You have a bachelors/masters degree in computer science, information technology, engineering, statistics, economics, mathematics, or related area",
+     "You have excellent industry experience in production-grade AI/ML system development with major technology companies or AI-native start-ups."
+    ]
+   }
+  },
+  {
+   "title": "Research Engineer",
+   "company": "Quantiphi",
+   "location": "2 locations in India",
+   "posted": "2026-11-25",
+   "url": "https://quantiphi.wd1.myworkdayjobs.com/Careers_at_Quantiphi/job/IN-KA-Bengaluru/Research-Engineer_JR10775",
    "exp": [
     3,
     null
@@ -1090,17 +1276,13 @@
    "exp_from": "jd",
    "jd": {
     "skills": [
-     "Agents",
-     "Optimisation",
      "Python",
-     "SQL",
-     "PyTorch",
-     "TensorFlow"
+     "AWS",
+     "Optimisation"
     ],
     "needs": [
-     "3+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience.",
-     "Experience with ML frameworks like TensorFlow, PyTorch, or scikit-learn.",
-     "Total 3 - 8 years of experience, of which 3+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience."
+     "Required Skills Bachelor’s or Master’s degree with 3+ years of relevant industry experience, or a PhD in Quantum Computing, Physics, Chemistry, Computer Science…",
+     "Strong hands-on engineering experience in Python and modern software development practices, including clean code, testing, version control, documentation, and…"
     ]
    }
   },
@@ -1150,53 +1332,83 @@
    }
   },
   {
-   "title": "AI Engineer",
-   "company": "Novartis",
-   "location": "Hyderabad",
-   "posted": "2026-11-25",
-   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Hyderabad-Office/AI-Engineer_REQ-10093342",
-   "exp": [
-    8,
-    12
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Agents",
-     "AWS",
-     "Python",
-     "Generative AI",
-     "LangChain",
-     "A/B testing"
-    ],
-    "needs": [
-     "Bachelor's degree in Computer Science, Artificial Intelligence, Machine Learning, Data Science, Engineering, or a related technical field, or equivalent practical…",
-     "8–12 years of overall software engineering, AI engineering, machine learning engineering, data engineering, or related technology experience, including significant…",
-     "Professional software development experience in Python and at least one additional language such as JavaScript/TypeScript or Java."
-    ]
-   }
-  },
-  {
-   "title": "Research Engineer - Power Systems",
+   "title": "Sr Data Scientist",
    "company": "GE Vernova",
    "location": "Bengaluru",
    "posted": "2026-11-25",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Engineer---Power-Systems_R5059493-2",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Sr-Data-Scientist_R5059764",
    "exp": [
-    1,
+    5,
     null
    ],
    "exp_from": "jd",
    "jd": {
     "skills": [
-     "Optimisation",
-     "Python",
-     "C++"
+     "MLOps",
+     "LLMs",
+     "Generative AI",
+     "RAG",
+     "Agents",
+     "SQL"
     ],
     "needs": [
-     "Doctorate degree in Electrical Engineering or related field with atleast 1 year of experience or a Master’s degree in Electrical Engineering or related field with at…",
-     "Demonstrated expertise in power system operation and, power system simulation and analysis, power system dynamics, transients, protection and stability. Understanding of…",
-     "Hands-on hardware design and build experience in power systems experimental set-up. Experience in system simulation tools such as PSCAD, Matlab/Simulink, DigSilent etc."
+     "Bachelor’s degree in Computer Science or a STEM field with a minimum of 5 years of relevant experience. A Master’s or PhD in a quantitative field is preferred.",
+     "DevOps & Containerization: Working knowledge of containerization, orchestration, and software engineering principles (e.g., Docker, Kubernetes).",
+     "Services Integration: Experience translating complex algorithms into commercially viable APIs, microservices, and integrated production services; familiarity with…"
+    ]
+   }
+  },
+  {
+   "title": "Staff AI Application Engineer",
+   "company": "GE HealthCare",
+   "location": "Bengaluru",
+   "posted": "2026-11-25",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Staff-AI-Application-Engineer_R4049717-1",
+   "exp": [
+    3,
+    5
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "AWS",
+     "Azure",
+     "LLMs",
+     "LangChain",
+     "Docker",
+     "GCP"
+    ],
+    "needs": [
+     "Education: Master’s or PhD degree (or equivalent experience) in Computer Science, Software Engineering, Artificial Intelligence, or related STEM field.",
+     "Experience: 3–5 years of hands-on experience developing and deploying AI-powered or data-driven applications in enterprise environments.",
+     "Experience: 3–5 years of hands-on experience developing and deploying AI-powered or data-driven applications in enterprise environments."
+    ]
+   }
+  },
+  {
+   "title": "Senior Data Scientist (5 to 8 Years)",
+   "company": "Fractal Analytics",
+   "location": "5 locations in India",
+   "posted": "2026-11-25",
+   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Senior-Data-Scientist--Data-Scientist--3-to-9yrs_SR-21926",
+   "exp": [
+    6,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "GCP",
+     "MLOps",
+     "Python",
+     "Spark",
+     "Azure",
+     "Databricks"
+    ],
+    "needs": [
+     "Brings 6+ years of deep data science experience.",
+     "Strong knowledge of machine learning and statistical modeling techniques in a in a clouds-based environment such as GCP, Azure, Amazon, Databricks",
+     "Experience with programming languages such as Python, R, Spark"
     ]
    }
   },
@@ -1224,110 +1436,56 @@
    }
   },
   {
-   "title": "Data Science and AI Engineering Lead​, VP",
-   "company": "Deutsche Bank",
+   "title": "Generative AI Software Engineer",
+   "company": "Citi",
    "location": "Pune",
    "posted": "2026-11-25",
-   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Data-Science-and-AI-Engineering-Lead---VP_R0453375",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Generative-AI-Software-Engineer_261001423",
    "exp": [
-    18,
+    7,
     null
    ],
    "exp_from": "jd",
    "jd": {
     "skills": [
-     "LangChain",
-     "Python",
-     "GCP",
-     "Optimisation",
-     "SQL",
-     "PyTorch"
-    ],
-    "needs": [
-     "Experience with front-to-back AI solution design and architecture, particularly the design of agentic AI solutions",
-     "Demonstrable experience with data / feature engineering, data product creation, and modern data solutions such as BigQuery, Looker, PostgreSQL, Pinecone, Spark, MongoDB…",
-     "Strong knowledge of current best practice for AI risk management across the solution lifecycle, and how to leverage technology to implement these controls (e.g. from…"
-    ]
-   }
-  },
-  {
-   "title": "Research Engineer, Post-Training & Vision-Language Models",
-   "company": "Cohesity",
-   "location": "Bengaluru",
-   "posted": "2026-11-25",
-   "url": "https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Bangalore---India-Office/Research-Engineer--Post-Training---Vision-Language-Models_R05337",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Fine-tuning",
-     "AWS",
-     "GCP",
-     "Agents",
-     "Python",
-     "PyTorch"
-    ],
-    "needs": [
-     "5+ years of professional experience in machine learning engineering or research.",
-     "Hands-on experience training, fine-tuning, using RL techniques or evaluating large language or vision-language models.",
-     "Master’s degree or PhD in Computer Science, Machine Learning, or a related field preferred."
-    ]
-   }
-  },
-  {
-   "title": "Machine Learning Engineering Technical Leader",
-   "company": "Cisco",
-   "location": "Hyderabad",
-   "posted": "2026-11-25",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Hyderabad-India/Machine-Learning-Engineering-Technical-Leader_2027055-1",
-   "exp": [
-    10,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
+     "LLMs",
      "Generative AI",
-     "LLMs",
-     "Agents",
      "Python",
-     "Kubernetes",
-     "AWS"
+     "Agents",
+     "LangChain",
+     "scikit-learn"
     ],
     "needs": [
-     "10+ years of industry experience in software engineering and backend development with strong proficiency in Python (preferred) or Java .",
-     "Experience building API-driven and event-driven services for AI inference, agent orchestration, tool invocation, and data pipelines.",
-     "Hands-on experience with Generative AI and Large Language Models (LLMs)"
+     "7+ years of software engineering experience building enterprise-grade applications and platforms.",
+     "Strong proficiency in Python and modern AI development frameworks such as FastAPI, Flask, Pandas, Scikit-learn, Hugging Face, LangChain, and LangGraph.",
+     "Hands-on experience building Generative AI applications using proprietary and open-weight LLMs."
     ]
    }
   },
   {
-   "title": "AI Engineer",
-   "company": "Cisco",
-   "location": "Bengaluru",
+   "title": "GenAI Agentic AI Engg Lead- AVP - PUNE",
+   "company": "Citi",
+   "location": "Pune",
    "posted": "2026-11-25",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/AI-Engineer_2028964-1",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/GenAI-Agentic-AI-Engg-Lead--AVP---PUNE_261007454",
    "exp": [
-    3,
+    8,
     null
    ],
    "exp_from": "jd",
    "jd": {
     "skills": [
-     "LLMs",
-     "Agents",
-     "Python",
      "RAG",
-     "Spark",
-     "Airflow"
+     "Agents",
+     "Deep learning",
+     "Generative AI",
+     "NLP",
+     "Fine-tuning"
     ],
     "needs": [
-     "3 years of experience in Software Engineering, Data Science, or a related technical field.",
-     "Bachelor’s degree in Computer Science, Data Science, Engineering, or equivalent practical experience.",
-     "Experience building and deploying LLM-powered applications or AI agents in a production environment."
+     "Strong understanding of Model Risk Management (MRM) and Fair Lending (FL) guidelines for LLM based solutions",
+     "8+ years of experience in machine learning and deep learning, with a focus on generative AI solution design and development.",
+     "Strong proficiency in Python and deep learning frameworks such as TensorFlow, PyTorch, or Keras."
     ]
    }
   },
@@ -1433,27 +1591,27 @@
    }
   },
   {
-   "title": "Data science Lead/Manager",
-   "company": "eBay",
+   "title": "STAFF, DATA SCIENTIST",
+   "company": "Walmart Global Tech",
    "location": "Bengaluru",
    "posted": "2026-11-24",
-   "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Data-science-Lead-Manager_R0076386",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--DATA-SCIENTIST_R-2713980",
    "exp": [
-    7,
+    4,
     null
    ],
-   "exp_from": "title",
+   "exp_from": "jd",
    "jd": {
     "skills": [
+     "Optimisation",
      "Statistics",
-     "A/B testing",
      "Python",
      "SQL"
     ],
     "needs": [
-     "Hands-on experience with basic statistical",
-     "Strong understanding of A/B testing, experimentation, and measurement",
-     "Interest or experience in AI/GenAI applications in analytics"
+     "Hands-on experience applying data science and analytics to retail inventory problems, such as inventory optimization, replenishment, safety stock, or product…",
+     "Strong understanding of retail inventory and replenishment concepts, including demand, lead times, service levels, inventory flow, and the trade-offs between inventory…",
+     "Experience designing, building, and validating statistical, optimization, or simulation models to solve inventory or supply chain problems."
     ]
    }
   },
@@ -1484,38 +1642,11 @@
    }
   },
   {
-   "title": "Senior Machine Learning Engineer",
-   "company": "Quantiphi",
+   "title": "Sr Machine Learning Engineer",
+   "company": "PayPal",
    "location": "Bengaluru",
    "posted": "2026-11-24",
-   "url": "https://quantiphi.wd1.myworkdayjobs.com/Careers_at_Quantiphi/job/IN-KA-Bengaluru/Senior-Machine-Learning-Engineer_JR10864",
-   "exp": [
-    2,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Deep learning",
-     "Python",
-     "TensorFlow",
-     "GCP",
-     "LLMs",
-     "Reinforcement learning"
-    ],
-    "needs": [
-     "Education level: Bachelor’s or Master’s degree in Mechanical/Chemical/Materials or relevant stream",
-     "Preferred work experience: 2+ yrs of research experience post graduation (in applied ML research)",
-     "Hands-on experience in developing and deploying models with various deep learning architectures such as physics-informed neural networks, neural operators in engineering…"
-    ]
-   }
-  },
-  {
-   "title": "Research Engineer",
-   "company": "Quantiphi",
-   "location": "2 locations in India",
-   "posted": "2026-11-24",
-   "url": "https://quantiphi.wd1.myworkdayjobs.com/Careers_at_Quantiphi/job/IN-KA-Bengaluru/Research-Engineer_JR9674",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Machine-Learning-Engineer_R0139032",
    "exp": [
     3,
     null
@@ -1523,44 +1654,17 @@
    "exp_from": "jd",
    "jd": {
     "skills": [
-     "LLMs",
+     "Agents",
+     "Optimisation",
      "Python",
+     "SQL",
      "PyTorch",
-     "GCP",
-     "Generative AI",
-     "Agents"
-    ],
-    "needs": [
-     "Minimum work experience required : from new graduates to 3+ yrs of research experience post graduation",
-     "Hands-on experience in developing and improving Large Language Models and related techniques (finetuning / quantization / distillation / inference optimization / model…",
-     "Knowledge of Cloud-environments like GCP/Azure, ML frameworks like PyTorch, Agent-frameworks like Langchain, ADK etc., with good experience in large scale distributed…"
-    ]
-   }
-  },
-  {
-   "title": "Sr Machine Learning Engineer, Fraud (Crypto & Debit Card)",
-   "company": "PayPal",
-   "location": "2 locations in India",
-   "posted": "2026-11-24",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Machine-Learning-Engineer--Fraud--Crypto---Debit-Card-_R0139150",
-   "exp": [
-    3,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "PyTorch",
-     "TensorFlow",
-     "scikit-learn",
-     "AWS",
-     "GCP",
-     "Azure"
+     "TensorFlow"
     ],
     "needs": [
      "3+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience.",
      "Experience with ML frameworks like TensorFlow, PyTorch, or scikit-learn.",
-     "Familiarity with cloud platforms (AWS, Azure, GCP) and tools for data processing and model deployment."
+     "Total 3 - 8 years of experience, of which 3+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience."
     ]
    }
   },
@@ -1592,6 +1696,33 @@
    }
   },
   {
+   "title": "AI Engineer",
+   "company": "Novartis",
+   "location": "Hyderabad",
+   "posted": "2026-11-24",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Hyderabad-Office/AI-Engineer_REQ-10093342",
+   "exp": [
+    8,
+    12
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "Agents",
+     "AWS",
+     "Python",
+     "Generative AI",
+     "LangChain",
+     "A/B testing"
+    ],
+    "needs": [
+     "Bachelor's degree in Computer Science, Artificial Intelligence, Machine Learning, Data Science, Engineering, or a related technical field, or equivalent practical…",
+     "8–12 years of overall software engineering, AI engineering, machine learning engineering, data engineering, or related technology experience, including significant…",
+     "Professional software development experience in Python and at least one additional language such as JavaScript/TypeScript or Java."
+    ]
+   }
+  },
+  {
    "title": "Principal Applied Scientist",
    "company": "Microsoft",
    "location": "Bengaluru",
@@ -1605,38 +1736,62 @@
    "jd": {}
   },
   {
-   "title": "Gen AI and Data Engineer - Assistant Vice President",
-   "company": "Citi",
-   "location": "Pune",
+   "title": "Research Engineer - Power Systems",
+   "company": "GE Vernova",
+   "location": "Bengaluru",
    "posted": "2026-11-24",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Gen-AI-and-Data-Engineer---Assistant-Vice-President_261009329",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Engineer---Power-Systems_R5059493-2",
    "exp": [
-    8,
+    1,
     null
    ],
    "exp_from": "jd",
    "jd": {
     "skills": [
-     "Generative AI",
-     "NLP",
-     "Vector databases",
-     "Statistics",
-     "LLMs",
-     "RAG"
+     "Optimisation",
+     "Python",
+     "C++"
     ],
     "needs": [
-     "Overall 8+ years of experience in Gen AI / AI ML and Data Engineering.",
-     "Mathematics & Statistics: Advanced knowledge of probability, statistics and linear algebra. Expertise in statistical modelling, hypothesis testing and experimental…",
-     "Experience with relational (SQL) and Vector databases."
+     "Doctorate degree in Electrical Engineering or related field with atleast 1 year of experience or a Master’s degree in Electrical Engineering or related field with at…",
+     "Demonstrated expertise in power system operation and, power system simulation and analysis, power system dynamics, transients, protection and stability. Understanding of…",
+     "Hands-on hardware design and build experience in power systems experimental set-up. Experience in system simulation tools such as PSCAD, Matlab/Simulink, DigSilent etc."
     ]
    }
   },
   {
-   "title": "Senior Machine learning Engineer",
-   "company": "Bosch",
+   "title": "Data Science and AI Engineering Lead​, VP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "posted": "2026-11-24",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Data-Science-and-AI-Engineering-Lead---VP_R0453375",
+   "exp": [
+    18,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "LangChain",
+     "Python",
+     "GCP",
+     "Optimisation",
+     "SQL",
+     "PyTorch"
+    ],
+    "needs": [
+     "Experience with front-to-back AI solution design and architecture, particularly the design of agentic AI solutions",
+     "Demonstrable experience with data / feature engineering, data product creation, and modern data solutions such as BigQuery, Looker, PostgreSQL, Pinecone, Spark, MongoDB…",
+     "Strong knowledge of current best practice for AI risk management across the solution lifecycle, and how to leverage technology to implement these controls (e.g. from…"
+    ]
+   }
+  },
+  {
+   "title": "Research Engineer, Post-Training & Vision-Language Models",
+   "company": "Cohesity",
    "location": "Bengaluru",
-   "posted": "2026-11-23",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163145558",
+   "posted": "2026-11-24",
+   "url": "https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Bangalore---India-Office/Research-Engineer--Post-Training---Vision-Language-Models_R05337",
    "exp": [
     5,
     null
@@ -1644,17 +1799,71 @@
    "exp_from": "jd",
    "jd": {
     "skills": [
-     "Deep learning",
-     "Azure",
-     "Kubernetes",
-     "SQL",
+     "Fine-tuning",
+     "AWS",
+     "GCP",
+     "Agents",
      "Python",
      "PyTorch"
     ],
     "needs": [
-     "Education: Bachelor’s degree in Computer Science, Electrical Engineering, or a related field. An advanced degree is an advantage.",
-     "Experience: 5+ years of industry experience in MLOps, Data Engineering, or Software Infrastructure, with a focus on Deep Learning systems.",
-     "Programming & Software Design: Expert-level proficiency in Python with a strong emphasis on clean software design, object-oriented programming, and architectural…"
+     "5+ years of professional experience in machine learning engineering or research.",
+     "Hands-on experience training, fine-tuning, using RL techniques or evaluating large language or vision-language models.",
+     "Master’s degree or PhD in Computer Science, Machine Learning, or a related field preferred."
+    ]
+   }
+  },
+  {
+   "title": "Machine Learning Engineering Technical Leader",
+   "company": "Cisco",
+   "location": "Hyderabad",
+   "posted": "2026-11-24",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Hyderabad-India/Machine-Learning-Engineering-Technical-Leader_2027055-1",
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "Generative AI",
+     "LLMs",
+     "Agents",
+     "Python",
+     "Kubernetes",
+     "AWS"
+    ],
+    "needs": [
+     "10+ years of industry experience in software engineering and backend development with strong proficiency in Python (preferred) or Java .",
+     "Experience building API-driven and event-driven services for AI inference, agent orchestration, tool invocation, and data pipelines.",
+     "Hands-on experience with Generative AI and Large Language Models (LLMs)"
+    ]
+   }
+  },
+  {
+   "title": "AI Engineer",
+   "company": "Cisco",
+   "location": "Bengaluru",
+   "posted": "2026-11-24",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/AI-Engineer_2028964-1",
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "Agents",
+     "Python",
+     "RAG",
+     "Spark",
+     "Airflow"
+    ],
+    "needs": [
+     "3 years of experience in Software Engineering, Data Science, or a related technical field.",
+     "Bachelor’s degree in Computer Science, Data Science, Engineering, or equivalent practical experience.",
+     "Experience building and deploying LLM-powered applications or AI agents in a production environment."
     ]
    }
   }
