@@ -244,3 +244,57 @@ export const GENS = {
   },
   H10: (h, n) => ({ staff: h.shuffle([...Array(n)].map((_, i) => [i + 1, `${NAMES[i % NAMES.length]}-${i + 1}`, i === 0 ? null : h.int(1, Math.max(1, Math.min(i, Math.ceil(n / 3))))])) }),
 };
+
+const fmtTs = (ms) => new Date(ms).toISOString().slice(0, 19).replace("T", " ");
+const STEP = (h, startIso, n, maxGapMin) => { let t = new Date(startIso + "Z").getTime(); return [...Array(n)].map(() => (t += h.int(1, maxGapMin) * 60000)); };
+Object.assign(GENS, {
+  M31: (h, n) => {
+    const months = h.int(1, 12), rows = []; let id = 1;
+    for (let m = 1; m <= months; m++) {
+      const mm = String(m).padStart(2, "0");
+      for (let k = 0; k < h.int(1, Math.max(1, Math.floor(n / months))); k++) rows.push([id++, h.int(1, 5), "debit", h.money(5, 400), `2026-${mm}-${h.pad(h.int(1, 28))} ${h.pad(h.int(0, 23))}:${h.pad(h.int(0, 59))}:00`]);
+      if (h.chance(0.5)) rows.push([id++, h.int(1, 5), "credit", h.money(5, 600), `2026-${mm}-15 12:00:00`]);
+    }
+    if (h.chance(0.5)) rows.push([id++, 1, "debit", h.money(5, 900), "2025-12-31 23:59:59"]);
+    if (h.chance(0.5)) rows.push([id++, 1, "debit", h.money(5, 900), "2027-01-01 00:00:00"]);
+    return { transactions: h.shuffle(rows) };
+  },
+  M32: (h, n) => {
+    const cats = ["groceries", "travel", "cloud", "dining", "books", "fuel"].slice(0, h.int(1, 6)), rows = [];
+    for (let i = 1; i <= n; i++) { const c = h.pick(cats); rows.push([i, h.int(1, 6), c, "debit", h.money(5, 300), h.ts("2026-04-01", 30)]); }
+    for (let i = 1; i <= Math.floor(n / 5); i++) rows.push([n + i, h.int(1, 6), rows[h.int(0, n - 1)][2], "refund", h.money(1, 4), h.ts("2026-04-01", 30)]);
+    return { card_spend: rows };
+  },
+  M33: (h, n) => ({ account_txns: h.uniq(n, () => h.ts("2025-11-01", 200)).map((t, i) => [i + 1, h.int(1, Math.max(2, Math.floor(n / 4))), h.money(1, 300), t]) }),
+  M34: (h, n) => ({ card_txns: h.uniq(n, () => h.ts("2026-01-01", 150)).map((t, i) => [i + 1, h.int(1, Math.max(2, Math.floor(n / 3))), h.money(5, 500), t]) }),
+  H11: (h, n) => {
+    const k = Math.max(1, Math.floor(n / 5)), acc = [...Array(k)].map((_, i) => [i + 1, h.money(0, 300)]), rows = [];
+    let id = 1;
+    for (let a = 1; a <= k; a++) for (const t of STEP(h, "2026-05-01T00:00:00", h.int(1, Math.max(1, Math.floor(n / k))), 3000)) {
+      rows.push([id++, a, h.chance(0.6) ? "debit" : "credit", h.money(1, 200), fmtTs(t)]);
+      if (h.chance(0.15)) rows.push([id++, a, h.chance(0.5) ? "debit" : "credit", h.money(1, 200), fmtTs(t)]);
+    }
+    return { accounts: acc, account_txns: h.shuffle(rows) };
+  },
+  H12: (h, n) => {
+    const rows = []; let id = 1;
+    for (let a = 1; a <= Math.max(1, Math.floor(n / 6)); a++) {
+      const base = h.int(5, 80);
+      for (const t of STEP(h, "2026-06-01T00:00:00", h.int(2, 10), 2000)) rows.push([id++, a, (h.chance(0.15) ? base * h.int(3, 8) : h.int(Math.ceil(base / 2), base * 2)).toFixed(2), fmtTs(t)]);
+    }
+    return { card_txns: h.shuffle(rows) };
+  },
+  H13: (h, n) => {
+    const rows = []; let id = 1;
+    for (let a = 1; a <= Math.max(1, Math.floor(n / 5)); a++) {
+      const exact = h.chance(0.35); // some accounts land on exactly 1,000.00
+      STEP(h, "2026-01-01T00:00:00", h.int(exact ? 2 : 1, 8), 9000).forEach((t, k) => rows.push([id++, a, exact && k < 2 ? (k ? "600.00" : "400.00") : h.money(10, 450), fmtTs(t)]));
+    }
+    return { card_txns: h.shuffle(rows) };
+  },
+  H14: (h, n) => {
+    const rows = [];
+    for (let a = 1; a <= h.int(1, 4); a++) for (const d of h.shuffle([...Array(30).keys()]).slice(0, h.int(1, Math.max(1, Math.floor(n / 2))))) rows.push([a, h.day("2026-06-01", d), h.money(1, 120)]);
+    return { daily_card_spend: h.shuffle(rows) };
+  },
+});

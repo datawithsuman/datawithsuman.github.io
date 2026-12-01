@@ -17,8 +17,8 @@ const lit = (v) => (v === null ? "NULL" : typeof v === "boolean" ? (v ? "TRUE" :
 const render = (data, order = (r) => r) => Object.entries(data).filter(([, rows]) => rows.length)
   .map(([t, rows]) => `INSERT INTO ${t} VALUES\n  ` + order(rows).map((r) => `(${r.map(lit).join(", ")})`).join(",\n  ") + ";").join("\n");
 
-const SETS = [["easy", "EASY", "tests_easy", "Easy"], ["medium", "MEDIUM", "tests_medium", "Medium"], ["hard", "HARD", "tests_hard", "Hard"]];
-const py = SETS.map(([mod, name, tmod]) => `import ${mod}, ${tmod}; out += [dict(q, difficulty='${SETS.find(s => s[0] === mod)[3]}', tests=${tmod}.TESTS.get(q['id'], [])) for q in ${mod}.${name}]`).join("\n");
+const SETS = [["easy", "EASY", "tests_easy", "Easy"], ["medium", "MEDIUM", "tests_medium", "Medium"], ["hard", "HARD", "tests_hard", "Hard"], ["bank", "BANK_MEDIUM", "tests_bank", "Medium"], ["bank", "BANK_HARD", "tests_bank", "Hard"]];
+const py = SETS.map(([mod, name, tmod, diff]) => `import ${mod}, ${tmod}; out += [dict(q, difficulty='${diff}', tests=${tmod}.TESTS.get(q['id'], [])) for q in ${mod}.${name}]`).join("\n");
 const raw = execFileSync("python3", ["-c", `import json\nout = []\n${py}\nprint(json.dumps(out))`], { cwd: new URL(".", import.meta.url).pathname });
 const questions = JSON.parse(raw);
 
