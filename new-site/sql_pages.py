@@ -70,7 +70,7 @@ def build(b):
     b.write("sql/index.html", html + b.foot_html(root))
 
     for i, q in enumerate(qs):
-        b.write(f'sql/{q["slug"]}/index.html', question_page(b, q, qs[i - 1] if i else None, qs[i + 1] if i + 1 < len(qs) else None))
+        b.write(f'sql/{q["slug"]}/index.html', question_page(b, q, qs[i - 1] if i else None, qs[i + 1] if i + 1 < len(qs) else None, qs, i))
 
 
 ICON = {
@@ -90,7 +90,7 @@ def icon(name, size=16):
             f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICON[name]}</svg>')
 
 
-def question_page(b, q, prv, nxt):
+def question_page(b, q, prv, nxt, qs, idx):
     root = "../../"
     payload = {"id": q["id"], "schema": q["schema"], "sample": q["sample"], "tables": q["tables"],
                "sampleExpected": q["sampleExpected"], "ordered": q.get("ordered", True),
@@ -102,6 +102,10 @@ def question_page(b, q, prv, nxt):
         + "".join(f"<tr><td>{esc(c)}</td><td>{esc(ty)}</td></tr>" for c, ty in t["columns"]) + "</tbody></table></div>"
         for t in q["tables"])
     example_in = "".join(f'<p class="sqa-tname"><code>{esc(t["name"])}</code></p>' + result_table_html([c for c, _ in t["columns"]], t["rows"]) for t in q["tables"])
+    drawer_rows = "".join(
+        f'<li><a href="../{x["slug"]}/" data-sql-id="{x["id"]}"{' aria-current="page"' if x is q else ""}><span class="sql-status" aria-hidden="true"></span>'
+        f'<span class="sqa-dr-title">{esc(x["title"])}</span>{diff_chip(x["difficulty"])}</a></li>'
+        for x in qs)
     nav_prev = f'<a class="sqa-icon" href="../{prv["slug"]}/" aria-label="Previous question: {esc(prv["title"])}" title="Previous question">{icon("prev")}</a>' if prv else f'<span class="sqa-icon is-off" aria-hidden="true">{icon("prev")}</span>'
     nav_next = f'<a class="sqa-icon sql-next" href="../{nxt["slug"]}/" aria-label="Next question: {esc(nxt["title"])}" title="Next question">{icon("next")}</a>' if nxt else f'<span class="sqa-icon is-off" aria-hidden="true">{icon("next")}</span>'
 
@@ -109,10 +113,16 @@ def question_page(b, q, prv, nxt):
     html = re.sub(r'<header class="site-head">.*?</header>\n', "", html, flags=re.S).replace("<body data-root", '<body class="sqa-body" data-root', 1)
     html += f"""<header class="sqa-bar">
 <div class="sqa-bar-l"><a class="sqa-brand" href="{root}" aria-label="AIML Rounds home">{b.LOGO}</a>
-<a class="sqa-list" href="../">{icon("list")}<span>SQL practice</span></a>{nav_prev}{nav_next}</div>
+<button type="button" class="sqa-list" id="sqlDrawerOpen" aria-haspopup="dialog" aria-controls="sqlDrawer">{icon("list")}<span>SQL practice</span></button><span class="sqa-arrows">{nav_prev}<span class="sqa-pos">{idx + 1} / {len(qs)}</span>{nav_next}</span></div>
 <div class="sqa-bar-c"><button type="button" class="sqa-run" id="sqlRun" disabled title="Run on the sample (Ctrl/⌘ + Enter)">{icon("play")}<span>Run</span></button><button type="button" class="sqa-submit" id="sqlSubmit" disabled title="Submit against all test cases (Ctrl/⌘ + ')">{icon("up")}<span>Submit</span></button></div>
 <div class="sqa-bar-r"><span class="sqa-engine" id="sqlEngine" aria-live="polite">Loading Postgres…</span></div>
 </header>
+<dialog class="sqa-drawer" id="sqlDrawer" aria-labelledby="sqlDrawerTitle">
+<div class="sqa-dr-head"><h2 id="sqlDrawerTitle">SQL practice</h2><span class="sqa-note" id="sqlDrawerSolved"></span><button type="button" class="sqa-icon" id="sqlDrawerClose" aria-label="Close the question list">✕</button></div>
+<div class="depth sqa-dr-filter" role="group" aria-label="Filter by difficulty"><button type="button" data-dr="all" aria-pressed="true">All</button><button type="button" data-dr="Easy" aria-pressed="false">Easy</button><button type="button" data-dr="Medium" aria-pressed="false">Medium</button><button type="button" data-dr="Hard" aria-pressed="false">Hard</button></div>
+<ul class="sqa-dr-list" id="sqlDrawerList">{drawer_rows}</ul>
+<a class="sqa-dr-all" href="../">Open the full list page →</a>
+</dialog>
 <main id="main" class="sqa">
 <section class="sqa-pane sqa-left" aria-label="Problem">
 <div class="sqa-tabs" role="tablist" aria-label="Problem">
