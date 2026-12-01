@@ -860,7 +860,8 @@ body.rm-open { overflow: hidden; }
 .sqa-run:disabled, .sqa-submit:disabled { opacity: .5; cursor: progress; }
 .sqa-engine { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-.sqa { --left: 44%; display: grid; grid-template-columns: minmax(0, var(--left)) 8px minmax(0, 1fr); padding: 0 8px 8px; min-height: 0; }
+.sqa { --left: 44%; display: grid; grid-template-columns: minmax(0, var(--left)) 8px minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); padding: 0 8px 8px; min-height: 0; overflow: hidden; }
+.sqa-left .sqa-scroll, .sqa-console .sqa-scroll { overscroll-behavior: contain; scrollbar-gutter: stable; }
 .sqa-right { --top: 58%; display: grid; grid-template-rows: minmax(0, var(--top)) 8px minmax(0, 1fr); min-height: 0; min-width: 0; }
 .sqa-pane { display: grid; grid-template-rows: auto 1fr; min-height: 0; min-width: 0; background: var(--surface); border: 1px solid #E2E5EA; border-radius: 8px; overflow: hidden; }
 .sqa-gutter { position: relative; touch-action: none; }
@@ -918,7 +919,7 @@ body.rm-open { overflow: hidden; }
 
 @media (max-width: 900px) {
   .sqa-body { height: auto; overflow: visible; }
-  .sqa { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .sqa { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; gap: 8px; overflow: visible; }
   .sqa-right { grid-template-rows: 380px auto; gap: 8px; }
   .sqa-gutter { display: none; }
   .sqa-left .sqa-scroll { max-height: 70vh; }
