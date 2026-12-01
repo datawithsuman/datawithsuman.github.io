@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signups in the launch month · SQL practice · AIML Rounds</title>
+<meta name="description" content="Each product&#x27;s monthly signups are logged. Marketing judges launches by the signups in each product&#x27;s first month.">
+<link rel="canonical" href="https://aimlrounds.com/sql/launch-month-signups/">
+<meta property="og:url" content="https://aimlrounds.com/sql/launch-month-signups/">
+<meta property="og:site_name" content="AIML Rounds">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Signups in the launch month · SQL practice · AIML Rounds">
+<meta property="og:description" content="Each product&#x27;s monthly signups are logged. Marketing judges launches by the signups in each product&#x27;s first month.">
+<meta property="og:image" content="https://aimlrounds.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add('has-js')</script>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AIML Rounds: what's new" href="../../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../../assets/site.css?v=dc4dd090">
+
+<!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
+</head>
+<body class="sqa-body" data-root="../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="sqa-bar">
+<div class="sqa-bar-l"><a class="sqa-brand" href="../../" aria-label="AIML Rounds home"><svg class="logo" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#11141B"/><circle cx="8" cy="14" r="2.4" fill="#fff"/><circle cx="14" cy="14" r="2.4" fill="#fff"/><circle cx="20" cy="14" r="2.4" fill="#fff"/></svg></a>
+<a class="sqa-list" href="../"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>SQL practice</span></a><a class="sqa-icon" href="../odd-and-even-readings/" aria-label="Previous question: Odd and even readings" title="Previous question"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></a><a class="sqa-icon sql-next" href="../three-day-commit-streak/" aria-label="Next question: Three-day commit streak" title="Next question"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="sqa-bar-c"><button type="button" class="sqa-run" id="sqlRun" disabled title="Run on the sample (Ctrl/⌘ + Enter)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5.5v13l10-6.5z" fill="currentColor" stroke="none"/></svg><span>Run</span></button><button type="button" class="sqa-submit" id="sqlSubmit" disabled title="Submit against all test cases (Ctrl/⌘ + ')"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V6M6 11l6-6 6 6"/></svg><span>Submit</span></button></div>
+<div class="sqa-bar-r"><span class="sqa-engine" id="sqlEngine" aria-live="polite">Loading Postgres…</span></div>
+</header>
+<main id="main" class="sqa">
+<section class="sqa-pane sqa-left" aria-label="Problem">
+<div class="sqa-tabs" role="tablist" aria-label="Problem">
+<button type="button" role="tab" id="tab-desc" aria-controls="p-desc" aria-selected="true">Description</button>
+<button type="button" role="tab" id="tab-hint" aria-controls="p-hint" aria-selected="false" tabindex="-1">Hint</button>
+<button type="button" role="tab" id="tab-sol" aria-controls="p-sol" aria-selected="false" tabindex="-1">Solution</button>
+<button type="button" role="tab" id="tab-subs" aria-controls="p-subs" aria-selected="false" tabindex="-1">Submissions</button>
+</div>
+<div class="sqa-scroll">
+<div role="tabpanel" id="p-desc" aria-labelledby="tab-desc" class="sqa-doc">
+<h1 class="sqa-h1">27. Signups in the launch month</h1>
+<div class="sqa-meta"><span class="sqa-pill sql-diff sql-medium">Medium</span><span class="sqa-solved" id="sqlSolved" hidden><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Solved</span></div>
+<p>Each product&#x27;s monthly signups are logged. Marketing judges launches by the signups in each product&#x27;s first month.</p>
+<p class="sqa-tname">Table: <code>monthly_signups</code></p><div class="sql-scroll"><table class="sqa-schema"><thead><tr><th scope="col">Column</th><th scope="col">Type</th></tr></thead><tbody><tr><td>product</td><td>text</td></tr><tr><td>month_start</td><td>date</td></tr><tr><td>signups</td><td>integer</td></tr></tbody></table></div>
+<p><b>Task.</b> Return product and launch_signups (signups in the product&#x27;s earliest month). Order by launch_signups (highest first), then product.</p>
+<h2 class="sqa-h2">Example</h2>
+<p><b>Input:</b></p>
+<p class="sqa-tname"><code>monthly_signups</code></p><div class="sql-scroll" tabindex="0"><table><thead><tr><th scope="col">product</th><th scope="col">month_start</th><th scope="col">signups</th></tr></thead><tbody><tr><td>voice-api</td><td>2026-03-01</td><td>900</td></tr><tr><td>voice-api</td><td>2026-02-01</td><td>400</td></tr><tr><td>voice-api</td><td>2026-04-01</td><td>1200</td></tr><tr><td>vision-api</td><td>2026-05-01</td><td>650</td></tr><tr><td>vision-api</td><td>2026-06-01</td><td>700</td></tr><tr><td>rerank-api</td><td>2026-01-01</td><td>400</td></tr></tbody></table></div>
+<p><b>Output:</b></p>
+<div class="sql-scroll" tabindex="0"><table><thead><tr><th scope="col">product</th><th scope="col">launch_signups</th></tr></thead><tbody><tr><td>vision-api</td><td>650</td></tr><tr><td>rerank-api</td><td>400</td></tr><tr><td>voice-api</td><td>400</td></tr></tbody></table></div>
+<p class="sqa-note">Column names don't have to match. The number of columns, the values and the row order do.</p>
+</div>
+<div role="tabpanel" id="p-hint" aria-labelledby="tab-hint" class="sqa-doc" hidden>
+<h2 class="sqa-h2">Hint</h2><p>Keep each product&#x27;s earliest month.</p>
+</div>
+<div role="tabpanel" id="p-sol" aria-labelledby="tab-sol" class="sqa-doc" hidden>
+<h2 class="sqa-h2">Solution</h2>
+<p><b>Pattern.</b> first row per group (ROW_NUMBER / DISTINCT ON)</p>
+<pre class="sql-code"><code>SELECT product, launch_signups
+FROM (
+  SELECT DISTINCT ON (product) product, signups AS launch_signups
+  FROM monthly_signups
+  ORDER BY product, month_start
+) t
+ORDER BY launch_signups DESC, product;</code></pre>
+<button type="button" class="sqa-ghost" id="sqlUseSol">Copy into the editor</button>
+<h2 class="sqa-h2">Common mistake</h2><p>MIN(signups) per product is the worst month, not the first one (voice-api&#x27;s first month is February).</p>
+<h2 class="sqa-h2">Follow-up</h2><p>Also return the month each product launched.</p>
+</div>
+<div role="tabpanel" id="p-subs" aria-labelledby="tab-subs" class="sqa-doc" hidden>
+<h2 class="sqa-h2">Your submissions</h2><p class="sqa-note">Saved in this browser only.</p><ul class="sqa-subs" id="sqlSubs"></ul>
+</div>
+</div>
+</section>
+<div class="sqa-gutter sqa-gutter-v" id="gutV" role="separator" aria-orientation="vertical" aria-label="Resize problem and editor" tabindex="0"></div>
+<section class="sqa-right" aria-label="Your solution">
+<div class="sqa-pane sqa-code">
+<div class="sqa-tabs sqa-tabs-static"><span class="sqa-tab-label"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4"/></svg> Code</span><span class="sqa-lang">PostgreSQL</span><button type="button" class="sqa-icon" id="sqlReset" title="Reset to the starter code" aria-label="Reset to the starter code"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg></button></div>
+<div class="sqa-editor" id="sqlEditor"></div>
+</div>
+<div class="sqa-gutter sqa-gutter-h" id="gutH" role="separator" aria-orientation="horizontal" aria-label="Resize editor and console" tabindex="0"></div>
+<div class="sqa-pane sqa-console">
+<div class="sqa-tabs" role="tablist" aria-label="Console">
+<button type="button" role="tab" id="tab-case" aria-controls="p-case" aria-selected="true">Testcase</button>
+<button type="button" role="tab" id="tab-res" aria-controls="p-res" aria-selected="false" tabindex="-1">Test Result</button>
+</div>
+<div class="sqa-scroll">
+<div role="tabpanel" id="p-case" aria-labelledby="tab-case" class="sqa-doc"><div class="sqa-cases"><span class="sqa-case is-on">Case 1</span></div><p class="sqa-tname"><code>monthly_signups</code></p><div class="sql-scroll" tabindex="0"><table><thead><tr><th scope="col">product</th><th scope="col">month_start</th><th scope="col">signups</th></tr></thead><tbody><tr><td>voice-api</td><td>2026-03-01</td><td>900</td></tr><tr><td>voice-api</td><td>2026-02-01</td><td>400</td></tr><tr><td>voice-api</td><td>2026-04-01</td><td>1200</td></tr><tr><td>vision-api</td><td>2026-05-01</td><td>650</td></tr><tr><td>vision-api</td><td>2026-06-01</td><td>700</td></tr><tr><td>rerank-api</td><td>2026-01-01</td><td>400</td></tr></tbody></table></div><p class="sqa-note">Run uses this case. Submit also runs 14 hidden test cases.</p></div>
+<div role="tabpanel" id="p-res" aria-labelledby="tab-res" class="sqa-doc" hidden><p class="sqa-note" id="sqlOut">You must run your code first.</p></div>
+</div>
+</div>
+</section>
+</main>
+<script type="application/json" id="sqlQ">{"id": "M27", "schema": "CREATE TABLE monthly_signups (product TEXT, month_start DATE, signups INT);", "sample": "INSERT INTO monthly_signups VALUES\n  ('voice-api', '2026-03-01', 900), ('voice-api', '2026-02-01', 400), ('voice-api', '2026-04-01', 1200),\n  ('vision-api', '2026-05-01', 650), ('vision-api', '2026-06-01', 700),\n  ('rerank-api', '2026-01-01', 400);", "tables": [{"name": "monthly_signups", "columns": [["product", "text"], ["month_start", "date"], ["signups", "integer"]], "rows": [["voice-api", "2026-03-01", "900"], ["voice-api", "2026-02-01", "400"], ["voice-api", "2026-04-01", "1200"], ["vision-api", "2026-05-01", "650"], ["vision-api", "2026-06-01", "700"], ["rerank-api", "2026-01-01", "400"]]}], "sampleExpected": {"columns": ["product", "launch_signups"], "rows": [["vision-api", "650"], ["rerank-api", "400"], ["voice-api", "400"]]}, "ordered": true, "complete": {"monthly_signups": ["product", "month_start", "signups"]}, "tests": [{"why": "one product", "data": "INSERT INTO monthly_signups VALUES ('ocr-api', '2026-05-01', 77);", "expected": {"columns": ["product", "launch_signups"], "rows": [["ocr-api", "77"]]}}, {"why": "two launches with equal signups", "data": "INSERT INTO monthly_signups VALUES ('zeta', '2026-01-01', 100), ('alpha', '2026-03-01', 100), ('alpha', '2026-02-01', 100);", "expected": {"columns": ["product", "launch_signups"], "rows": [["alpha", "100"], ["zeta", "100"]]}}, {"why": "random data, 5 rows", "data": "INSERT INTO monthly_signups VALUES\n  ('vision-api', '2026-08-01', 707),\n  ('voice-api', '2026-10-01', 1358),\n  ('vision-api', '2026-09-01', 540),\n  ('voice-api', '2026-08-01', 1536),\n  ('vision-api', '2026-02-01', 1598);", "expected": {"columns": ["product", "launch_signups"], "rows": [["vision-api", "1598"], ["voice-api", "1536"]]}}, {"why": "random data, 15 rows", "data": "INSERT INTO monthly_signups VALUES\n  ('rerank-api', '2026-03-01', 1038),\n  ('rerank-api', '2026-10-01', 1942),\n  ('vision-api', '2026-11-01', 576),\n  ('rerank-api', '2026-05-01', 1182),\n  ('voice-api', '2026-01-01', 1114),\n  ('vision-api', '2026-05-01', 1468),\n  ('vision-api', '2026-06-01', 191),\n  ('voice-api', '2026-03-01', 695),\n  ('rerank-api', '2026-06-01', 1099),\n  ('vision-api', '2026-04-01', 1724),\n  ('voice-api', '2026-08-01', 1496),\n  ('voice-api', '2026-05-01', 1459),\n  ('voice-api', '2026-12-01', 980),\n  ('vision-api', '2026-03-01', 1022),\n  ('vision-api', '2026-02-01', 320);", "expected": {"columns": ["product", "launch_signups"], "rows": [["voice-api", "1114"], ["rerank-api", "1038"], ["vision-api", "320"]]}}, {"why": "random data, 11 rows", "data": "INSERT INTO monthly_signups VALUES\n  ('vision-api', '2026-05-01', 1530),\n  ('voice-api', '2026-08-01', 1643),\n  ('vision-api', '2026-06-01', 918),\n  ('ocr-api', '2026-04-01', 1283),\n  ('ocr-api', '2026-09-01', 1920),\n  ('rerank-api', '2026-12-01', 1394),\n  ('ocr-api', '2026-07-01', 1035),\n  ('ocr-api', '2026-11-01', 631),\n  ('voice-api', '2026-09-01', 1970),\n  ('voice-api', '2026-12-01', 984),\n  ('ocr-api', '2026-01-01', 1560);", "expected": {"columns": ["product", "launch_signups"], "rows": [["voice-api", "1643"], ["ocr-api", "1560"], ["vision-api", "1530"], ["rerank-api", "1394"]]}}, {"why": "random data, 6 rows", "data": "INSERT INTO monthly_signups VALUES\n  ('voice-api', '2026-11-01', 619),\n  ('voice-api', '2026-10-01', 1714),\n  ('voice-api', '2026-02-01', 1931),\n  ('voice-api', '2026-09-01', 932),\n  ('voice-api', '2026-08-01', 604),\n  ('voice-api', '2026-06-01', 1823);", "expected": {"columns": ["product", "launch_signups"], "rows": [["voice-api", "1931"]]}}, {"why": "random data, 6 rows", "data": "INSERT INTO monthly_signups VALUES\n  ('voice-api', '2026-03-01', 1847),\n  ('voice-api', '2026-02-01', 1210),\n  ('voice-api', '2026-01-01', 80),\n  ('voice-api', '2026-06-01', 587),\n  ('voice-api', '2026-04-01', 1577),\n  ('voice-api', '2026-11-01', 171);", "expected": {"columns": ["product", "launch_signups"], "rows": [["voice-api", "80"]]}}, {"why": "random data, 9 rows", "data": "INSERT INTO monthly_signups VALUES\n  ('vision-api', '2026-09-01', 173),\n  ('vision-api', '2026-07-01', 1650),\n  ('vision-api', '2026-03-01', 1109),\n  ('vision-api', '2026-12-01', 219),\n  ('voice-api', '2026-07-01', 255),\n  ('vision-api', '2026-08-01', 1132),\n  ('voice-api', '2026-09-01', 492),\n  ('vision-api', '2026-04-01', 1958),\n  ('voice-api', '2026-06-01', 1132);", "expected": {"columns": ["product", "launch_signups"], "rows": [["voice-api", "1132"], ["vision-api", "1109"]]}}, {"why": "random data, 10 rows", "data": "INSERT INTO monthly_signups VALUES\n  ('rerank-api', '2026-10-01', 1903),\n  ('vision-api', '2026-06-01', 1227),\n  ('vision-api', '2026-10-01', 1991),\n  ('vision-api', '2026-08-01', 807),\n  ('vision-api', '2026-07-01', 805),\n  ('voice-api', '2026-11-01', 187),\n  ('voice-api', '2026-08-01', 1797),\n  ('voice-api', '2026-01-01', 168),\n  ('voice-api', '2026-10-01', 826),\n  ('vision-api', '2026-09-01', 1363);", "expected": {"columns": ["product", "launch_signups"], "rows": [["rerank-api", "1903"], ["vision-api", "1227"], ["voice-api", "168"]]}}, {"why": "random data, 9 rows", "data": "INSERT INTO monthly_signups VALUES\n  ('rerank-api', '2026-08-01', 244),\n  ('ocr-api', '2026-03-01', 1694),\n  ('vision-api', '2026-11-01', 89),\n  ('vision-api', '2026-07-01', 1234),\n  ('voice-api', '2026-11-01', 199),\n  ('rerank-api', '2026-04-01', 1143),\n  ('vision-api', '2026-05-01', 450),\n  ('vision-api', '2026-03-01', 262),\n  ('vision-api', '2026-12-01', 1312);", "expected": {"columns": ["product", "launch_signups"], "rows": [["ocr-api", "1694"], ["rerank-api", "1143"], ["vision-api", "262"], ["voice-api", "199"]]}}, {"why": "random data, 4 rows", "data": "INSERT INTO monthly_signups VALUES\n  ('voice-api', '2026-12-01', 655),\n  ('voice-api', '2026-04-01', 1393),\n  ('voice-api', '2026-09-01', 446),\n  ('voice-api', '2026-07-01', 1711);", "expected": {"columns": ["product", "launch_signups"], "rows": [["voice-api", "1393"]]}}, {"why": "random data, 5 rows", "data": "INSERT INTO monthly_signups VALUES\n  ('voice-api', '2026-02-01', 978),\n  ('vision-api', '2026-04-01', 1779),\n  ('vision-api', '2026-10-01', 521),\n  ('voice-api', '2026-01-01', 1072),\n  ('voice-api', '2026-09-01', 1108);", "expected": {"columns": ["product", "launch_signups"], "rows": [["vision-api", "1779"], ["voice-api", "1072"]]}}, {"why": "random data, 7 rows", "data": "INSERT INTO monthly_signups VALUES\n  ('voice-api', '2026-02-01', 278),\n  ('vision-api', '2026-03-01', 414),\n  ('voice-api', '2026-12-01', 108),\n  ('voice-api', '2026-11-01', 921),\n  ('voice-api', '2026-04-01', 1145),\n  ('vision-api', '2026-11-01', 1658),\n  ('vision-api', '2026-01-01', 915);", "expected": {"columns": ["product", "launch_signups"], "rows": [["vision-api", "915"], ["voice-api", "278"]]}}, {"why": "random data, 14 rows", "data": "INSERT INTO monthly_signups VALUES\n  ('rerank-api', '2026-06-01', 76),\n  ('vision-api', '2026-08-01', 1731),\n  ('voice-api', '2026-03-01', 1403),\n  ('rerank-api', '2026-12-01', 452),\n  ('vision-api', '2026-02-01', 320),\n  ('vision-api', '2026-03-01', 88),\n  ('vision-api', '2026-11-01', 796),\n  ('vision-api', '2026-10-01', 241),\n  ('rerank-api', '2026-11-01', 748),\n  ('vision-api', '2026-04-01', 294),\n  ('voice-api', '2026-08-01', 1741),\n  ('ocr-api', '2026-10-01', 484),\n  ('voice-api', '2026-06-01', 1816),\n  ('rerank-api', '2026-02-01', 1426);", "expected": {"columns": ["product", "launch_signups"], "rows": [["rerank-api", "1426"], ["voice-api", "1403"], ["ocr-api", "484"], ["vision-api", "320"]]}}]}</script>
+<script type="module" src="../../assets/sql.js?v=dc4dd090"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompt length buckets · SQL practice · AIML Rounds</title>
+<meta name="description" content="The inference team sizes its batches by prompt length. They want every bucket in the report, even when it&#x27;s empty.">
+<link rel="canonical" href="https://aimlrounds.com/sql/prompt-length-buckets/">
+<meta property="og:url" content="https://aimlrounds.com/sql/prompt-length-buckets/">
+<meta property="og:site_name" content="AIML Rounds">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prompt length buckets · SQL practice · AIML Rounds">
+<meta property="og:description" content="The inference team sizes its batches by prompt length. They want every bucket in the report, even when it&#x27;s empty.">
+<meta property="og:image" content="https://aimlrounds.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add('has-js')</script>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AIML Rounds: what's new" href="../../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../../assets/site.css?v=dc4dd090">
+
+<!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
+</head>
+<body class="sqa-body" data-root="../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="sqa-bar">
+<div class="sqa-bar-l"><a class="sqa-brand" href="../../" aria-label="AIML Rounds home"><svg class="logo" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#11141B"/><circle cx="8" cy="14" r="2.4" fill="#fff"/><circle cx="14" cy="14" r="2.4" fill="#fff"/><circle cx="20" cy="14" r="2.4" fill="#fff"/></svg></a>
+<a class="sqa-list" href="../"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>SQL practice</span></a><a class="sqa-icon" href="../top-rater-and-top-model/" aria-label="Previous question: Top rater and top-rated model" title="Previous question"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></a><a class="sqa-icon sql-next" href="../otp-verification-rate/" aria-label="Next question: OTP verification rate" title="Next question"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="sqa-bar-c"><button type="button" class="sqa-run" id="sqlRun" disabled title="Run on the sample (Ctrl/⌘ + Enter)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5.5v13l10-6.5z" fill="currentColor" stroke="none"/></svg><span>Run</span></button><button type="button" class="sqa-submit" id="sqlSubmit" disabled title="Submit against all test cases (Ctrl/⌘ + ')"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V6M6 11l6-6 6 6"/></svg><span>Submit</span></button></div>
+<div class="sqa-bar-r"><span class="sqa-engine" id="sqlEngine" aria-live="polite">Loading Postgres…</span></div>
+</header>
+<main id="main" class="sqa">
+<section class="sqa-pane sqa-left" aria-label="Problem">
+<div class="sqa-tabs" role="tablist" aria-label="Problem">
+<button type="button" role="tab" id="tab-desc" aria-controls="p-desc" aria-selected="true">Description</button>
+<button type="button" role="tab" id="tab-hint" aria-controls="p-hint" aria-selected="false" tabindex="-1">Hint</button>
+<button type="button" role="tab" id="tab-sol" aria-controls="p-sol" aria-selected="false" tabindex="-1">Solution</button>
+<button type="button" role="tab" id="tab-subs" aria-controls="p-subs" aria-selected="false" tabindex="-1">Submissions</button>
+</div>
+<div class="sqa-scroll">
+<div role="tabpanel" id="p-desc" aria-labelledby="tab-desc" class="sqa-doc">
+<h1 class="sqa-h1">18. Prompt length buckets</h1>
+<div class="sqa-meta"><span class="sqa-pill sql-diff sql-medium">Medium</span><span class="sqa-solved" id="sqlSolved" hidden><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Solved</span></div>
+<p>The inference team sizes its batches by prompt length. They want every bucket in the report, even when it&#x27;s empty.</p>
+<p class="sqa-tname">Table: <code>requests</code></p><div class="sql-scroll"><table class="sqa-schema"><thead><tr><th scope="col">Column</th><th scope="col">Type</th></tr></thead><tbody><tr><td>request_id</td><td>integer</td></tr><tr><td>prompt_tokens</td><td>integer</td></tr></tbody></table></div>
+<p><b>Task.</b> Return bucket and requests for the buckets &#x27;Short&#x27; (&lt; 1,000 tokens), &#x27;Medium&#x27; (1,000–8,000) and &#x27;Long&#x27; (&gt; 8,000), in that order. Show 0 for an empty bucket.</p>
+<h2 class="sqa-h2">Example</h2>
+<p><b>Input:</b></p>
+<p class="sqa-tname"><code>requests</code></p><div class="sql-scroll" tabindex="0"><table><thead><tr><th scope="col">request_id</th><th scope="col">prompt_tokens</th></tr></thead><tbody><tr><td>1</td><td>350</td></tr><tr><td>2</td><td>999</td></tr><tr><td>3</td><td>1000</td></tr><tr><td>4</td><td>5200</td></tr><tr><td>5</td><td>8000</td></tr><tr><td>6</td><td>640</td></tr></tbody></table></div>
+<p><b>Output:</b></p>
+<div class="sql-scroll" tabindex="0"><table><thead><tr><th scope="col">bucket</th><th scope="col">requests</th></tr></thead><tbody><tr><td>Short</td><td>3</td></tr><tr><td>Medium</td><td>3</td></tr><tr><td>Long</td><td>0</td></tr></tbody></table></div>
+<p class="sqa-note">Column names don't have to match. The number of columns, the values and the row order do.</p>
+</div>
+<div role="tabpanel" id="p-hint" aria-labelledby="tab-hint" class="sqa-doc" hidden>
+<h2 class="sqa-h2">Hint</h2><p>Start from a list of all three buckets, then attach requests to them.</p>
+</div>
+<div role="tabpanel" id="p-sol" aria-labelledby="tab-sol" class="sqa-doc" hidden>
+<h2 class="sqa-h2">Solution</h2>
+<p><b>Pattern.</b> fixed buckets including empty ones (VALUES + LEFT JOIN)</p>
+<pre class="sql-code"><code>SELECT b.bucket, COUNT(r.request_id) AS requests
+FROM (VALUES (1, &#x27;Short&#x27;), (2, &#x27;Medium&#x27;), (3, &#x27;Long&#x27;)) AS b(pos, bucket)
+LEFT JOIN requests r ON b.bucket = CASE
+    WHEN r.prompt_tokens &lt; 1000 THEN &#x27;Short&#x27;
+    WHEN r.prompt_tokens &lt;= 8000 THEN &#x27;Medium&#x27;
+    ELSE &#x27;Long&#x27; END
+GROUP BY b.pos, b.bucket
+ORDER BY b.pos;</code></pre>
+<button type="button" class="sqa-ghost" id="sqlUseSol">Copy into the editor</button>
+<h2 class="sqa-h2">Common mistake</h2><p>GROUP BY a CASE expression on requests alone never shows &#x27;Long&#x27;, because no row falls into it. COUNT(*) instead of COUNT(r.request_id) shows 1 for it.</p>
+<h2 class="sqa-h2">Follow-up</h2><p>Add each bucket&#x27;s share of all requests (%).</p>
+</div>
+<div role="tabpanel" id="p-subs" aria-labelledby="tab-subs" class="sqa-doc" hidden>
+<h2 class="sqa-h2">Your submissions</h2><p class="sqa-note">Saved in this browser only.</p><ul class="sqa-subs" id="sqlSubs"></ul>
+</div>
+</div>
+</section>
+<div class="sqa-gutter sqa-gutter-v" id="gutV" role="separator" aria-orientation="vertical" aria-label="Resize problem and editor" tabindex="0"></div>
+<section class="sqa-right" aria-label="Your solution">
+<div class="sqa-pane sqa-code">
+<div class="sqa-tabs sqa-tabs-static"><span class="sqa-tab-label"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4"/></svg> Code</span><span class="sqa-lang">PostgreSQL</span><button type="button" class="sqa-icon" id="sqlReset" title="Reset to the starter code" aria-label="Reset to the starter code"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg></button></div>
+<div class="sqa-editor" id="sqlEditor"></div>
+</div>
+<div class="sqa-gutter sqa-gutter-h" id="gutH" role="separator" aria-orientation="horizontal" aria-label="Resize editor and console" tabindex="0"></div>
+<div class="sqa-pane sqa-console">
+<div class="sqa-tabs" role="tablist" aria-label="Console">
+<button type="button" role="tab" id="tab-case" aria-controls="p-case" aria-selected="true">Testcase</button>
+<button type="button" role="tab" id="tab-res" aria-controls="p-res" aria-selected="false" tabindex="-1">Test Result</button>
+</div>
+<div class="sqa-scroll">
+<div role="tabpanel" id="p-case" aria-labelledby="tab-case" class="sqa-doc"><div class="sqa-cases"><span class="sqa-case is-on">Case 1</span></div><p class="sqa-tname"><code>requests</code></p><div class="sql-scroll" tabindex="0"><table><thead><tr><th scope="col">request_id</th><th scope="col">prompt_tokens</th></tr></thead><tbody><tr><td>1</td><td>350</td></tr><tr><td>2</td><td>999</td></tr><tr><td>3</td><td>1000</td></tr><tr><td>4</td><td>5200</td></tr><tr><td>5</td><td>8000</td></tr><tr><td>6</td><td>640</td></tr></tbody></table></div><p class="sqa-note">Run uses this case. Submit also runs 14 hidden test cases.</p></div>
+<div role="tabpanel" id="p-res" aria-labelledby="tab-res" class="sqa-doc" hidden><p class="sqa-note" id="sqlOut">You must run your code first.</p></div>
+</div>
+</div>
+</section>
+</main>
+<script type="application/json" id="sqlQ">{"id": "M18", "schema": "CREATE TABLE requests (request_id INT PRIMARY KEY, prompt_tokens INT);", "sample": "INSERT INTO requests VALUES (1, 350), (2, 999), (3, 1000), (4, 5200), (5, 8000), (6, 640);", "tables": [{"name": "requests", "columns": [["request_id", "integer"], ["prompt_tokens", "integer"]], "rows": [["1", "350"], ["2", "999"], ["3", "1000"], ["4", "5200"], ["5", "8000"], ["6", "640"]]}], "sampleExpected": {"columns": ["bucket", "requests"], "rows": [["Short", "3"], ["Medium", "3"], ["Long", "0"]]}, "ordered": true, "complete": {"requests": ["request_id", "prompt_tokens"]}, "tests": [{"why": "no requests at all", "data": "", "expected": {"columns": ["bucket", "requests"], "rows": [["Short", "0"], ["Medium", "0"], ["Long", "0"]]}}, {"why": "values right on the boundaries", "data": "INSERT INTO requests VALUES (1, 999), (2, 1000), (3, 8000), (4, 8001);", "expected": {"columns": ["bucket", "requests"], "rows": [["Short", "1"], ["Medium", "2"], ["Long", "1"]]}}, {"why": "random data, 3 rows", "data": "INSERT INTO requests VALUES\n  (1, 10342),\n  (2, 19129),\n  (3, 14666);", "expected": {"columns": ["bucket", "requests"], "rows": [["Short", "0"], ["Medium", "0"], ["Long", "3"]]}}, {"why": "random data, 1 rows", "data": "INSERT INTO requests VALUES\n  (1, 795);", "expected": {"columns": ["bucket", "requests"], "rows": [["Short", "1"], ["Medium", "0"], ["Long", "0"]]}}, {"why": "random data, 1 rows", "data": "INSERT INTO requests VALUES\n  (1, 8541);", "expected": {"columns": ["bucket", "requests"], "rows": [["Short", "0"], ["Medium", "0"], ["Long", "1"]]}}, {"why": "random data, 8 rows", "data": "INSERT INTO requests VALUES\n  (1, 8001),\n  (2, 14714),\n  (3, 9739),\n  (4, 999),\n  (5, 884),\n  (6, 7605),\n  (7, 19592),\n  (8, 1230);", "expected": {"columns": ["bucket", "requests"], "rows": [["Short", "2"], ["Medium", "2"], ["Long", "4"]]}}, {"why": "random data, 6 rows", "data": "INSERT INTO requests VALUES\n  (1, 14600),\n  (2, 4926),\n  (3, 17406),\n  (4, 7995),\n  (5, 3016),\n  (6, 10918);", "expected": {"columns": ["bucket", "requests"], "rows": [["Short", "0"], ["Medium", "3"], ["Long", "3"]]}}, {"why": "random data, 17 rows", "data": "INSERT INTO requests VALUES\n  (1, 19166),\n  (2, 2321),\n  (3, 4606),\n  (4, 18410),\n  (5, 12896),\n  (6, 7157),\n  (7, 999),\n  (8, 1228),\n  (9, 3659),\n  (10, 14347),\n  (11, 10270),\n  (12, 752),\n  (13, 13339),\n  (14, 9650),\n  (15, 517),\n  (16, 9646),\n  (17, 3632);", "expected": {"columns": ["bucket", "requests"], "rows": [["Short", "3"], ["Medium", "6"], ["Long", "8"]]}}, {"why": "random data, 22 rows", "data": "INSERT INTO requests VALUES\n  (1, 5094),\n  (2, 1000),\n  (3, 2392),\n  (4, 16826),\n  (5, 18597),\n  (6, 4586),\n  (7, 18369),\n  (8, 15288),\n  (9, 8001),\n  (10, 5042),\n  (11, 19866),\n  (12, 999),\n  (13, 10108),\n  (14, 4989),\n  (15, 19668),\n  (16, 16308),\n  (17, 8000),\n  (18, 8237),\n  (19, 8001),\n  (20, 3646),\n  (21, 999),\n  (22, 15888);", "expected": {"columns": ["bucket", "requests"], "rows": [["Short", "2"], ["Medium", "8"], ["Long", "12"]]}}, {"why": "random data, 28 rows", "data": "INSERT INTO requests VALUES\n  (1, 1175),\n  (2, 213),\n  (3, 16566),\n  (4, 8001),\n  (5, 2413),\n  (6, 999),\n  (7, 13943),\n  (8, 7858),\n  (9, 4449),\n  (10, 15133),\n  (11, 13201),\n  (12, 1000),\n  (13, 5862),\n  (14, 7706),\n  (15, 6625),\n  (16, 17140),\n  (17, 999),\n  (18, 18950),\n  (19, 16387),\n  (20, 1637),\n  (21, 12822),\n  (22, 12827),\n  (23, 1101),\n  (24, 5580),\n  (25, 1000),\n  (26, 8001),\n  (27, 18488),\n  (28, 4850);", "expected": {"columns": ["bucket", "requests"], "rows": [["Short", "3"], ["Medium", "13"], ["Long", "12"]]}}, {"why": "random data, 21 rows", "data": "INSERT INTO requests VALUES\n  (1, 5221),\n  (2, 1000),\n  (3, 15259),\n  (4, 8000),\n  (5, 15120),\n  (6, 3126),\n  (7, 18176),\n  (8, 11444),\n  (9, 17121),\n  (10, 4923),\n  (11, 3651),\n  (12, 8001),\n  (13, 5446),\n  (14, 13162),\n  (15, 8471),\n  (16, 10607),\n  (17, 2994),\n  (18, 999),\n  (19, 7953),\n  (20, 3725),\n  (21, 17894);", "expected": {"columns": ["bucket", "requests"], "rows": [["Short", "1"], ["Medium", "10"], ["Long", "10"]]}}, {"why": "random data, 50 rows", "data": "INSERT INTO requests VALUES\n  (1, 6315),\n  (2, 14250),\n  (3, 1354),\n  (4, 5401),\n  (5, 999),\n  (6, 840),\n  (7, 6116),\n  (8, 13354),\n  (9, 5671),\n  (10, 13382),\n  (11, 9899),\n  (12, 15078),\n  (13, 8001),\n  (14, 9501),\n  (15, 16232),\n  (16, 19098),\n  (17, 12735),\n  (18, 7699),\n  (19, 6117),\n  (20, 13634),\n  (21, 14822),\n  (22, 15352),\n  (23, 9113),\n  (24, 7046),\n  (25, 8001),\n  (26, 4064),\n  (27, 8000),\n  (28, 9892),\n  (29, 17983),\n  (30, 999),\n  (31, 1246),\n  (32, 3824),\n  (33, 16549),\n  (34, 10027),\n  (35, 5393),\n  (36, 8330),\n  (37, 16885),\n  (38, 999),\n  (39, 18488),\n  (40, 8001),\n  (41, 1000),\n  (42, 14325),\n  (43, 4860),\n  (44, 10479),\n  (45, 10345),\n  (46, 11904),\n  (47, 4494),\n  (48, 13123),\n  (49, 8162),\n  (50, 9687);", "expected": {"columns": ["bucket", "requests"], "rows": [["Short", "4"], ["Medium", "16"], ["Long", "30"]]}}, {"why": "random data, 52 rows", "data": "INSERT INTO requests VALUES\n  (1, 766),\n  (2, 17498),\n  (3, 1000),\n  (4, 5139),\n  (5, 11049),\n  (6, 458),\n  (7, 16890),\n  (8, 7440),\n  (9, 18078),\n  (10, 9842),\n  (11, 15984),\n  (12, 13011),\n  (13, 3746),\n  (14, 11962),\n  (15, 16301),\n  (16, 6390),\n  (17, 14285),\n  (18, 4068),\n  (19, 10506),\n  (20, 13045),\n  (21, 10730),\n  (22, 1000),\n  (23, 4709),\n  (24, 5132),\n  (25, 7100),\n  (26, 12510),\n  (27, 4236),\n  (28, 1886),\n  (29, 2737),\n  (30, 12425),\n  (31, 15868),\n  (32, 814),\n  (33, 3111),\n  (34, 9712),\n  (35, 11706),\n  (36, 19097),\n  (37, 3532),\n  (38, 19447),\n  (39, 11734),\n  (40, 9194),\n  (41, 14917),\n  (42, 18775),\n  (43, 19154),\n  (44, 4006),\n  (45, 8152),\n  (46, 8614),\n  (47, 11564),\n  (48, 5213),\n  (49, 9227),\n  (50, 6143),\n  (51, 11512),\n  (52, 18833);", "expected": {"columns": ["bucket", "requests"], "rows": [["Short", "3"], ["Medium", "18"], ["Long", "31"]]}}, {"why": "random data, 26 rows", "data": "INSERT INTO requests VALUES\n  (1, 15778),\n  (2, 14834),\n  (3, 999),\n  (4, 11102),\n  (5, 1280),\n  (6, 6203),\n  (7, 4693),\n  (8, 8552),\n  (9, 13581),\n  (10, 17088),\n  (11, 18625),\n  (12, 1000),\n  (13, 767),\n  (14, 549),\n  (15, 19308),\n  (16, 8491),\n  (17, 4939),\n  (18, 8001),\n  (19, 1543),\n  (20, 5898),\n  (21, 5596),\n  (22, 5942),\n  (23, 18255),\n  (24, 7452),\n  (25, 2731),\n  (26, 18898);", "expected": {"columns": ["bucket", "requests"], "rows": [["Short", "3"], ["Medium", "11"], ["Long", "12"]]}}]}</script>
+<script type="module" src="../../assets/sql.js?v=dc4dd090"></script>
+</body>
+</html>
