@@ -1,9 +1,100 @@
 {
- "updated": "2026-12-01T02:00+00:00",
+ "updated": "2026-12-02T02:27+00:00",
  "days": 7,
- "count": 44,
- "sources": 18,
+ "count": 46,
+ "sources": 19,
  "items": [
+  {
+   "src": "NVIDIA",
+   "ab": "NV",
+   "at": "2026-12-01T19:58+00:00",
+   "topic": "agents",
+   "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+   "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+   "sum": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,..."
+  },
+  {
+   "src": "NVIDIA",
+   "ab": "NV",
+   "at": "2026-12-01T19:40+00:00",
+   "topic": "agents",
+   "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+   "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+   "sum": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space..."
+  },
+  {
+   "src": "NVIDIA",
+   "ab": "NV",
+   "at": "2026-12-01T19:00+00:00",
+   "topic": "agents",
+   "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+   "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+   "sum": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,..."
+  },
+  {
+   "src": "transformers",
+   "ab": "TF",
+   "at": "2026-12-01T18:05+00:00",
+   "topic": "agents",
+   "title": "transformers v5.25.0 released",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+   "sum": "Release v5.25.0 New Model additions Ergo Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient."
+  },
+  {
+   "src": "TechCrunch",
+   "ab": "TC",
+   "at": "2026-12-01T17:45+00:00",
+   "topic": "models",
+   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "sum": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
+  },
+  {
+   "src": "Google",
+   "ab": "G",
+   "at": "2026-12-01T17:00+00:00",
+   "topic": "research",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "sum": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
+   "also": "Google DeepMind"
+  },
+  {
+   "src": "Google DeepMind",
+   "ab": "GDM",
+   "at": "2026-12-01T16:58+00:00",
+   "topic": "research",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "sum": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+  },
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-12-01T15:56+00:00",
+   "topic": "agents",
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "sum": "Today we’re releasing DR Tulu 2 , a state-of-the-art truly open deep research (DR) agent, and DR-Anything, the framework we developed to automatically build and scale its simulated training environments."
+  },
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-12-01T15:50+00:00",
+   "topic": "agents",
+   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "sum": "Why the harness matters for open-weight models An agent is a model and a harness. The harness controls what the model sees, how the agent calls tools, and how it gives its final answer. Frontier models are more forgiving of a weak harness."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-01T08:00+00:00",
+   "topic": "models",
+   "title": "BYOK teams on AI Gateway can now use their own keys for fallback",
+   "url": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+   "sum": "Teams that bring their own provider keys can turn off fallback to Vercel keys in AI Gateway and use their own provider keys or private models."
+  },
   {
    "src": "Cloudflare",
    "ab": "CF",
@@ -12,6 +103,15 @@
    "title": "Post-quantum cryptography is still safe",
    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
    "sum": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-01T00:00+00:00",
+   "topic": "tools",
+   "title": "Ergo 1.0 now available on AI Gateway",
+   "url": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+   "sum": "Call Amazon's Ergo 1.0 through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and traces on every request."
   },
   {
    "src": "Phil Schmid",
@@ -55,7 +155,7 @@
    "at": "2026-11-30T17:30+00:00",
    "topic": "agents",
    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-   "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
    "sum": "How Copilot code review combines independent AI reviewers to find more bugs with less noise."
   },
   {
@@ -86,13 +186,13 @@
    "sum": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts."
   },
   {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-11-30T16:17+00:00",
+   "src": "GitHub",
+   "ab": "GH",
+   "at": "2026-11-30T16:00+00:00",
    "topic": "research",
-   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-   "url": "https://huggingface.co/blog/allenai/olmicro",
-   "sum": "Today we’re releasing Olmicro , a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters. Built for research and experimentation, Olmicro gives researchers and developers a way to study and adapt modern language models with modest compute resources."
+   "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+   "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+   "sum": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead."
   },
   {
    "src": "Hugging Face",
@@ -156,16 +256,6 @@
    "title": "Edge AI in wonderland",
    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
    "sum": "Imagine sitting at an airport, on a plane, on a train, or traveling somewhere where connectivity is unreliable, slow, or simply non-existent. Your device doesn’t suddenly become useless. It still carries intelligence with it, ready to help whenever you need it."
-  },
-  {
-   "src": "The Verge",
-   "ab": "VG",
-   "at": "2026-11-30T08:14-05:00",
-   "topic": "agents",
-   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-   "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-   "sum": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace.",
-   "also": "TechCrunch"
   },
   {
    "src": "OpenAI",
@@ -276,6 +366,24 @@
    "sum": "A test of how well assistants understand social situations: agents with hidden motives act out a scene, and the assistant must infer the motive from the user's account, so there is a checkable right answer."
   },
   {
+   "src": "GitHub",
+   "ab": "GH",
+   "at": "2026-11-25T16:00+00:00",
+   "topic": "tools",
+   "title": "Art of play in the age of AI",
+   "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+   "sum": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers."
+  },
+  {
+   "src": "GitHub",
+   "ab": "GH",
+   "at": "2026-11-25T15:00+00:00",
+   "topic": "agents",
+   "title": "How to choose the next safe step in application modernization",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+   "sum": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill."
+  },
+  {
    "src": "Cloudflare",
    "ab": "CF",
    "at": "2026-11-25T14:00+00:00",
@@ -296,15 +404,6 @@
   {
    "src": "Hugging Face",
    "ab": "HF",
-   "at": "2026-11-25T10:22+00:00",
-   "topic": "agents",
-   "title": "An Indic Voice Agent with CUGA",
-   "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-   "sum": "IBM Research built a small voice agent for Indian languages on CUGA, its open-source agent harness that handles model wiring, tools, state and guardrails."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
    "at": "2026-11-25T00:00+00:00",
    "topic": "infer",
    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
@@ -319,87 +418,6 @@
    "title": "How my context engineering changed for Gemini 4 Neon",
    "url": "https://www.philschmid.de/gemini-4-neon-context-engineering",
    "sum": "After weeks of building with Gemini 4 Neon, Phil Schmid found that many guardrails, skills and rules written for older models were slowing it down. Five things he changed."
-  },
-  {
-   "src": "Google",
-   "ab": "G",
-   "at": "2026-11-24T19:30+00:00",
-   "topic": "research",
-   "title": "We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
-   "sum": "Google launches Humanity’s First Exam to test LLM reliability across 544 prompts."
-  },
-  {
-   "src": "Google",
-   "ab": "G",
-   "at": "2026-11-24T16:00+00:00",
-   "topic": "research",
-   "title": "See what 5 builders are making with Gemini 4 Neon",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/",
-   "sum": "See five projects builders created with Gemini 4 Neon, from a glowing 3D Earth and Three.js butterflies to an interactive black hole."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-11-24T13:00+00:00",
-   "topic": "research",
-   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-   "sum": "OpenAI reports GPT-6 models designing protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-11-24T12:00+00:00",
-   "topic": "agents",
-   "title": "MCP servers can now ship skills, run tasks, and more with Claude",
-   "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-   "sum": "Skills over MCP is in public beta in Claude, so MCP servers can ship skills alongside their tools. Tasks and Elicitation are now generally available, and File Uploads is coming soon."
-  },
-  {
-   "src": "Thinking Machines",
-   "ab": "TM",
-   "at": "2026-11-24T12:00+00:00",
-   "topic": "research",
-   "title": "Training a Scalable Forecasting Agent (Guest Post with Mantic)",
-   "url": "https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/",
-   "sum": "A forecasting agent post-trained from Inkling 2 Small on Tinker is about as accurate as strong frontier models at a fraction of the cost, cheap enough to make 100,000 forecasts about the S&P 500."
-  },
-  {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-11-24T08:16+00:00",
-   "topic": "agents",
-   "title": "Anthropic Introduces Claude Ship to Bring AI Agents Into Code Approval",
-   "url": "https://analyticsindiamag.com/ai-news/anthropics-claude-ship-brings-ai-agents-into-code-approval",
-   "sum": "The new suite of AI tools can review code, fix errors and approve routine changes based on rules set by development teams."
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-11-24T05:01+00:00",
-   "topic": "models",
-   "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
-   "sum": "Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs."
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-11-24T05:00+00:00",
-   "topic": "agents",
-   "title": "Agents can now manage AI Gateway through Vercel MCP",
-   "url": "https://vercel.com/changelog/agents-can-now-manage-ai-gateway-through-vercel-mcp",
-   "sum": "Your agent can now manage AI Gateway through Vercel MCP. Ask your agent to manage virtual models, configure routing rules, or set spending budgets."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-11-24T00:00+00:00",
-   "topic": "prod",
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "url": "https://openai.com/business/customer-stories/ifood",
-   "sum": "iFood runs a cloud coding agent, called through an API, across more than 15,000 repositories for jobs like enforcing internal standards, fixing vulnerable dependencies and running analyses. Security was its first big user."
   }
  ]
 }
