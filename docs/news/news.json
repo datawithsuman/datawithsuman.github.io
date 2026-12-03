@@ -1,9 +1,262 @@
 {
- "updated": "2026-12-02T02:27+00:00",
+ "updated": "2026-12-03T07:18+00:00",
  "days": 7,
- "count": 46,
+ "count": 66,
  "sources": 19,
  "items": [
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-03T05:04+00:00",
+   "topic": "models",
+   "title": "A Rare Truce Between OpenAI and Elon Musk as It Brings Its Models to Grok Build",
+   "url": "https://analyticsindiamag.com/ai-news/a-rare-truce-between-openai-and-elon-musk-as-it-brings-its-models-to-grok-build",
+   "sum": "This development reverses a contentious decision announced in August, when OpenAI said it would terminate its agreement with Cursor after SpaceX acquired the AI"
+  },
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-12-03T05:01+00:00",
+   "topic": "models",
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "sum": "Until now, running vision-language models on edge devices meant choosing between poor quality or poor performance. Small models struggle with basic tasks and even 2B–4B parameter models overheat mobile chips, drain battery life, and introduce unacceptable multi-second response delays."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-02T20:32+00:00",
+   "topic": "agents",
+   "title": "Evaluating OpenWiki with WikiBench",
+   "url": "https://www.langchain.com/blog/evaluating-openwiki-with-wikibench",
+   "sum": "We built WikiBench to test whether generated wikis help coding agents. Pairing a wiki with source code scored higher than source alone, at lower cost."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-02T20:31+00:00",
+   "topic": "agents",
+   "title": "Fine-tuning an open model on our docs agent's traces",
+   "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+   "sum": "We fine-tuned GLM 5.3 Flash on Chat LangChain's production traces. It nearly matches GPT-6.1 Sol on our benchmark at 83% lower cost, and now runs in production."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-02T20:00+00:00",
+   "topic": "research",
+   "title": "The demand for frontier intelligence",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "sum": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-02T20:00+00:00",
+   "topic": "prod",
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "url": "https://openai.com/business/customer-stories/leave-a-nest",
+   "sum": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+  },
+  {
+   "src": "GitHub",
+   "ab": "GH",
+   "at": "2026-12-02T18:30+00:00",
+   "topic": "tools",
+   "title": "How do you build securely when AI is writing more of the code?",
+   "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+   "sum": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-02T17:46+00:00",
+   "topic": "agents",
+   "title": "Vercel MCP can now run AI Gateway models",
+   "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+   "sum": "Vercel MCP now runs AI Gateway models from your agent: generate text and images, make typed decisions, and extract typed fields, with no separate API key."
+  },
+  {
+   "src": "Google",
+   "ab": "G",
+   "at": "2026-12-02T17:00+00:00",
+   "topic": "research",
+   "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "sum": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear."
+  },
+  {
+   "src": "Google",
+   "ab": "G",
+   "at": "2026-12-02T17:00+00:00",
+   "topic": "research",
+   "title": "See what 14 builders are making with Gemini 4 models",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+   "sum": "See 14 projects builders made with Gemini 4 Carbon, Hydrogen, and Neon, including a glowing 3D Earth, a Parisian optics lab, and more."
+  },
+  {
+   "src": "NVIDIA",
+   "ab": "NV",
+   "at": "2026-12-02T17:00+00:00",
+   "topic": "agents",
+   "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+   "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
+   "sum": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents..."
+  },
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-12-02T15:59+00:00",
+   "topic": "agents",
+   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "sum": "Today, we’re introducing MolmoWeb 2 , a family of visual web agents that can handle long-horizon browsing tasks out of the box and give developers a starting point for building agents of their own."
+  },
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-12-02T15:06+00:00",
+   "topic": "agents",
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "sum": "Today we are releasing a multilingual extension of EVA-Bench, EVA-Multilingual, that covers all 213 enterprise scenarios in 9 languages , English and 8 others."
+  },
+  {
+   "src": "TechCrunch",
+   "ab": "TC",
+   "at": "2026-12-02T14:35+00:00",
+   "topic": "agents",
+   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+   "sum": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-02T12:00+00:00",
+   "topic": "research",
+   "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+   "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+   "sum": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-02T12:00+00:00",
+   "topic": "research",
+   "title": "Finding logic bugs without general-purpose bug oracles",
+   "url": "https://www.anthropic.com/research/finding-logic-bugs",
+   "sum": "Logic bugs rarely trigger the failures that automated tools detect. We tested four ways of using LLMs to find them, and found that the simplest methods worked best."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-02T12:00+00:00",
+   "topic": "agents",
+   "title": "New ways to build with Claude on AWS",
+   "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+   "sum": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-02T12:00+00:00",
+   "topic": "agents",
+   "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+   "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+   "sum": "Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock."
+  },
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-02T11:56+00:00",
+   "topic": "agents",
+   "title": "Celonis Unveils Enterprise AI Platform With New Context Model, Prediction Models",
+   "url": "https://analyticsindiamag.com/ai-news/celonis-unveils-enterprise-ai-platform-with-new-context-model-prediction-models",
+   "sum": "Cenlonis' enterprise AI platform combines a business context model with AI agent orchestration and specialised prediction models."
+  },
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-02T10:56+00:00",
+   "topic": "agents",
+   "title": "Coforge Unveils Seven-Stage ADLC Platform to Scale AI Agents Safely",
+   "url": "https://analyticsindiamag.com/ai-news/coforge-launches-platform-to-move-ai-agents-into-production",
+   "sum": "Coforge's new platform under its Nuuron enterprise AI suite introduces seven development stages built in with performance testing and governance checks."
+  },
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-02T05:32+00:00",
+   "topic": "infer",
+   "title": "Amazon Unveils Trainium3SR Chip to Speed Up AI Inference",
+   "url": "https://analyticsindiamag.com/ai-news/amazon-unveils-trainium3sr-chip-to-speed-up-ai-inference",
+   "sum": "The new chip pairs Trainium3 with SRAM technology, while Amazon advances its Trainium4, Graviton5, and Nitro infrastructure for cloud computing."
+  },
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-02T05:03+00:00",
+   "topic": "models",
+   "title": "Google DeepMind Unveils Open-Source AI Model to Unlock New Cancer Therapies",
+   "url": "https://analyticsindiamag.com/ai-news/google-deepmind-launches-cellgemma-to-identify-cancer-treatment-candidates",
+   "sum": "Built on Google’s Gemma 4 E4B architecture, CellGemma was trained on more than 564 million cell states to screen drug combinations and identify genetic targets."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-02T00:00+00:00",
+   "topic": "prod",
+   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "url": "https://openai.com/business/customer-stories/godaddy",
+   "sum": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-02T00:00+00:00",
+   "topic": "prod",
+   "title": "Momentic builds software tests that adapt as products change",
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "sum": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-02T00:00+00:00",
+   "topic": "tools",
+   "title": "Bringing dots to more people in ChatGPT",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "sum": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+  },
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-12-02T00:00+00:00",
+   "topic": "tools",
+   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "url": "https://huggingface.co/blog/voice-code-bench",
+   "sum": "Word Error Rate (WER) measures transcript similarity, treating every word as equal. However, not every word is equal."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-02T00:00+00:00",
+   "topic": "tools",
+   "title": "Flint v1.1 now available on AI Gateway for free",
+   "url": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
+   "sum": "Call Recursive's Flint v1.1 for free through Vercel AI Gateway with one API key: no provider account, spend tracking, and traces on every request.",
+   "also": "Vercel"
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-02T00:00+00:00",
+   "topic": "tools",
+   "title": "SubQ Savant 1.4 now available on AI Gateway",
+   "url": "https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway",
+   "sum": "Call SubQ Savant 1.4 through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and traces on every request."
+  },
   {
    "src": "NVIDIA",
    "ab": "NV",
@@ -11,7 +264,8 @@
    "topic": "agents",
    "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
    "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
-   "sum": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,..."
+   "sum": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,...",
+   "also": "NVIDIA"
   },
   {
    "src": "NVIDIA",
@@ -71,20 +325,20 @@
   {
    "src": "Hugging Face",
    "ab": "HF",
-   "at": "2026-12-01T15:56+00:00",
-   "topic": "agents",
-   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "sum": "Today we’re releasing DR Tulu 2 , a state-of-the-art truly open deep research (DR) agent, and DR-Anything, the framework we developed to automatically build and scale its simulated training environments."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
    "at": "2026-12-01T15:50+00:00",
    "topic": "agents",
    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
    "sum": "Why the harness matters for open-weight models An agent is a model and a harness. The harness controls what the model sees, how the agent calls tools, and how it gives its final answer. Frontier models are more forgiving of a weak harness."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-01T13:00+00:00",
+   "topic": "agents",
+   "title": "Vercel MCP now supports Claude Enterprise-managed Auth",
+   "url": "https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp",
+   "sum": "Vercel MCP now supports Claude auto-connect via Claude-issued Enterprise Managed Auth, connecting eligible team members without individual sign-in."
   },
   {
    "src": "Vercel",
@@ -102,7 +356,17 @@
    "topic": "research",
    "title": "Post-quantum cryptography is still safe",
    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
-   "sum": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows."
+   "sum": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
+   "also": "OpenAI"
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-01T00:00+00:00",
+   "topic": "models",
+   "title": "GLM 5.4 now available on AI Gateway",
+   "url": "https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway",
+   "sum": "Call Z.ai's GLM 5.4 through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and traces on every request."
   },
   {
    "src": "Vercel",
@@ -321,15 +585,6 @@
    "sum": "An agent lake holds every trace your agents produce. LangChain shows how it finds the useful traces at scale and turns them into fixes and fine-tuned models."
   },
   {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-11-26T07:17+00:00",
-   "topic": "models",
-   "title": "BharatGen Launches Patram 1.5, a 7B Vision-Language Model for Document Processing",
-   "url": "https://analyticsindiamag.com/ai-news/bharatgen-launches-patram-15-a-7b-vision-language-model-for-document-processing",
-   "sum": "BharatGen's Patram 1.5 is a 7B vision-language model for documents. It handles English and English mixed with Indian languages, takes up to 32,000 tokens and several images per request."
-  },
-  {
    "src": "Hugging Face",
    "ab": "HF",
    "at": "2026-11-26T00:00+00:00",
@@ -346,78 +601,6 @@
    "title": "Why I'm Bullish on MCP for 2027",
    "url": "https://www.philschmid.de/mcp-2027",
    "sum": "Code Mode, typed outputSchema, multimodality, Agent Skills inside MCP, MCP Events and MCP Apps: why Phil Schmid expects MCP to become the integration layer for agent harnesses in 2027."
-  },
-  {
-   "src": "NVIDIA",
-   "ab": "NV",
-   "at": "2026-11-25T19:30+00:00",
-   "topic": "infer",
-   "title": "How to optimize NVFP4 attention on RTX Blackwell through register recycling",
-   "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
-   "sum": "Long sequences make attention the bottleneck when serving large models. NVIDIA shows how it speeds up 4-bit (NVFP4) attention on RTX Blackwell GPUs."
-  },
-  {
-   "src": "Google Research",
-   "ab": "GR",
-   "at": "2026-11-25T17:10+00:00",
-   "topic": "research",
-   "title": "Verifiable Social Reasoning for LLM Assistants",
-   "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-   "sum": "A test of how well assistants understand social situations: agents with hidden motives act out a scene, and the assistant must infer the motive from the user's account, so there is a checkable right answer."
-  },
-  {
-   "src": "GitHub",
-   "ab": "GH",
-   "at": "2026-11-25T16:00+00:00",
-   "topic": "tools",
-   "title": "Art of play in the age of AI",
-   "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-   "sum": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers."
-  },
-  {
-   "src": "GitHub",
-   "ab": "GH",
-   "at": "2026-11-25T15:00+00:00",
-   "topic": "agents",
-   "title": "How to choose the next safe step in application modernization",
-   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-   "sum": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill."
-  },
-  {
-   "src": "Cloudflare",
-   "ab": "CF",
-   "at": "2026-11-25T14:00+00:00",
-   "topic": "agents",
-   "title": "Introducing Search for Agents",
-   "url": "https://blog.cloudflare.com/search-for-agents/",
-   "sum": "Site owners switch on one setting and Cloudflare indexes their content and publishes a search API that AI agents can find and call, with support for the HTTP QUERY method."
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-11-25T12:00+00:00",
-   "topic": "infer",
-   "title": "Migrating our Messages API to Rust",
-   "url": "https://www.anthropic.com/research/migrating-api-to-rust",
-   "sum": "Anthropic rewrote its Messages API in Rust and used the old Python version to check the new one, with teams of Claude agents finding and fixing differences. Analytics India Mag reports 70% less CPU and over 80% less memory."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-11-25T00:00+00:00",
-   "topic": "infer",
-   "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-   "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-   "sum": "Hugging Face gave a coding agent an inference-optimisation skill and let it run serving experiments for an afternoon, to see how fast Inkling 2 Mini can run on one 96 GB RTX PRO 6000."
-  },
-  {
-   "src": "Phil Schmid",
-   "ab": "PS",
-   "at": "2026-11-25T00:00+00:00",
-   "topic": "agents",
-   "title": "How my context engineering changed for Gemini 4 Neon",
-   "url": "https://www.philschmid.de/gemini-4-neon-context-engineering",
-   "sum": "After weeks of building with Gemini 4 Neon, Phil Schmid found that many guardrails, skills and rules written for older models were slowing it down. Five things he changed."
   }
  ]
 }
