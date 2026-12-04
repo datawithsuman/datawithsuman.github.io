@@ -1,9 +1,198 @@
 {
- "updated": "2026-12-03T07:18+00:00",
+ "updated": "2026-12-04T07:55+00:00",
  "days": 7,
- "count": 66,
- "sources": 19,
+ "count": 84,
+ "sources": 20,
  "items": [
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-04T06:00+00:00",
+   "topic": "models",
+   "title": "Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds",
+   "url": "https://analyticsindiamag.com/ai-news/mistral-launches-crashtral-an-ai-model-that-predicts-vehicle-crash-outcomes-in-seconds",
+   "sum": "The model is trained on more than 40,000 full-vehicle crash simulations across eight vehicle design and can predict structural deformation."
+  },
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-04T05:39+00:00",
+   "topic": "infer",
+   "title": "Google Launches MedGemma 2 Healthcare AI With Native Tool Calling",
+   "url": "https://analyticsindiamag.com/ai-news/google-launches-medgemma-2-adds-tool-calling-capabilities-for-healthcare-ai-applications",
+   "sum": "Healthcare developers can access Google's MedGemma 2 through Hugging Face Transformers, vLLM, Ollama, Unsloth, llama.cpp, and MLX."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-04T02:38+00:00",
+   "topic": "agents",
+   "title": "Toward goal-oriented agent improvement with LangSmith Engine",
+   "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+   "sum": "LangChain introduces Goals in LangSmith Engine. Users describe what they want to achieve in natural language, and Engine uses that objective to decide where to investigate and which improvements to pursue. Learn more."
+  },
+  {
+   "src": "transformers",
+   "ab": "TF",
+   "at": "2026-12-04T02:09+00:00",
+   "topic": "models",
+   "title": "transformers v5.26.0 released",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+   "sum": "New Model additions Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network."
+  },
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-12-04T00:00+00:00",
+   "topic": "models",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "url": "https://huggingface.co/blog/qwen4",
+   "sum": "Following the architectural preview in Qwen3.8-Flash-Next, Qwen4-35B-A3B brings Qwen's full next-generation hybrid design into production."
+  },
+  {
+   "src": "Google",
+   "ab": "G",
+   "at": "2026-12-03T18:00+00:00",
+   "topic": "tools",
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "sum": "Update system instructions and tools mid-conversation while preserving your prompt cache."
+  },
+  {
+   "src": "NVIDIA",
+   "ab": "NV",
+   "at": "2026-12-03T17:56+00:00",
+   "topic": "infer",
+   "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+   "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+   "sum": "Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most..."
+  },
+  {
+   "src": "Google Research",
+   "ab": "GR",
+   "at": "2026-12-03T17:11+00:00",
+   "topic": "research",
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "sum": "Introducing MedGemma 2, our most capable open model for health AI developers. Built on Gemma 4, it adds native medical tool calling and grounding capabilities and comes in two sizes tailored for servers and edge devices."
+  },
+  {
+   "src": "Google",
+   "ab": "G",
+   "at": "2026-12-03T17:00+00:00",
+   "topic": "models",
+   "title": "The latest AI news we announced in November 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "sum": "\"}@property --border-mask-color{inherits:false;initial-value:transparent;syntax:\" \"}@property --btn-bg-color{inherits:false;initial-value:transparent;syntax:\" \"}@property --card-draw-percent{inherits:false;initial-value:.1%;syntax:\" \"}@property --card-border-gradient-angle{inherits:false;initial-value:83deg;syntax:\" \"}…"
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-03T16:34+00:00",
+   "topic": "agents",
+   "title": "Fine-tuning an open model on our docs agent's traces",
+   "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+   "sum": "We fine-tuned GLM 5.3 Flash on Chat LangChain's production traces. It nearly matches GPT-6.1 Sol on our benchmark at 83% lower cost, and now runs in production."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-03T16:34+00:00",
+   "topic": "agents",
+   "title": "Evaluating OpenWiki with WikiBench",
+   "url": "https://www.langchain.com/blog/evaluating-openwiki-with-wikibench",
+   "sum": "We built WikiBench to test whether generated wikis help coding agents. Pairing a wiki with source code scored higher than source alone, at lower cost."
+  },
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-12-03T15:55+00:00",
+   "topic": "research",
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "sum": "We're introducing Molmo 3 , a vision-language family of models with open weights, data, and code that brings together scene geometry understanding, 3D grounding, and spatial and embodied reasoning while retaining Molmo 2 's general image and video understanding capabilities."
+  },
+  {
+   "src": "NVIDIA",
+   "ab": "NV",
+   "at": "2026-12-03T15:00+00:00",
+   "topic": "research",
+   "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+   "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+   "sum": "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and..."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-03T14:00+00:00",
+   "topic": "prod",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "sum": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+  },
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-03T12:35+00:00",
+   "topic": "agents",
+   "title": "Tech Mahindra Rolls Out Gemini Enterprise to 50,000 Staff in ‘Client Zero’ Agentic AI Push",
+   "url": "https://analyticsindiamag.com/ai-news/tech-mahindra-to-deploy-gemini-enterprise-across-50000-employees",
+   "sum": "Tech Mahindra's internal skilling programme with Google Cloud has generated more than 12,500 skill badges, according to the company."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-03T12:00+00:00",
+   "topic": "research",
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "sum": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-03T12:00+00:00",
+   "topic": "research",
+   "title": "Looking back on the 2026 midterms",
+   "url": "https://www.anthropic.com/research/2026-midterms",
+   "sum": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-03T12:00+00:00",
+   "topic": "agents",
+   "title": "Containing AI agents with honeytokens",
+   "url": "https://www.anthropic.com/research/honeytokens",
+   "sum": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-03T12:00+00:00",
+   "topic": "research",
+   "title": "Understanding the business value of Claude Code",
+   "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+   "sum": "We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized."
+  },
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-03T11:35+00:00",
+   "topic": "research",
+   "title": "Gnani AI Launches Evon v3.5 Language Model Supporting 30 Indian Languages",
+   "url": "https://analyticsindiamag.com/ai-news/gnani-ai-launches-evon-35-language-model-supporting-30-indian-languages",
+   "sum": "The model returned its first token in 148 milliseconds and scored 88.4% on the IndicSafe benchmark, according to the company's own tests."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-03T08:00+00:00",
+   "topic": "prod",
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "sum": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+  },
   {
    "src": "Analytics India Mag",
    "ab": "AIM",
@@ -23,22 +212,31 @@
    "sum": "Until now, running vision-language models on edge devices meant choosing between poor quality or poor performance. Small models struggle with basic tasks and even 2B–4B parameter models overheat mobile chips, drain battery life, and introduce unacceptable multi-second response delays."
   },
   {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-02T20:32+00:00",
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-03T00:00+00:00",
    "topic": "agents",
-   "title": "Evaluating OpenWiki with WikiBench",
-   "url": "https://www.langchain.com/blog/evaluating-openwiki-with-wikibench",
-   "sum": "We built WikiBench to test whether generated wikis help coding agents. Pairing a wiki with source code scored higher than source alone, at lower cost."
+   "title": "AI SDK 7.1",
+   "url": "https://vercel.com/blog/ai-sdk-7-1",
+   "sum": "AI SDK 7.1 brings new harness adapters, typed decisions, batch processing, mid-run steering, streaming audio, code mode, async video, and durable agent tracing."
   },
   {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-02T20:31+00:00",
-   "topic": "agents",
-   "title": "Fine-tuning an open model on our docs agent's traces",
-   "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
-   "sum": "We fine-tuned GLM 5.3 Flash on Chat LangChain's production traces. It nearly matches GPT-6.1 Sol on our benchmark at 83% lower cost, and now runs in production."
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-03T00:00+00:00",
+   "topic": "tools",
+   "title": "MAI-Transcribe-2.5 now available on AI Gateway",
+   "url": "https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway",
+   "sum": "Call Microsoft AI's MAI-Transcribe-2.5 through Vercel AI Gateway with one API key: no provider account, spend tracking, and traces on every request."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-03T00:00+00:00",
+   "topic": "tools",
+   "title": "MiniMax M4 now available on AI Gateway",
+   "url": "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
+   "sum": "Call MiniMax M4 through Vercel AI Gateway with one API key: no provider account, spend tracking, and traces on every request."
   },
   {
    "src": "OpenAI",
@@ -66,6 +264,15 @@
    "title": "How do you build securely when AI is writing more of the code?",
    "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
    "sum": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work."
+  },
+  {
+   "src": "Meta Engineering",
+   "ab": "M",
+   "at": "2026-12-02T18:00+00:00",
+   "topic": "tools",
+   "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+   "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+   "sum": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data."
   },
   {
    "src": "Vercel",
@@ -102,15 +309,6 @@
    "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
    "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
    "sum": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents..."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-12-02T15:59+00:00",
-   "topic": "agents",
-   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-   "url": "https://huggingface.co/blog/allenai/molmoweb2",
-   "sum": "Today, we’re introducing MolmoWeb 2 , a family of visual web agents that can handle long-horizon browsing tasks out of the box and give developers a starting point for building agents of their own."
   },
   {
    "src": "Hugging Face",
@@ -295,15 +493,6 @@
    "sum": "Release v5.25.0 New Model additions Ergo Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient."
   },
   {
-   "src": "TechCrunch",
-   "ab": "TC",
-   "at": "2026-12-01T17:45+00:00",
-   "topic": "models",
-   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-   "sum": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
-  },
-  {
    "src": "Google",
    "ab": "G",
    "at": "2026-12-01T17:00+00:00",
@@ -421,15 +610,6 @@
    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
    "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
    "sum": "How Copilot code review combines independent AI reviewers to find more bugs with less noise."
-  },
-  {
-   "src": "Google",
-   "ab": "G",
-   "at": "2026-11-30T17:00+00:00",
-   "topic": "agents",
-   "title": "How agents are reshaping software engineering",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-   "sum": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
   },
   {
    "src": "NVIDIA",
@@ -576,31 +756,13 @@
    "sum": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors."
   },
   {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-11-26T10:21+00:00",
-   "topic": "agents",
-   "title": "The Agent Lake",
-   "url": "https://www.langchain.com/blog/the-agent-lake",
-   "sum": "An agent lake holds every trace your agents produce. LangChain shows how it finds the useful traces at scale and turns them into fixes and fine-tuned models."
-  },
-  {
    "src": "Hugging Face",
    "ab": "HF",
-   "at": "2026-11-26T00:00+00:00",
+   "at": "2026-11-28T00:00+00:00",
    "topic": "agents",
-   "title": "Swarms, flocks, gangs: how to build, train and evaluate multi-agent systems",
-   "url": "https://huggingface.co/blog/training-swarms",
-   "sum": "First post in a series on building and training swarms of agents on small, affordable models, with examples you can rerun on Hugging Face Jobs for about $50."
-  },
-  {
-   "src": "Phil Schmid",
-   "ab": "PS",
-   "at": "2026-11-26T00:00+00:00",
-   "topic": "agents",
-   "title": "Why I'm Bullish on MCP for 2027",
-   "url": "https://www.philschmid.de/mcp-2027",
-   "sum": "Code Mode, typed outputSchema, multimodality, Agent Skills inside MCP, MCP Events and MCP Apps: why Phil Schmid expects MCP to become the integration layer for agent harnesses in 2027."
+   "title": "Evaluating agents entirely on the Hub",
+   "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+   "sum": "AI benchmarks are no longer a prompt and an answer. Each task is a container holding a whole project, sometimes with several apps running inside it. A harness drives the model through tens or hundreds of tool calls, and grading may need a container of its own plus an LLM judge ."
   }
  ]
 }
