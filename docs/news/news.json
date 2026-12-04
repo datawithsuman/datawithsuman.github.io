@@ -1,9 +1,108 @@
 {
- "updated": "2026-12-04T07:55+00:00",
+ "updated": "2026-12-04T20:49+00:00",
  "days": 7,
- "count": 84,
+ "count": 94,
  "sources": 20,
  "items": [
+  {
+   "src": "Latent Space",
+   "ab": "LS",
+   "at": "2026-12-04T19:48+00:00",
+   "topic": "models",
+   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+   "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+   "sum": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work."
+  },
+  {
+   "src": "Meta Engineering",
+   "ab": "M",
+   "at": "2026-12-04T18:56+00:00",
+   "topic": "infer",
+   "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+   "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+   "sum": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers."
+  },
+  {
+   "src": "Latent Space",
+   "ab": "LS",
+   "at": "2026-12-04T18:24+00:00",
+   "topic": "models",
+   "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+   "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+   "sum": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica..."
+  },
+  {
+   "src": "NVIDIA",
+   "ab": "NV",
+   "at": "2026-12-04T17:49+00:00",
+   "topic": "infer",
+   "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+   "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+   "sum": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,..."
+  },
+  {
+   "src": "Google Research",
+   "ab": "GR",
+   "at": "2026-12-04T16:05+00:00",
+   "topic": "research",
+   "title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+   "sum": "We introduce a family of post-training losses J Q , a family of post-training losses for reasoning models whose single commitment parameter interpolates between reinforcement learning and maximum likelihood, the objective behind supervised fine-tuning."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-04T16:00+00:00",
+   "topic": "tools",
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "sum": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+  },
+  {
+   "src": "NVIDIA",
+   "ab": "NV",
+   "at": "2026-12-04T16:00+00:00",
+   "topic": "infer",
+   "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+   "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+   "sum": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at..."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-04T15:47+00:00",
+   "topic": "agents",
+   "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+   "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+   "sum": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data."
+  },
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-12-04T15:30+00:00",
+   "topic": "infer",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "sum": "At a glance π0.5, original Ash-Droid Ash-Libero Role Generalist, real-robot data Specialist, simulated tabletop Parameters 3.62B 1.51B (58.3% fewer) 1.46B (59.7% fewer) Weights file 7.47 GB 3.02 GB 2.92 GB MolmoSpaces 20.5% 30.8% RoboLab 30.6% 41.8% LIBERO-PRO 53.7% 58.1% Latency, NVIDIA H200 30.2 ms and 26.1 ms 17.1 m…"
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-04T14:50+00:00",
+   "topic": "tools",
+   "title": "Vercel CLI supports OIDC token exchange",
+   "url": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
+   "sum": "Workload Identity Federation (WIF) allows exchanging OIDC tokens for short-lived Vercel CLI access tokens"
+  },
+  {
+   "src": "transformers",
+   "ab": "TF",
+   "at": "2026-12-04T12:19+00:00",
+   "topic": "models",
+   "title": "transformers v5.26.0 released",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+   "sum": "New Model additions Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network."
+  },
   {
    "src": "Analytics India Mag",
    "ab": "AIM",
@@ -30,15 +129,6 @@
    "title": "Toward goal-oriented agent improvement with LangSmith Engine",
    "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
    "sum": "LangChain introduces Goals in LangSmith Engine. Users describe what they want to achieve in natural language, and Engine uses that objective to decide where to investigate and which improvements to pursue. Learn more."
-  },
-  {
-   "src": "transformers",
-   "ab": "TF",
-   "at": "2026-12-04T02:09+00:00",
-   "topic": "models",
-   "title": "transformers v5.26.0 released",
-   "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
-   "sum": "New Model additions Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network."
   },
   {
    "src": "Hugging Face",
@@ -224,6 +314,15 @@
    "src": "Vercel",
    "ab": "V",
    "at": "2026-12-03T00:00+00:00",
+   "topic": "models",
+   "title": "Qwen4-35B-A3B now available on AI Gateway",
+   "url": "https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway",
+   "sum": "Call Alibaba's open-weight Qwen4-35B-A3B through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, and spend tracking."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-03T00:00+00:00",
    "topic": "tools",
    "title": "MAI-Transcribe-2.5 now available on AI Gateway",
    "url": "https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway",
@@ -392,15 +491,6 @@
    "sum": "The new chip pairs Trainium3 with SRAM technology, while Amazon advances its Trainium4, Graviton5, and Nitro infrastructure for cloud computing."
   },
   {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-02T05:03+00:00",
-   "topic": "models",
-   "title": "Google DeepMind Unveils Open-Source AI Model to Unlock New Cancer Therapies",
-   "url": "https://analyticsindiamag.com/ai-news/google-deepmind-launches-cellgemma-to-identify-cancer-treatment-candidates",
-   "sum": "Built on Google’s Gemma 4 E4B architecture, CellGemma was trained on more than 564 million cell states to screen drug combinations and identify genetic targets."
-  },
-  {
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-02T00:00+00:00",
@@ -472,7 +562,7 @@
    "topic": "agents",
    "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
    "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
-   "sum": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space..."
+   "sum": "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based applications and services expand,..."
   },
   {
    "src": "NVIDIA",
