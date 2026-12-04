@@ -1,8 +1,35 @@
 {
  "updated": "2026-12-04",
  "days": 7,
- "count": 71,
+ "count": 68,
  "jobs": [
+  {
+   "title": "Senior AI/ML Engineer",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Bengaluru",
+   "posted": "2026-12-04",
+   "url": "https://careers.unitedhealthgroup.com/job/bengaluru/senior-ai-ml-engineer/34088/96936504608",
+   "jd": {
+    "skills": [
+     "Agents",
+     "MLOps",
+     "LLMs",
+     "RAG",
+     "Generative AI",
+     "AWS"
+    ],
+    "needs": [
+     "Bachelor's degree in Computer Science, Engineering, Artificial Intelligence, Data Science, or related field; Master's degree preferred",
+     "12+ years of software engineering, AI engineering, platform engineering, or backend systems development experience",
+     "Experience building and deploying AI/ML solutions into production environments"
+    ]
+   },
+   "exp": [
+    12,
+    null
+   ],
+   "exp_from": "jd"
+  },
   {
    "title": "Python Full Stack and AI Engineer",
    "company": "Tredence",
@@ -83,6 +110,11 @@
    "location": "Bengaluru",
    "posted": "2026-12-03",
    "url": "https://careers.unitedhealthgroup.com/job/bengaluru/senior-ai-ml-engineer/34088/104145366480",
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Statistics",
@@ -97,12 +129,7 @@
      "8+ years of Relevant professional experience with strong hands-on AI/ML development expertise",
      "Solid hands-on Python programming experience for developing AI/ML applications and solutions"
     ]
-   },
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Lead AI/ML Engineer",
@@ -110,6 +137,11 @@
    "location": "Noida",
    "posted": "2026-12-03",
    "url": "https://careers.unitedhealthgroup.com/job/noida/lead-ai-ml-engineer/34088/104145366048",
+   "exp": [
+    7,
+    null
+   ],
+   "exp_from": "title",
    "jd": {
     "skills": [
      "LLMs",
@@ -124,12 +156,7 @@
      "Hands-on experience with Visual Studio Code",
      "Hands-on experience with Azure cloud services, particularly Azure AI and Machine Learning services"
     ]
-   },
-   "exp": [
-    7,
-    null
-   ],
-   "exp_from": "title"
+   }
   },
   {
    "title": "Applied AI Engineer",
@@ -383,6 +410,7 @@
    "location": "Bengaluru",
    "posted": "2026-12-03",
    "url": "https://www.amazon.jobs/en/jobs/10620601/german-ai-benchmarking-specialist-sp-support-international-seller-growth",
+   "exp_from": "none",
    "jd": {
     "skills": [
      "LLMs",
@@ -392,8 +420,7 @@
      "Bachelor's degree or equivalent",
      "Experience with computer skills, including proficiency in MS Office (Word, Excel, PowerPoint)"
     ]
-   },
-   "exp_from": "none"
+   }
   },
   {
    "title": "Associate Architect - Machine Learning (AWS Connect)",
@@ -695,60 +722,6 @@
      "Master's or Bachelor's degree in computer science, Machine Learning, or related field",
      "3+ years of experience in applied AI/ML with statistics, with a aolid track record of delivering production-grade models",
      "Experience with language modeling - Embedding models, LLM training and fine-tuning (e.g., GPT, LLaMA, Mistral, Qwen)"
-    ]
-   }
-  },
-  {
-   "title": "Lead AI/ML Engineer",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Noida",
-   "posted": "2026-12-01",
-   "url": "https://careers.unitedhealthgroup.com/job/noida/lead-ai-ml-engineer/34088/103175595008",
-   "exp": [
-    2,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "RAG",
-     "Vector databases",
-     "Optimisation",
-     "Azure",
-     "Generative AI"
-    ],
-    "needs": [
-     "2+ years in hands-on AI/LLM development (prompt engineering, RAG, agent workflows, embeddings, vector stores, generative models)",
-     "Experience with LLM-based development, including instruction tuning, prompt engineering, retrieval-augmented generation (RAG), or evaluation frameworks",
-     "Practical experience with AI development tools such as Copilot Studio, GitHub Copilot, or M365 Copilot integrations"
-    ]
-   }
-  },
-  {
-   "title": "Senior AI/ML Engineer - Python, Agentic AI",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Noida",
-   "posted": "2026-12-01",
-   "url": "https://careers.unitedhealthgroup.com/job/noida/senior-ai-ml-engineer-python-agentic-ai/34088/104057297488",
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Generative AI",
-     "Python",
-     "AWS",
-     "LLMs",
-     "Agents",
-     "NLP"
-    ],
-    "needs": [
-     "8+ years of software engineering experience",
-     "5+ years of hands-on experience building AI/ML solutions, including LLMs, Generative AI, and traditional ML models",
-     "4+ years of experience with Web and API development"
     ]
    }
   },
@@ -1511,33 +1484,6 @@
    }
   },
   {
-   "title": "AI or ML Engineer",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Hyderabad",
-   "posted": "2026-11-29",
-   "url": "https://careers.unitedhealthgroup.com/job/hyderabad/ai-or-ml-engineer/34088/103973035264",
-   "exp": [
-    7,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "RAG",
-     "Agents",
-     "Python",
-     "Docker",
-     "AWS"
-    ],
-    "needs": [
-     "Bachelor's degree or higher in computer science engineering. Overall 7+ years of experience in AI ML roles",
-     "Experience in implementing real projects and developing AI Agents using Gen AI, Fine tuning LLMs , RAG",
-     "Experience in AIDLC framework and AI tools like Claude, Codex, CoPilot etc."
-    ]
-   }
-  },
-  {
    "title": "Data Scientist",
    "company": "HP",
    "location": "Bengaluru",
@@ -1712,33 +1658,6 @@
      "2+ years of data scientist or similar role involving data extraction, analysis, statistical modeling and communication experience",
      "2+ years of data querying languages (e.g. SQL, Hadoop/Hive) experience",
      "Master's degree in a quantitative field, or Bachelor's degree and 5+ years of a quantitative field such as statistics, mathematics, data science, business analytics…"
-    ]
-   }
-  },
-  {
-   "title": "Staff Forward Deployed AI Engineer",
-   "company": "MongoDB",
-   "location": "Bengaluru",
-   "posted": "2026-11-26",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8304154",
-   "exp": [
-    10,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Generative AI",
-     "SQL",
-     "Python",
-     "AWS",
-     "GCP",
-     "Azure"
-    ],
-    "needs": [
-     "10+ years of experience as a field engineer or professional services consultant or full stack developer working directly with Enterprise clients.",
-     "Proficiency in Python and Java or C#, and some familiarity with common database access patterns and frameworks in one or more of these languages.",
-     "Deep experience developing enterprise applications using relational databases, and employing SQL and stored procedures with Oracle, MS SQL Server, Sybase and/or…"
     ]
    }
   }
