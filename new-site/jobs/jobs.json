@@ -9,6 +9,11 @@
    "location": "Bengaluru",
    "posted": "2026-12-04",
    "url": "https://careers.unitedhealthgroup.com/job/bengaluru/senior-ai-ml-engineer/34088/96936504608",
+   "exp": [
+    12,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Agents",
@@ -23,9 +28,31 @@
      "12+ years of software engineering, AI engineering, platform engineering, or backend systems development experience",
      "Experience building and deploying AI/ML solutions into production environments"
     ]
+   }
+  },
+  {
+   "title": "Senior Applied Scientist, Amazon Supply Chain Services",
+   "company": "Amazon",
+   "location": "Gurugram",
+   "posted": "2026-12-04",
+   "url": "https://www.amazon.jobs/en/jobs/10619795/senior-applied-scientist-amazon-supply-chain-services",
+   "jd": {
+    "skills": [
+     "Spark",
+     "Deep learning",
+     "Time series",
+     "Python",
+     "TensorFlow",
+     "scikit-learn"
+    ],
+    "needs": [
+     "PhD, or Master's degree and 6+ years of applied research experience",
+     "Experience with modeling tools such as R, scikit-learn, Spark MLLib, MxNet, Tensorflow, numpy, scipy etc.",
+     "Experience with large scale distributed systems such as Hadoop, Spark etc."
+    ]
    },
    "exp": [
-    12,
+    6,
     null
    ],
    "exp_from": "jd"
@@ -172,31 +199,6 @@
     "needs": [
      "Partner closely with customer engineering teams and OpenAI Product, Research, Engineering, Security, and go-to-market teams, translating deployment experience into…",
      "Are highly proficient in Python and comfortable working across an AI application stack; experience with JavaScript, TypeScript, or another relevant language is valuable."
-    ]
-   }
-  },
-  {
-   "title": "Senior AI Silicon Infrastructure Engineer",
-   "company": "Microsoft",
-   "location": "Bengaluru, Hyderabad, Noida",
-   "posted": "2026-12-03",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978169",
-   "exp": [
-    6,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Azure",
-     "Python",
-     "Kubernetes",
-     "Docker",
-     "Optimisation"
-    ],
-    "needs": [
-     "Bachelor's degree in Electrical Engineering, Computer Engineering, Computer Science, or equivalent work experience.",
-     "6+ years of experience in CAD/EDA infrastructure, software development or DevOps engineering."
     ]
    }
   },
