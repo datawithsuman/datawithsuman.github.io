@@ -9,6 +9,11 @@
    "location": "Gurugram",
    "posted": "2026-12-05",
    "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Data-Scientist-III---Product-Analytics--Payments--Orders---Reservations_R-111402-1",
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Statistics",
@@ -23,12 +28,7 @@
      "5+ years of relevant professional experience in data science, analytics, decision science, experimentation, or a related quantitative role.",
      "Strong proficiency in SQL and Python, including experience with data extraction, transformation, statistical analysis, modeling, automation, and large, multisource…"
     ]
-   },
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Senior AI/ML Engineer",
@@ -235,6 +235,11 @@
    "location": "Bengaluru, Hyderabad, Noida",
    "posted": "2026-12-03",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393556978169",
+   "exp": [
+    6,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Azure",
@@ -247,12 +252,7 @@
      "Bachelor's degree in Electrical Engineering, Computer Engineering, Computer Science, or equivalent work experience.",
      "6+ years of experience in CAD/EDA infrastructure, software development or DevOps engineering."
     ]
-   },
-   "exp": [
-    6,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Manager - AI Engineer",
