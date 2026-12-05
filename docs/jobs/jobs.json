@@ -1,8 +1,35 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "days": 7,
- "count": 68,
+ "count": 64,
  "jobs": [
+  {
+   "title": "Data Scientist III - Product Analytics: Payments, Orders & Reservations",
+   "company": "Expedia",
+   "location": "Gurugram",
+   "posted": "2026-12-05",
+   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Data-Scientist-III---Product-Analytics--Payments--Orders---Reservations_R-111402-1",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "A/B testing",
+     "Python",
+     "SQL",
+     "Databricks",
+     "Time series"
+    ],
+    "needs": [
+     "Bachelor’s degree in Mathematics, Statistics, Data Science, Economics, Computer Science, Engineering, Finance, or a related quantitative discipline; or equivalent…",
+     "5+ years of relevant professional experience in data science, analytics, decision science, experimentation, or a related quantitative role.",
+     "Strong proficiency in SQL and Python, including experience with data extraction, transformation, statistical analysis, modeling, automation, and large, multisource…"
+    ]
+   },
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd"
+  },
   {
    "title": "Senior AI/ML Engineer",
    "company": "Optum (UnitedHealth Group)",
@@ -36,6 +63,11 @@
    "location": "Gurugram",
    "posted": "2026-12-04",
    "url": "https://www.amazon.jobs/en/jobs/10619795/senior-applied-scientist-amazon-supply-chain-services",
+   "exp": [
+    6,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Spark",
@@ -50,12 +82,7 @@
      "Experience with modeling tools such as R, scikit-learn, Spark MLLib, MxNet, Tensorflow, numpy, scipy etc.",
      "Experience with large scale distributed systems such as Hadoop, Spark etc."
     ]
-   },
-   "exp": [
-    6,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Python Full Stack and AI Engineer",
@@ -201,6 +228,31 @@
      "Are highly proficient in Python and comfortable working across an AI application stack; experience with JavaScript, TypeScript, or another relevant language is valuable."
     ]
    }
+  },
+  {
+   "title": "Senior AI Silicon Infrastructure Engineer",
+   "company": "Microsoft",
+   "location": "Bengaluru, Hyderabad, Noida",
+   "posted": "2026-12-03",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978169",
+   "jd": {
+    "skills": [
+     "Azure",
+     "Python",
+     "Kubernetes",
+     "Docker",
+     "Optimisation"
+    ],
+    "needs": [
+     "Bachelor's degree in Electrical Engineering, Computer Engineering, Computer Science, or equivalent work experience.",
+     "6+ years of experience in CAD/EDA infrastructure, software development or DevOps engineering."
+    ]
+   },
+   "exp": [
+    6,
+    null
+   ],
+   "exp_from": "jd"
   },
   {
    "title": "Manager - AI Engineer",
@@ -1509,157 +1561,6 @@
      "Experience in working collaboratively with cross-functional teams to develop appropriate analytical models and identify incremental revenue margin/ productivity…",
      "Experience in marketing/sales strategies, analyzing data and identifying insights to optimize and develop campaigns, identifying opportunities to improve campaign…",
      "3+ years of work experience in related field."
-    ]
-   }
-  },
-  {
-   "title": "Machine Learning Engineer",
-   "company": "HP",
-   "location": "Bengaluru",
-   "posted": "2026-11-27",
-   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Machine-Learning-Engineer_3171594-1",
-   "exp": [
-    2,
-    4
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "AWS",
-     "Statistics",
-     "Python",
-     "PyTorch",
-     "TensorFlow",
-     "scikit-learn"
-    ],
-    "needs": [
-     "Four-year or Graduate Degree in Computer Science, Statistics, Mathematics, Data Science, or any other related discipline or commensurate work experience or demonstrated…",
-     "Typically has 2-4 years of work experience, preferably in computer programming languages, machine learning, algorithms, statistical methods, or a related field or an…"
-    ]
-   }
-  },
-  {
-   "title": "Senior Data Scientist",
-   "company": "EXL",
-   "location": "Gurugram",
-   "posted": "2026-11-27",
-   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23191",
-   "exp": [
-    2,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Python",
-     "Kubernetes",
-     "Docker",
-     "AWS",
-     "Azure",
-     "Statistics"
-    ],
-    "needs": [
-     "Minimum 2 + years of hands‑on experience in end‑to‑end risk model development, validation, or monitoring in banking or financial services.",
-     "4 + years of experience building and deploying ML models for fraud detection, preferably using Python (scikit‑learn, pandas, XGBoost, LightGBM).",
-     "Strong expertise in feature engineering, handling imbalanced datasets, and model evaluation techniques."
-    ]
-   }
-  },
-  {
-   "title": "Senior Engineer AI-ML",
-   "company": "Citi",
-   "location": "Pune",
-   "posted": "2026-11-27",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Senior-Engineer-AI-ML_26986557",
-   "exp": [
-    6,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Generative AI",
-     "Python",
-     "Agents",
-     "NLP",
-     "PyTorch",
-     "TensorFlow"
-    ],
-    "needs": [
-     "6+ years of relevant experience in AL, ML with strong proficiency in Python programming and experience with libraries such as NumPy, Pandas, Scikit-learn, TensorFlow…",
-     "Hands-on experience with Machine Learning, Generative AI, and Agentic AI systems.",
-     "Experience with Natural Language Processing (NLP), computer vision, or other AI domains."
-    ]
-   }
-  },
-  {
-   "title": "Generative AI & Agent Systems Engineer",
-   "company": "Bosch",
-   "location": "Bengaluru",
-   "posted": "2026-11-27",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163963058",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Agents",
-     "RAG",
-     "LLMs",
-     "Python",
-     "Azure",
-     "Optimisation"
-    ]
-   }
-  },
-  {
-   "title": "Generative AI & Agent Systems Engineer",
-   "company": "Bosch",
-   "location": "Bengaluru",
-   "posted": "2026-11-27",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163962938",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Agents",
-     "RAG",
-     "LLMs",
-     "Python",
-     "Azure",
-     "Optimisation"
-    ]
-   }
-  },
-  {
-   "title": "Data Scientist II",
-   "company": "Amazon",
-   "location": "Bengaluru",
-   "posted": "2026-11-27",
-   "url": "https://www.amazon.jobs/en/jobs/10615771/data-scientist-ii",
-   "exp": [
-    2,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "Time series",
-     "A/B testing",
-     "Optimisation",
-     "Python",
-     "SQL"
-    ],
-    "needs": [
-     "2+ years of data scientist or similar role involving data extraction, analysis, statistical modeling and communication experience",
-     "2+ years of data querying languages (e.g. SQL, Hadoop/Hive) experience",
-     "Master's degree in a quantitative field, or Bachelor's degree and 5+ years of a quantitative field such as statistics, mathematics, data science, business analytics…"
     ]
    }
   }
