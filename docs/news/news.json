@@ -1,9 +1,28 @@
 {
- "updated": "2026-12-05T07:44+00:00",
+ "updated": "2026-12-05T20:28+00:00",
  "days": 7,
- "count": 95,
+ "count": 96,
  "sources": 19,
  "items": [
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-05T11:30+00:00",
+   "topic": "tools",
+   "title": "AI Can Build Almost Anything. But Can It Make It Good?",
+   "url": "https://analyticsindiamag.com/deep-tech/ai-can-build-almost-anything-but-can-it-make-it-good",
+   "sum": "As AI lowers the barriers to building software, Figma argues that design judgement, product thinking and human creativity will become more valuable."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-05T09:00+00:00",
+   "topic": "tools",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "sum": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "also": "Anthropic"
+  },
   {
    "src": "Vercel",
    "ab": "V",
@@ -489,15 +508,6 @@
    "title": "Coforge Unveils Seven-Stage ADLC Platform to Scale AI Agents Safely",
    "url": "https://analyticsindiamag.com/ai-news/coforge-launches-platform-to-move-ai-agents-into-production",
    "sum": "Coforge's new platform under its Nuuron enterprise AI suite introduces seven development stages built in with performance testing and governance checks."
-  },
-  {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-02T05:32+00:00",
-   "topic": "infer",
-   "title": "Amazon Unveils Trainium3SR Chip to Speed Up AI Inference",
-   "url": "https://analyticsindiamag.com/ai-news/amazon-unveils-trainium3sr-chip-to-speed-up-ai-inference",
-   "sum": "The new chip pairs Trainium3 with SRAM technology, while Amazon advances its Trainium4, Graviton5, and Nitro infrastructure for cloud computing."
   },
   {
    "src": "OpenAI",
