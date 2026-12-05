@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-05",
  "days": 7,
- "count": 64,
+ "count": 63,
  "jobs": [
   {
    "title": "Data Scientist III - Product Analytics: Payments, Orders & Reservations",
@@ -226,31 +226,6 @@
     "needs": [
      "Partner closely with customer engineering teams and OpenAI Product, Research, Engineering, Security, and go-to-market teams, translating deployment experience into…",
      "Are highly proficient in Python and comfortable working across an AI application stack; experience with JavaScript, TypeScript, or another relevant language is valuable."
-    ]
-   }
-  },
-  {
-   "title": "Senior AI Silicon Infrastructure Engineer",
-   "company": "Microsoft",
-   "location": "Bengaluru, Hyderabad, Noida",
-   "posted": "2026-12-03",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978169",
-   "exp": [
-    6,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Azure",
-     "Python",
-     "Kubernetes",
-     "Docker",
-     "Optimisation"
-    ],
-    "needs": [
-     "Bachelor's degree in Electrical Engineering, Computer Engineering, Computer Science, or equivalent work experience.",
-     "6+ years of experience in CAD/EDA infrastructure, software development or DevOps engineering."
     ]
    }
   },
