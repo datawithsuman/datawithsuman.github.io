@@ -1,9 +1,18 @@
 {
- "updated": "2026-12-05T20:28+00:00",
+ "updated": "2026-12-06T07:30+00:00",
  "days": 7,
- "count": 96,
+ "count": 95,
  "sources": 19,
  "items": [
+  {
+   "src": "Simon Willison",
+   "ab": "SW",
+   "at": "2026-12-05T23:57+00:00",
+   "topic": "agents",
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "sum": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database."
+  },
   {
    "src": "Analytics India Mag",
    "ab": "AIM",
@@ -854,24 +863,6 @@
    "title": "Step 5 now available on AI Gateway",
    "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
    "sum": "Call StepFun's Step 5 through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and traces on every request."
-  },
-  {
-   "src": "Simon Willison",
-   "ab": "SW",
-   "at": "2026-11-28T17:45+00:00",
-   "topic": "agents",
-   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "sum": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-11-28T00:00+00:00",
-   "topic": "agents",
-   "title": "Evaluating agents entirely on the Hub",
-   "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
-   "sum": "AI benchmarks are no longer a prompt and an answer. Each task is a container holding a whole project, sometimes with several apps running inside it. A harness drives the model through tens or hundreds of tool calls, and grading may need a container of its own plus an LLM judge ."
   }
  ]
 }
