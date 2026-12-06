@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-06",
  "days": 7,
- "count": 64,
+ "count": 63,
  "jobs": [
   {
    "title": "Data Scientist III - Product Analytics: Payments, Orders & Reservations",
@@ -235,6 +235,11 @@
    "location": "Bengaluru, Hyderabad, Noida",
    "posted": "2026-12-03",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393556978169",
+   "exp": [
+    6,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Azure",
@@ -247,12 +252,7 @@
      "Bachelor's degree in Electrical Engineering, Computer Engineering, Computer Science, or equivalent work experience.",
      "6+ years of experience in CAD/EDA infrastructure, software development or DevOps engineering."
     ]
-   },
-   "exp": [
-    6,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Manager - AI Engineer",
@@ -1237,33 +1237,6 @@
      "Experience: 9+ years in Data Science, Product Analytics, or Business Analytics, including dedicated people leadership and team mentorship.",
      "Technical Toolkit: Advanced proficiency in SQL, Python, large-scale data systems, statistical modeling, and rigorous experimentation frameworks.",
      "Education: Master’s degree in a quantitative discipline (Data Science, Statistics, Mathematics, Computer Science, Economics, Business Analytics) or equivalent practical…"
-    ]
-   }
-  },
-  {
-   "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
-   "company": "Salesforce",
-   "location": "2 locations in India",
-   "posted": "2026-11-30",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
-   "exp": [
-    10,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Fine-tuning",
-     "LLMs",
-     "Optimisation",
-     "Agents",
-     "Python",
-     "PyTorch"
-    ],
-    "needs": [
-     "10+ years of software engineering experience, including technical leadership on production systems.",
-     "Strong Python engineering experience building and maintaining reliable production systems.",
-     "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
     ]
    }
   },
