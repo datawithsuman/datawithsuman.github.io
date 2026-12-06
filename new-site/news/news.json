@@ -1,17 +1,44 @@
 {
- "updated": "2026-12-06T07:30+00:00",
+ "updated": "2026-12-06T20:30+00:00",
  "days": 7,
- "count": 95,
- "sources": 19,
+ "count": 98,
+ "sources": 20,
  "items": [
+  {
+   "src": "The Verge",
+   "ab": "VG",
+   "at": "2026-12-06T14:11-05:00",
+   "topic": "agents",
+   "title": "Apple could build an App Store for AI agents",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "sum": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store."
+  },
+  {
+   "src": "Latent Space",
+   "ab": "LS",
+   "at": "2026-12-06T05:37+00:00",
+   "topic": "agents",
+   "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+   "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+   "sum": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th..."
+  },
   {
    "src": "Simon Willison",
    "ab": "SW",
    "at": "2026-12-05T23:57+00:00",
    "topic": "agents",
-   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-   "sum": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database."
+   "sum": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-05T12:00+00:00",
+   "topic": "research",
+   "title": "Measuring model capabilities for pacing the frontier",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "sum": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI."
   },
   {
    "src": "Analytics India Mag",
@@ -29,8 +56,7 @@
    "topic": "tools",
    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "sum": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-   "also": "Anthropic"
+   "sum": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
   },
   {
    "src": "Vercel",
