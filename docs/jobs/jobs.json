@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-07",
  "days": 7,
- "count": 66,
+ "count": 70,
  "jobs": [
   {
    "title": "Director - Data Science (BFSI)",
@@ -9,12 +9,39 @@
    "location": "Bengaluru",
    "posted": "2026-12-07",
    "url": "https://tredence.ripplehire.com/candidate/?token=rzuz0vttMaz0VxxVzDiY&source=CAREERSITE#detail/job/905300",
-   "jd": {},
    "exp": [
     8,
     null
    ],
-   "exp_from": "title"
+   "exp_from": "title",
+   "jd": {}
+  },
+  {
+   "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
+   "company": "Salesforce",
+   "location": "2 locations in India",
+   "posted": "2026-12-07",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
+   "jd": {
+    "skills": [
+     "Fine-tuning",
+     "LLMs",
+     "Optimisation",
+     "Agents",
+     "Python",
+     "PyTorch"
+    ],
+    "needs": [
+     "10+ years of software engineering experience, including technical leadership on production systems.",
+     "Strong Python engineering experience building and maintaining reliable production systems.",
+     "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
+    ]
+   },
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd"
   },
   {
    "title": "AI/ML Engineer",
@@ -22,6 +49,11 @@
    "location": "Noida",
    "posted": "2026-12-07",
    "url": "https://careers.unitedhealthgroup.com/job/noida/ai-ml-engineer/34088/104289124704",
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Spark",
@@ -36,12 +68,24 @@
      "5+ years of hands-on experience in machine learning, applied AI, or data science engineering roles",
      "Practical experience with large language models, including"
     ]
+   }
+  },
+  {
+   "title": "Associate Director - AI/ML Engineer",
+   "company": "KPMG",
+   "location": "Bengaluru",
+   "posted": "2026-12-07",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052439",
+   "jd": {
+    "skills": [
+     "MLOps"
+    ]
    },
    "exp": [
-    5,
+    8,
     null
    ],
-   "exp_from": "jd"
+   "exp_from": "title"
   },
   {
    "title": "Data Scientist II, Competitive Intellegence",
@@ -49,6 +93,11 @@
    "location": "2 locations in India",
    "posted": "2026-12-07",
    "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Competitive-Intellegence_R-111780",
+   "exp": [
+    2,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Statistics",
@@ -59,10 +108,27 @@
      "Relevant experience in data science, analytics, or a related quantitative role; typically 2+ years of relevant experience or equivalent demonstrated capability.",
      "Bachelor’s or master’s degree in a quantitative discipline, or equivalent practical experience."
     ]
+   }
+  },
+  {
+   "title": "Lead Assistant Manager, GenAI Full Stack Developer",
+   "company": "EXL",
+   "location": "Gurugram",
+   "posted": "2026-12-07",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/20685",
+   "jd": {
+    "skills": [
+     "Python",
+     "LLMs",
+     "Generative AI"
+    ],
+    "needs": [
+     "Bachelor’s degree; 3–4 years in full-stack or backend web development."
+    ]
    },
    "exp": [
-    2,
-    null
+    3,
+    4
    ],
    "exp_from": "jd"
   },
@@ -72,16 +138,16 @@
    "location": "India",
    "posted": "2026-12-07",
    "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23400",
-   "jd": {
-    "needs": [
-     "Bachelor Degree in relevant field with 6- 8 years of relevant experience An AI & ML Engineer is responsible for designing, developing, and implementing machine learning…"
-    ]
-   },
    "exp": [
     6,
     8
    ],
-   "exp_from": "jd"
+   "exp_from": "jd",
+   "jd": {
+    "needs": [
+     "Bachelor Degree in relevant field with 6- 8 years of relevant experience An AI & ML Engineer is responsible for designing, developing, and implementing machine learning…"
+    ]
+   }
   },
   {
    "title": "Machine Learning Engineer - Finance Data and Technology (FDT)",
@@ -89,8 +155,33 @@
    "location": "Bengaluru",
    "posted": "2026-12-07",
    "url": "https://jobs.apple.com/en-in/details/200698104/machine-learning-engineer-finance-data-and-technology-fdt",
-   "jd": {},
-   "exp_from": "none"
+   "exp_from": "none",
+   "jd": {}
+  },
+  {
+   "title": "Data Scientist II, Amazon Now",
+   "company": "Amazon",
+   "location": "Bengaluru",
+   "posted": "2026-12-07",
+   "url": "https://www.amazon.jobs/en/jobs/10621756/data-scientist-ii-amazon-now",
+   "jd": {
+    "skills": [
+     "Python",
+     "SQL",
+     "Generative AI",
+     "Statistics"
+    ],
+    "needs": [
+     "2+ years of data scientist experience",
+     "3+ years of data querying languages (e.g. SQL), scripting languages (e.g. Python) or statistical/mathematical software (e.g. R, SAS, Matlab, etc.) experience",
+     "3+ years of machine learning/statistical modeling data analysis tools and techniques, and parameters that affect their performance experience"
+    ]
+   },
+   "exp": [
+    2,
+    null
+   ],
+   "exp_from": "jd"
   },
   {
    "title": "Data Scientist III - Product Analytics: Payments, Orders & Reservations",
