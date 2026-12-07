@@ -1,9 +1,36 @@
 {
- "updated": "2026-12-06T20:30+00:00",
+ "updated": "2026-12-07T08:08+00:00",
  "days": 7,
- "count": 98,
+ "count": 101,
  "sources": 20,
  "items": [
+  {
+   "src": "Simon Willison",
+   "ab": "SW",
+   "at": "2026-12-07T05:33+00:00",
+   "topic": "agents",
+   "title": "LLM UI Smells & How to Avoid Them",
+   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "sum": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-06T22:21+00:00",
+   "topic": "agents",
+   "title": "The unreasonable effectiveness of ticketing systems for agents",
+   "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+   "sum": "Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them."
+  },
+  {
+   "src": "Latent Space",
+   "ab": "LS",
+   "at": "2026-12-06T21:52+00:00",
+   "topic": "research",
+   "title": "The Case for AI Systems Engineering",
+   "url": "https://latent.space/p/aisys/",
+   "sum": "Search ⌘ K Search Latent Space Filter by type Result type All None Articles Only ⓘ Essays and analysis from Latent Space. AI News Only ⓘ News briefings about AI models, tools, and research. Podcasts Only ⓘ Recorded conversations with AI builders and researchers."
+  },
   {
    "src": "The Verge",
    "ab": "VG",
