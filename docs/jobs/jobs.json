@@ -1,8 +1,97 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "days": 7,
- "count": 63,
+ "count": 66,
  "jobs": [
+  {
+   "title": "Director - Data Science (BFSI)",
+   "company": "Tredence",
+   "location": "Bengaluru",
+   "posted": "2026-12-07",
+   "url": "https://tredence.ripplehire.com/candidate/?token=rzuz0vttMaz0VxxVzDiY&source=CAREERSITE#detail/job/905300",
+   "jd": {},
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "title"
+  },
+  {
+   "title": "AI/ML Engineer",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Noida",
+   "posted": "2026-12-07",
+   "url": "https://careers.unitedhealthgroup.com/job/noida/ai-ml-engineer/34088/104289124704",
+   "jd": {
+    "skills": [
+     "Spark",
+     "LLMs",
+     "RAG",
+     "Fine-tuning",
+     "Python",
+     "Azure"
+    ],
+    "needs": [
+     "Full time Bachelor degree",
+     "5+ years of hands-on experience in machine learning, applied AI, or data science engineering roles",
+     "Practical experience with large language models, including"
+    ]
+   },
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Data Scientist II, Competitive Intellegence",
+   "company": "Expedia",
+   "location": "2 locations in India",
+   "posted": "2026-12-07",
+   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Competitive-Intellegence_R-111780",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "Python",
+     "SQL"
+    ],
+    "needs": [
+     "Relevant experience in data science, analytics, or a related quantitative role; typically 2+ years of relevant experience or equivalent demonstrated capability.",
+     "Bachelor’s or master’s degree in a quantitative discipline, or equivalent practical experience."
+    ]
+   },
+   "exp": [
+    2,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Senior AI Engineer",
+   "company": "EXL",
+   "location": "India",
+   "posted": "2026-12-07",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23400",
+   "jd": {
+    "needs": [
+     "Bachelor Degree in relevant field with 6- 8 years of relevant experience An AI & ML Engineer is responsible for designing, developing, and implementing machine learning…"
+    ]
+   },
+   "exp": [
+    6,
+    8
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Machine Learning Engineer - Finance Data and Technology (FDT)",
+   "company": "Apple",
+   "location": "Bengaluru",
+   "posted": "2026-12-07",
+   "url": "https://jobs.apple.com/en-in/details/200698104/machine-learning-engineer-finance-data-and-technology-fdt",
+   "jd": {},
+   "exp_from": "none"
+  },
   {
    "title": "Data Scientist III - Product Analytics: Payments, Orders & Reservations",
    "company": "Expedia",
@@ -226,31 +315,6 @@
     "needs": [
      "Partner closely with customer engineering teams and OpenAI Product, Research, Engineering, Security, and go-to-market teams, translating deployment experience into…",
      "Are highly proficient in Python and comfortable working across an AI application stack; experience with JavaScript, TypeScript, or another relevant language is valuable."
-    ]
-   }
-  },
-  {
-   "title": "Senior AI Silicon Infrastructure Engineer",
-   "company": "Microsoft",
-   "location": "Bengaluru, Hyderabad, Noida",
-   "posted": "2026-12-03",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978169",
-   "exp": [
-    6,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Azure",
-     "Python",
-     "Kubernetes",
-     "Docker",
-     "Optimisation"
-    ],
-    "needs": [
-     "Bachelor's degree in Electrical Engineering, Computer Engineering, Computer Science, or equivalent work experience.",
-     "6+ years of experience in CAD/EDA infrastructure, software development or DevOps engineering."
     ]
    }
   },
@@ -1507,33 +1571,6 @@
     ],
     "needs": [
      "Bachelor's/Master's in Engineering 2-5 years Data Scientists design and implement data analysis processes to derive actionable insights."
-    ]
-   }
-  },
-  {
-   "title": "Data Scientist",
-   "company": "HP",
-   "location": "Bengaluru",
-   "posted": "2026-11-29",
-   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Scientist_3170577-1",
-   "exp": [
-    3,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "Python",
-     "SQL",
-     "GCP",
-     "Azure",
-     "Databricks"
-    ],
-    "needs": [
-     "Experience in working collaboratively with cross-functional teams to develop appropriate analytical models and identify incremental revenue margin/ productivity…",
-     "Experience in marketing/sales strategies, analyzing data and identifying insights to optimize and develop campaigns, identifying opportunities to improve campaign…",
-     "3+ years of work experience in related field."
     ]
    }
   }
