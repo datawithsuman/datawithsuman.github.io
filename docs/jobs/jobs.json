@@ -1,27 +1,19 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "days": 7,
- "count": 70,
+ "count": 61,
  "jobs": [
-  {
-   "title": "Director - Data Science (BFSI)",
-   "company": "Tredence",
-   "location": "Bengaluru",
-   "posted": "2026-12-07",
-   "url": "https://tredence.ripplehire.com/candidate/?token=rzuz0vttMaz0VxxVzDiY&source=CAREERSITE#detail/job/905300",
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "title",
-   "jd": {}
-  },
   {
    "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
    "company": "Salesforce",
    "location": "2 locations in India",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Fine-tuning",
@@ -36,9 +28,67 @@
      "Strong Python engineering experience building and maintaining reliable production systems.",
      "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
     ]
+   }
+  },
+  {
+   "title": "Data Scientist II, Competitive Intellegence",
+   "company": "Expedia",
+   "location": "2 locations in India",
+   "posted": "2026-12-08",
+   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Competitive-Intellegence_R-111780",
+   "exp": [
+    2,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "Python",
+     "SQL"
+    ],
+    "needs": [
+     "Relevant experience in data science, analytics, or a related quantitative role; typically 2+ years of relevant experience or equivalent demonstrated capability.",
+     "Bachelor’s or master’s degree in a quantitative discipline, or equivalent practical experience."
+    ]
+   }
+  },
+  {
+   "title": "Director - Data Science (BFSI)",
+   "company": "Tredence",
+   "location": "Bengaluru",
+   "posted": "2026-12-07",
+   "url": "https://tredence.ripplehire.com/candidate/?token=rzuz0vttMaz0VxxVzDiY&source=CAREERSITE#detail/job/905300",
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "title",
+   "jd": {}
+  },
+  {
+   "title": "Lead AI/ ML Engineer",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Hyderabad",
+   "posted": "2026-12-07",
+   "url": "https://careers.unitedhealthgroup.com/job/hyderabad/lead-ai-ml-engineer/34088/104320815376",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "RAG",
+     "LangChain",
+     "Python",
+     "AWS",
+     "Generative AI"
+    ],
+    "needs": [
+     "8+ years of software engineering experience, including 3+ years focused on AI/ML solution development",
+     "2+ years of hands-on AI/ML experience",
+     "2+ years of experience building and deploying Generative AI solutions"
+    ]
    },
    "exp": [
-    10,
+    8,
     null
    ],
    "exp_from": "jd"
@@ -76,37 +126,14 @@
    "location": "Bengaluru",
    "posted": "2026-12-07",
    "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052439",
-   "jd": {
-    "skills": [
-     "MLOps"
-    ]
-   },
    "exp": [
     8,
     null
    ],
-   "exp_from": "title"
-  },
-  {
-   "title": "Data Scientist II, Competitive Intellegence",
-   "company": "Expedia",
-   "location": "2 locations in India",
-   "posted": "2026-12-07",
-   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Competitive-Intellegence_R-111780",
-   "exp": [
-    2,
-    null
-   ],
-   "exp_from": "jd",
+   "exp_from": "title",
    "jd": {
     "skills": [
-     "Statistics",
-     "Python",
-     "SQL"
-    ],
-    "needs": [
-     "Relevant experience in data science, analytics, or a related quantitative role; typically 2+ years of relevant experience or equivalent demonstrated capability.",
-     "Bachelor’s or master’s degree in a quantitative discipline, or equivalent practical experience."
+     "MLOps"
     ]
    }
   },
@@ -116,6 +143,11 @@
    "location": "Gurugram",
    "posted": "2026-12-07",
    "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/20685",
+   "exp": [
+    3,
+    4
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Python",
@@ -125,12 +157,7 @@
     "needs": [
      "Bachelor’s degree; 3–4 years in full-stack or backend web development."
     ]
-   },
-   "exp": [
-    3,
-    4
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Senior AI Engineer",
@@ -164,6 +191,11 @@
    "location": "Bengaluru",
    "posted": "2026-12-07",
    "url": "https://www.amazon.jobs/en/jobs/10621756/data-scientist-ii-amazon-now",
+   "exp": [
+    2,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Python",
@@ -176,18 +208,13 @@
      "3+ years of data querying languages (e.g. SQL), scripting languages (e.g. Python) or statistical/mathematical software (e.g. R, SAS, Matlab, etc.) experience",
      "3+ years of machine learning/statistical modeling data analysis tools and techniques, and parameters that affect their performance experience"
     ]
-   },
-   "exp": [
-    2,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Data Scientist III - Product Analytics: Payments, Orders & Reservations",
    "company": "Expedia",
    "location": "Gurugram",
-   "posted": "2026-12-05",
+   "posted": "2026-12-06",
    "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Data-Scientist-III---Product-Analytics--Payments--Orders---Reservations_R-111402-1",
    "exp": [
     5,
@@ -539,6 +566,31 @@
    }
   },
   {
+   "title": "Data Scientist III – Loyalty Analytics",
+   "company": "Expedia",
+   "location": "Bengaluru",
+   "posted": "2026-12-03",
+   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-III---Loyalty-Analytics_R-111579-1",
+   "exp": [
+    2,
+    4
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "SQL",
+     "Python",
+     "Optimisation"
+    ],
+    "needs": [
+     "PhD, Masters or Bachelors (pref for Mathematics or Scientific degree) with 2-4 years work experience",
+     "Familiar with common charting packages used in scripting languages like R/python (e.g. ggplot, plotly) and seeks out alternatives when needed.",
+     "Can write new / understand existing advanced SQL such as creating views and tables, use of partitions, advanced SQL functions (e.g. RANK() Over, PARTITION BY), and is…"
+    ]
+   }
+  },
+  {
    "title": "AI Data Engineer - BPM products (Celonis, Signavio, Soroco)",
    "company": "Bosch",
    "location": "Bengaluru",
@@ -802,31 +854,6 @@
    ],
    "exp_from": "jd",
    "jd": {}
-  },
-  {
-   "title": "Data Scientist III – Loyalty Analytics",
-   "company": "Expedia",
-   "location": "Bengaluru",
-   "posted": "2026-12-02",
-   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-III---Loyalty-Analytics_R-111579-1",
-   "exp": [
-    2,
-    4
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "SQL",
-     "Python",
-     "Optimisation"
-    ],
-    "needs": [
-     "PhD, Masters or Bachelors (pref for Mathematics or Scientific degree) with 2-4 years work experience",
-     "Familiar with common charting packages used in scripting languages like R/python (e.g. ggplot, plotly) and seeks out alternatives when needed.",
-     "Can write new / understand existing advanced SQL such as creating views and tables, use of partitions, advanced SQL functions (e.g. RANK() Over, PARTITION BY), and is…"
-    ]
-   }
   },
   {
    "title": "Manager, RAG/LLM Specialist",
@@ -1369,140 +1396,6 @@
    }
   },
   {
-   "title": "Manager, Data Science & Analytics(Ads)",
-   "company": "eBay",
-   "location": "Bengaluru",
-   "posted": "2026-11-30",
-   "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Manager--Data-Science---Analytics-2_R0075171-1",
-   "exp": [
-    9,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Agents",
-     "A/B testing",
-     "LLMs",
-     "Generative AI",
-     "Statistics",
-     "Causal inference"
-    ],
-    "needs": [
-     "Experience: 9+ years in Data Science, Product Analytics, or Business Analytics, including dedicated people leadership and team mentorship.",
-     "Technical Toolkit: Advanced proficiency in SQL, Python, large-scale data systems, statistical modeling, and rigorous experimentation frameworks.",
-     "Education: Master’s degree in a quantitative discipline (Data Science, Statistics, Mathematics, Computer Science, Economics, Business Analytics) or equivalent practical…"
-    ]
-   }
-  },
-  {
-   "title": "Lead AI Engineer - Vice President- Software Engineering",
-   "company": "Morgan Stanley",
-   "location": "Bengaluru",
-   "posted": "2026-11-30",
-   "url": "https://morganstanley.eightfold.ai/careers/job/549801392494",
-   "exp": [
-    10,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "Python",
-     "Agents",
-     "Kubernetes",
-     "AWS",
-     "Databricks"
-    ],
-    "needs": [
-     "What you'll bring to the role: \\- 10+ years of hands-on software development experience, including 6+ years in Python.",
-     "\\- Experience with DevOps and CI/CD tooling (e.g., Jenkins, GitHub, Git, Jira or equivalents)."
-    ]
-   }
-  },
-  {
-   "title": "Data Scientist II, Product Data & Analytics",
-   "company": "Mastercard",
-   "location": "Gurugram",
-   "posted": "2026-11-30",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Gurgaon-India/Data-Scientist-II--Product-Data---Analytics_R-292062",
-   "exp": [
-    3,
-    5
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "SQL",
-     "Python",
-     "Spark",
-     "Airflow",
-     "Databricks",
-     "Snowflake"
-    ],
-    "needs": [
-     "3–5 years of experience in data engineering and management, data mining, data analytics, reporting, data product development, or quantitative analysis.",
-     "Experience with platforms and environments such as Databricks, Cloudera Hadoop, big data technology stacks, SQL Server, Microsoft BI Stack, cloud platforms, Snowflake…",
-     "Experience with at least one data visualization tool, such as Power BI, Tableau, or a similar platform."
-    ]
-   }
-  },
-  {
-   "title": "Manager, Data Scientist",
-   "company": "Mastercard",
-   "location": "Gurugram",
-   "posted": "2026-11-30",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Gurgaon-India/Manager--Data-Scientist_R-284573",
-   "exp": [
-    7,
-    null
-   ],
-   "exp_from": "title",
-   "jd": {
-    "skills": [
-     "Optimisation",
-     "Statistics",
-     "Python",
-     "SQL",
-     "Spark",
-     "Airflow"
-    ],
-    "needs": [
-     "Experience in data management, mining, analytics, reporting, product development, and quantitative analysis.",
-     "Proficiency in Python, Spark, Hadoop platforms (Hive, Impala, Airflow, NiFi), and SQL.",
-     "Familiarity with machine learning frameworks, libraries, data structures, and software architecture."
-    ]
-   }
-  },
-  {
-   "title": "Data Scientist Associate - Payments Data & Analytics",
-   "company": "JPMorgan Chase",
-   "location": "Mumbai",
-   "posted": "2026-11-30",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790720",
-   "exp": [
-    4,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "RAG",
-     "Agents",
-     "SQL",
-     "Spark",
-     "AWS",
-     "Databricks"
-    ],
-    "needs": [
-     "4+ years of experience delivering data science and analytics solutions, from problem framing through production deployment.",
-     "Bachelor’s degree in Engineering, Computer Science, Statistics, Mathematics, or a related quantitative field (or equivalent practical experience).",
-     "Strong hands-on experience with modern data/analytics platforms and tooling (e.g., Databricks, PySpark/Spark, SQL) and data visualization/BI tools (e.g., Tableau)."
-    ]
-   }
-  },
-  {
    "title": "Silicon AI/ML lead Hardware Architect, Google Cloud",
    "company": "Google",
    "location": "Bengaluru",
@@ -1550,118 +1443,6 @@
      "8 years of experience in an Infrastructure-as-a-Service (IaaS) or Platform-as-a-Service (PaaS) sales role.",
      "5 years of experience in software engineering leadership in ML Infrastructure, ML, or product-focused AI.",
      "5 years of experience with large-scale distributed systems."
-    ]
-   }
-  },
-  {
-   "title": "Research Engineer - Inspection Technologies",
-   "company": "GE Vernova",
-   "location": "Bengaluru",
-   "posted": "2026-11-30",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Engineer---Inspection-Technologies_R5050441-2",
-   "exp_from": "none",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "A/B testing",
-     "Optimisation"
-    ],
-    "needs": [
-     "PhD degree in Physics/ Engineering with 2 plus years of post Ph.D experience in NDE or Masters degree in Sciences/Engineering with 5 plus year of Post Masters experience",
-     "Fundamental knowledge of NDE concepts and techniques, with hands-on and deep domain expertise in eddy current, ultrasound, microwave and other inspection modalities.",
-     "Hands-on experience with ability to set up and run experiments. Basic background on hardware and instrumentation is essential."
-    ]
-   }
-  },
-  {
-   "title": "Research Engineer - Power Systems",
-   "company": "GE Vernova",
-   "location": "Bengaluru",
-   "posted": "2026-11-30",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Engineer---Power-Systems_R5059492-2",
-   "exp": [
-    1,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Optimisation",
-     "Python",
-     "C++"
-    ],
-    "needs": [
-     "Doctorate degree in Electrical Engineering or related field with atleast 1 year of experience or a Master’s degree in Electrical Engineering or related field with at…",
-     "Demonstrated expertise in power system operation and optimization.",
-     "Strong expertise in power system simulation and analysis"
-    ]
-   }
-  },
-  {
-   "title": "Staff Data Scientist - AI",
-   "company": "GE Aerospace",
-   "location": "Bengaluru",
-   "posted": "2026-11-30",
-   "url": "https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Bengaluru/Staff-Data-Scientist---AI_R5043830-1",
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Agents",
-     "RAG",
-     "LLMs",
-     "Generative AI",
-     "AWS",
-     "GCP"
-    ],
-    "needs": [
-     "Bachelor's in Engineering/Technology/Aerospace or \"STEM\" Majors with a minimum of 8 years of experience",
-     "Hands-on with modern AI development tooling: GitHub Copilot, Claude Code/Desktop, LLM orchestration frameworks, agent frameworks, vector databases, and…",
-     "Experience developing MCP-based applications, servers, or integrations, including connecting agents with tools and data while addressing security and access-control…"
-    ]
-   }
-  },
-  {
-   "title": "Senior Data Scientist",
-   "company": "EXL",
-   "location": "Gurugram",
-   "posted": "2026-11-30",
-   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/18080",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "title",
-   "jd": {
-    "skills": [
-     "Python",
-     "Generative AI",
-     "Agents",
-     "Statistics",
-     "Time series"
-    ]
-   }
-  },
-  {
-   "title": "Data Scientist",
-   "company": "EXL",
-   "location": "India",
-   "posted": "2026-11-30",
-   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23225",
-   "exp": [
-    2,
-    5
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Statistics"
-    ],
-    "needs": [
-     "Bachelor's/Master's in Engineering 2-5 years Data Scientists design and implement data analysis processes to derive actionable insights."
     ]
    }
   }
