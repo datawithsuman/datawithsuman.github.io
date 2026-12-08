@@ -1,9 +1,164 @@
 {
- "updated": "2026-12-08T01:59+00:00",
+ "updated": "2026-12-08T18:24+00:00",
  "days": 7,
- "count": 107,
- "sources": 21,
+ "count": 120,
+ "sources": 22,
  "items": [
+  {
+   "src": "NVIDIA",
+   "ab": "NV",
+   "at": "2026-12-08T18:23+00:00",
+   "topic": "infer",
+   "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+   "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+   "sum": "Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy node can..."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-08T18:13+00:00",
+   "topic": "agents",
+   "title": "LangSmith Tool Gateway: Secure, governed tool use for agents",
+   "url": "https://www.langchain.com/blog/langsmith-tool-gateway",
+   "sum": "Now in public beta: a gateway that handles credentials, identity and access for every tool call an agent makes, with policies, approvals and traces."
+  },
+  {
+   "src": "TechCrunch",
+   "ab": "TC",
+   "at": "2026-12-08T18:04+00:00",
+   "topic": "tools",
+   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+   "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+   "sum": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-08T17:59+00:00",
+   "topic": "agents",
+   "title": "Building Persistent Agents",
+   "url": "https://www.langchain.com/blog/building-persistent-agents",
+   "sum": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior."
+  },
+  {
+   "src": "Google",
+   "ab": "G",
+   "at": "2026-12-08T17:00+00:00",
+   "topic": "research",
+   "title": "Bringing Nano Banana 3 to Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+   "sum": "Today we're bringing Nano Banana 3 into Google Flow alongside a new image editor and dedicated image editing Flow Tools, helping creators and visual designers refine the…"
+  },
+  {
+   "src": "TechCrunch",
+   "ab": "TC",
+   "at": "2026-12-08T16:00+00:00",
+   "topic": "agents",
+   "title": "Nori launches an AI agent to help families manage their everyday lives",
+   "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+   "sum": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
+  },
+  {
+   "src": "MCP TypeScript SDK",
+   "ab": "MCP",
+   "at": "2026-12-08T15:38+00:00",
+   "topic": "agents",
+   "title": "MCP TypeScript SDK @modelcontextprotocol/server@2.5.0 released",
+   "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fserver%402.5.0",
+   "sum": "Minor Changes #2370 2ada652 Thanks @mattzcarey !",
+   "also": "MCP TypeScript SDK"
+  },
+  {
+   "src": "Latent Space",
+   "ab": "LS",
+   "at": "2026-12-08T15:00+00:00",
+   "topic": "agents",
+   "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+   "url": "https://latent.space/p/time-travel/",
+   "sum": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast."
+  },
+  {
+   "src": "Google DeepMind",
+   "ab": "GDM",
+   "at": "2026-12-08T14:20+00:00",
+   "topic": "tools",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "sum": "Google introduces Nano Banana 3, enabling precise image edits with transparent backgrounds and multi-turn consistency. See what’s new.",
+   "also": "Google"
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-08T12:00+00:00",
+   "topic": "agents",
+   "title": "Workload Authorization Grant: an open standard for secure agent access",
+   "url": "https://claude.com/resources/articles/workload-authorization-grant",
+   "sum": "WAG is an open standard built on OAuth that gives each agent its own traceable identity and scoped access to tools and systems."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-08T12:00+00:00",
+   "topic": "tools",
+   "title": "Bringing QuickBooks Financial Platform into Claude",
+   "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+   "sum": "Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved."
+  },
+  {
+   "src": "vLLM",
+   "ab": "vL",
+   "at": "2026-12-08T11:07+00:00",
+   "topic": "infer",
+   "title": "vLLM v0.35.0 released",
+   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+   "sum": "v0.35.0 Highlights This release features 1709 commits from 571 contributors (193 new)!"
+  },
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-08T08:59+00:00",
+   "topic": "models",
+   "title": "TCS Becomes First Systems Integrator to Build Solutions With Mistral's Crash AI",
+   "url": "https://analyticsindiamag.com/ai-news/tcs-becomes-first-systems-integrator-to-build-solutions-with-mistrals-crash-ai",
+   "sum": "The collaboration will test whether physics AI can accelerate automotive engineering simulations, starting with vehicle crash performance and safety."
+  },
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-08T07:30+00:00",
+   "topic": "agents",
+   "title": "Emergent Launches AI Agents to Help SMBs Create Videos and Manage Social Media",
+   "url": "https://analyticsindiamag.com/ai-news/emergent-launches-ai-agents-to-help-smbs-create-videos-and-manage-social-media",
+   "sum": "Video Agent is available through Emergent’s platform under the Video tab. Social Media Manager is available to users who have deployed an app on Emergent."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-08T05:00+00:00",
+   "topic": "models",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "sum": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+  },
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-12-08T00:00+00:00",
+   "topic": "tools",
+   "title": "Post-quantum SSH on the Hub",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "sum": "RSA keys of any size keep working: every OpenSSH client since 7.2 (2016) signs them with SHA-2 ( rsa-sha2-256 or rsa-sha2-512 ). Only older clients, or libraries that always sign with SHA-1, are affected."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-08T00:00+00:00",
+   "topic": "tools",
+   "title": "Muse Ember 1.1 now available on AI Gateway for free",
+   "url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+   "sum": "Call Meta's Muse Ember 1.1 for free through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and request traces."
+  },
   {
    "src": "Simon Willison",
    "ab": "SW",
@@ -239,15 +394,6 @@
    "title": "How Anthropic's engineers turn ideas into AI agents",
    "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
    "sum": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises."
-  },
-  {
-   "src": "vLLM",
-   "ab": "vL",
-   "at": "2026-12-07T07:29+00:00",
-   "topic": "infer",
-   "title": "vLLM v0.35.0 released",
-   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-   "sum": "[CI] Fix DeepSeek-V2-Lite EPLB and >50GB DeepSeek-V4.1 Xet downloads …"
   },
   {
    "src": "Simon Willison",
@@ -619,15 +765,6 @@
    "sum": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
   },
   {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-03T05:04+00:00",
-   "topic": "models",
-   "title": "A Rare Truce Between OpenAI and Elon Musk as It Brings Its Models to Grok Build",
-   "url": "https://analyticsindiamag.com/ai-news/a-rare-truce-between-openai-and-elon-musk-as-it-brings-its-models-to-grok-build",
-   "sum": "This development reverses a contentious decision announced in August, when OpenAI said it would terminate its agreement with Cursor after SpaceX acquired the AI"
-  },
-  {
    "src": "Hugging Face",
    "ab": "HF",
    "at": "2026-12-03T05:01+00:00",
@@ -716,24 +853,6 @@
    "title": "Vercel MCP can now run AI Gateway models",
    "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
    "sum": "Vercel MCP now runs AI Gateway models from your agent: generate text and images, make typed decisions, and extract typed fields, with no separate API key."
-  },
-  {
-   "src": "Google",
-   "ab": "G",
-   "at": "2026-12-02T17:00+00:00",
-   "topic": "research",
-   "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-   "sum": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear."
-  },
-  {
-   "src": "Google",
-   "ab": "G",
-   "at": "2026-12-02T17:00+00:00",
-   "topic": "research",
-   "title": "See what 14 builders are making with Gemini 4 models",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
-   "sum": "See 14 projects builders made with Gemini 4 Carbon, Hydrogen, and Neon, including a glowing 3D Earth, a Parisian optics lab, and more."
   },
   {
    "src": "NVIDIA",
@@ -891,14 +1010,13 @@
    "sum": "Release v5.25.0 New Model additions Ergo Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient."
   },
   {
-   "src": "Google",
-   "ab": "G",
-   "at": "2026-12-01T17:00+00:00",
+   "src": "Google DeepMind",
+   "ab": "GDM",
+   "at": "2026-12-01T17:01+00:00",
    "topic": "research",
    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-   "sum": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
-   "also": "Google DeepMind"
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "sum": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies."
   },
   {
    "src": "Google DeepMind",
