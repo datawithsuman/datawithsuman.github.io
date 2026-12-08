@@ -1,9 +1,254 @@
 {
- "updated": "2026-12-07T08:08+00:00",
+ "updated": "2026-12-08T01:59+00:00",
  "days": 7,
- "count": 101,
- "sources": 20,
+ "count": 107,
+ "sources": 21,
  "items": [
+  {
+   "src": "Simon Willison",
+   "ab": "SW",
+   "at": "2026-12-07T23:57+00:00",
+   "topic": "agents",
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "url": "https://simonwillison.net/2026/Dec/7/llm/",
+   "sum": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM ."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-07T21:20+00:00",
+   "topic": "models",
+   "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+   "sum": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio."
+  },
+  {
+   "src": "Google",
+   "ab": "G",
+   "at": "2026-12-07T18:00+00:00",
+   "topic": "research",
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "sum": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
+  },
+  {
+   "src": "Google",
+   "ab": "G",
+   "at": "2026-12-07T18:00+00:00",
+   "topic": "research",
+   "title": "Pomelli can now turn your photos and video clips into short promo videos.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+   "sum": "Pomelli from Google Labs now turns photos and phone clips into promo videos, highlight reels, and motion images. Get the details and try it."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-07T17:08+00:00",
+   "topic": "agents",
+   "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+   "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+   "sum": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed."
+  },
+  {
+   "src": "transformers",
+   "ab": "TF",
+   "at": "2026-12-07T17:05+00:00",
+   "topic": "models",
+   "title": "transformers v5.27.0 released",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+   "sum": "Release v5.27.0 New Model additions Cohere ASR v2 Cohere ASR v2 is a Conformer encoder-decoder speech recognition model from Cohere and the successor to Cohere ASR. It comes in two sizes, 2.15B parameters and a 0.45B \"nano\" version."
+  },
+  {
+   "src": "Meta Engineering",
+   "ab": "M",
+   "at": "2026-12-07T17:00+00:00",
+   "topic": "agents",
+   "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+   "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+   "sum": "We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization faster and more efficiently."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-07T16:54+00:00",
+   "topic": "agents",
+   "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+   "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+   "sum": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials."
+  },
+  {
+   "src": "GitHub",
+   "ab": "GH",
+   "at": "2026-12-07T16:54+00:00",
+   "topic": "agents",
+   "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "sum": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-07T16:45+00:00",
+   "topic": "agents",
+   "title": "How Commonwealth Bank of Australia built agentic data lineage",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+   "sum": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-07T16:22+00:00",
+   "topic": "agents",
+   "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
+   "sum": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-07T16:20+00:00",
+   "topic": "tools",
+   "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+   "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+   "sum": "CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a Snowflake data lake with citations, while content stays inside CNX's own environment."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-07T16:20+00:00",
+   "topic": "infer",
+   "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+   "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
+   "sum": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-07T16:19+00:00",
+   "topic": "infer",
+   "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/",
+   "sum": "Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI, and measures the time-to-first-token, throughput, and cost savings on real-time endpoints."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-07T16:15+00:00",
+   "topic": "agents",
+   "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+   "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
+   "sum": "AWS and Phylo used Amazon Bedrock AgentCore and the AgentCore RL Toolkit to train two biomedical database agents with reinforcement learning, then exposed them as MCP tools for frontier agents."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-07T16:13+00:00",
+   "topic": "agents",
+   "title": "Agentic OS: How AWS Quick runs and coordinates agents",
+   "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+   "sum": "AWS Quick runs its agents on an agentic OS: a deterministic coordinator over isolated workers and durable, append-only event-log sessions that keep long-running agents alive, crash-tolerant, and coordinated.",
+   "also": "AWS"
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-07T16:12+00:00",
+   "topic": "agents",
+   "title": "Foundation first: an agentic approach to foundation model development",
+   "url": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/",
+   "sum": "Learn an agentic approach to foundation model development that begins with the system around the model instead of the model itself."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-07T16:10+00:00",
+   "topic": "infer",
+   "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+   "sum": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-07T16:07+00:00",
+   "topic": "agents",
+   "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
+   "url": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/",
+   "sum": "You built an agent CLI that works on a single item."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-07T16:04+00:00",
+   "topic": "prod",
+   "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
+   "sum": "Fewer than half of enterprise AI pilots reach production. Telia Play took the opposite route: each team builds and owns the agent for its domain, behind a shared orchestration layer, with identity verified at every hop and a human on every write. The first agent cut support effort by close to 90%."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-07T16:03+00:00",
+   "topic": "tools",
+   "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+   "sum": "Carbon Arc, a data-infrastructure startup, used Amazon Bedrock AgentCore to turn pipeline onboarding from a median of 59 days of hand-written code into a single automated run of about two and a half hours. Engineers now review and approve the results instead of building every pipeline by hand.",
+   "also": "AWS"
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-07T16:01+00:00",
+   "topic": "agents",
+   "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
+   "sum": "Learn how to architect cross-agent semantic memory with Amazon Bedrock AgentCore so your Sales, Support, and Recommendations agents share one continuously learning memory store without custom sync code."
+  },
+  {
+   "src": "TechCrunch",
+   "ab": "TC",
+   "at": "2026-12-07T14:00+00:00",
+   "topic": "models",
+   "title": "Cohere updates its open source transcription model, launches a nano version",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "sum": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-07T12:25+00:00",
+   "topic": "agents",
+   "title": "The unreasonable effectiveness of ticketing systems for agents",
+   "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+   "sum": "Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-07T12:00+00:00",
+   "topic": "agents",
+   "title": "Can coding agents accelerate social science?",
+   "url": "https://www.anthropic.com/research/social-science-rct",
+   "sum": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-07T12:00+00:00",
+   "topic": "agents",
+   "title": "How Anthropic's engineers turn ideas into AI agents",
+   "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+   "sum": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises."
+  },
+  {
+   "src": "vLLM",
+   "ab": "vL",
+   "at": "2026-12-07T07:29+00:00",
+   "topic": "infer",
+   "title": "vLLM v0.35.0 released",
+   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+   "sum": "[CI] Fix DeepSeek-V2-Lite EPLB and >50GB DeepSeek-V4.1 Xet downloads …"
+  },
   {
    "src": "Simon Willison",
    "ab": "SW",
@@ -14,13 +259,13 @@
    "sum": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well."
   },
   {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-06T22:21+00:00",
-   "topic": "agents",
-   "title": "The unreasonable effectiveness of ticketing systems for agents",
-   "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
-   "sum": "Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them."
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-12-07T00:00+00:00",
+   "topic": "models",
+   "title": "Harness Adapters for All, Now!",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "sum": "Harness adapters are small sets of weights that you add to a language model to help it use a particular harness. They can improve performance in specific domains and help the model use the harness’s tools more efficiently."
   },
   {
    "src": "Latent Space",
@@ -47,7 +292,7 @@
    "topic": "agents",
    "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
    "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-   "sum": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th..."
+   "sum": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th..."
   },
   {
    "src": "Simon Willison",
@@ -119,7 +364,7 @@
    "topic": "models",
    "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
    "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
-   "sum": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica..."
+   "sum": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica..."
   },
   {
    "src": "NVIDIA",
@@ -156,15 +401,6 @@
    "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
    "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
    "sum": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at..."
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-04T15:47+00:00",
-   "topic": "agents",
-   "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-   "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
-   "sum": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data."
   },
   {
    "src": "Hugging Face",
@@ -518,6 +754,15 @@
    "sum": "Today we are releasing a multilingual extension of EVA-Bench, EVA-Multilingual, that covers all 213 enterprise scenarios in 9 languages , English and 8 others."
   },
   {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-02T13:00+00:00",
+   "topic": "agents",
+   "title": "Monitor MCP servers in Vercel Observability",
+   "url": "https://vercel.com/changelog/monitor-mcp-servers-in-vercel-observability",
+   "sum": "Monitor MCP servers in Vercel Observability and the Vercel CLI. Track tool calls, error reasons, latency, and clients from standard OpenTelemetry spans."
+  },
+  {
    "src": "Anthropic",
    "ab": "A",
    "at": "2026-12-02T12:00+00:00",
@@ -552,24 +797,6 @@
    "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
    "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
    "sum": "Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock."
-  },
-  {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-02T11:56+00:00",
-   "topic": "agents",
-   "title": "Celonis Unveils Enterprise AI Platform With New Context Model, Prediction Models",
-   "url": "https://analyticsindiamag.com/ai-news/celonis-unveils-enterprise-ai-platform-with-new-context-model-prediction-models",
-   "sum": "Cenlonis' enterprise AI platform combines a business context model with AI agent orchestration and specialised prediction models."
-  },
-  {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-02T10:56+00:00",
-   "topic": "agents",
-   "title": "Coforge Unveils Seven-Stage ADLC Platform to Scale AI Agents Safely",
-   "url": "https://analyticsindiamag.com/ai-news/coforge-launches-platform-to-move-ai-agents-into-production",
-   "sum": "Coforge's new platform under its Nuuron enterprise AI suite introduces seven development stages built in with performance testing and governance checks."
   },
   {
    "src": "OpenAI",
@@ -745,177 +972,6 @@
    "title": "What Are Agent Swarms?",
    "url": "https://www.philschmid.de/what-are-agent-swarms",
    "sum": "Agent swarms run isolated peer agents in parallel around a shared message board with an independent verifier—using extra compute for parallel execution, clean context windows, and flexible model routing."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-11-30T22:15+00:00",
-   "topic": "tools",
-   "title": "State of Open Source on Hugging Face: Fall 2026",
-   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-   "sum": "We share our analysis of the overarching open source ecosystem: both community activity on Hugging Face across metrics as well as adjacent topics, such as publications, off of the Hugging Face platform."
-  },
-  {
-   "src": "Google Research",
-   "ab": "GR",
-   "at": "2026-11-30T19:25+00:00",
-   "topic": "research",
-   "title": "Bringing climate risk into focus with GenFocal",
-   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
-   "sum": "Climate models project how the Earth will warm over coming decades, yet their coarse grids blur out the storms and heatwaves that local communities face."
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-11-30T18:55+00:00",
-   "topic": "models",
-   "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-   "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
-   "sum": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation."
-  },
-  {
-   "src": "GitHub",
-   "ab": "GH",
-   "at": "2026-11-30T17:30+00:00",
-   "topic": "agents",
-   "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-   "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-   "sum": "How Copilot code review combines independent AI reviewers to find more bugs with less noise."
-  },
-  {
-   "src": "NVIDIA",
-   "ab": "NV",
-   "at": "2026-11-30T17:00+00:00",
-   "topic": "agents",
-   "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
-   "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
-   "sum": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is..."
-  },
-  {
-   "src": "Microsoft Research",
-   "ab": "MSR",
-   "at": "2026-11-30T17:00+00:00",
-   "topic": "research",
-   "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-   "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
-   "sum": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts."
-  },
-  {
-   "src": "GitHub",
-   "ab": "GH",
-   "at": "2026-11-30T16:00+00:00",
-   "topic": "research",
-   "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-   "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-   "sum": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-11-30T15:10+00:00",
-   "topic": "models",
-   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-   "sum": "Documents are more than text. Tables, formulas, code, lists, pictures and the order you read them in all carry meaning, and most conversion tools lose some of it on the way."
-  },
-  {
-   "src": "Latent Space",
-   "ab": "LS",
-   "at": "2026-11-30T15:00+00:00",
-   "topic": "agents",
-   "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
-   "url": "https://latent.space/p/canva/",
-   "sum": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-11-30T13:56+00:00",
-   "topic": "models",
-   "title": "AutoFA: Towards Targeted AI Improvement",
-   "url": "https://huggingface.co/blog/nvidia/autofa",
-   "sum": "Failure taxonomies help bridge this gap by organizing failures into a shared set of error categories. However, predefined categories often obscure distinct underlying mechanisms that require different fixes."
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-11-30T12:00+00:00",
-   "topic": "research",
-   "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
-   "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
-   "sum": "Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed machines."
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-11-30T12:00+00:00",
-   "topic": "tools",
-   "title": "Claude projects are now in beta on Team and Enterprise plans",
-   "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-   "sum": "Start one conversation, and Claude runs the work in parallel threads."
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-11-30T12:00+00:00",
-   "topic": "models",
-   "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
-   "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-   "sum": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US)."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-11-30T11:16+00:00",
-   "topic": "tools",
-   "title": "Edge AI in wonderland",
-   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-   "sum": "Imagine sitting at an airport, on a plane, on a train, or traveling somewhere where connectivity is unreliable, slow, or simply non-existent. Your device doesn’t suddenly become useless. It still carries intelligence with it, ready to help whenever you need it."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-11-30T08:00+00:00",
-   "topic": "prod",
-   "title": "Netomi unlocks the agentic web for the enterprise",
-   "url": "https://openai.com/business/customer-stories/netomi-2026",
-   "sum": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-11-30T05:00+00:00",
-   "topic": "agents",
-   "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
-   "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
-   "sum": "Agents can now investigate firewall traffic and manage OWASP, Bot Protection, and AI Bots rulesets with the Vercel CLI."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-11-30T00:00+00:00",
-   "topic": "tools",
-   "title": "People must remain in control of the future",
-   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-   "sum": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-11-30T00:00+00:00",
-   "topic": "prod",
-   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-   "sum": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-11-30T00:00+00:00",
-   "topic": "tools",
-   "title": "Step 5 now available on AI Gateway",
-   "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
-   "sum": "Call StepFun's Step 5 through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and traces on every request."
   }
  ]
 }
