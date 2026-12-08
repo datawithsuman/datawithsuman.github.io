@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RIT-RAG, Explained · @datawithsuman</title>
+<meta name="description" content="RIT-RAG (Retrieval-Induced Tree RAG), explained: why agentic RAG sees isolated chunks and PageIndex commits to one document too early, how retrieved chunks induce a sub-tree of sections and ancestors for an agent to navigate, results on four benchmarks, cost, limits and an interview section.">
+<meta property="og:title" content="RIT-RAG, Explained">
+<meta property="og:description" content="RIT-RAG (Retrieval-Induced Tree RAG), explained: why agentic RAG sees isolated chunks and PageIndex commits to one document too early, how retrieved chunks induce a sub-tree of sections and ancestors for an agent to navigate, results on four benchmarks, cost, limits and an interview section.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>window.MathJax={tex:{packages:{'[+]':['html']}},svg:{fontCache:'local'},startup:{typeset:false}};</script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg-full.js"></script>
+<style>
+/* Dark by default (the reference video's world); a warm light theme follows the device or the ☀/☾ toggle (block at the end). */
+:root{
+  color-scheme:dark;
+  --bg:#0d1320; --bg2:#121a2a; --card:#151e30; --line:#26314a; --ink:#e7eaf1; --dim:#8d96ab; --faint:#5b6479;
+  /* colour = meaning (keep fixed per explainer; say what each means in the legend) */
+  --a:#2dd4bf;   /* thing A: student / input / ours */
+  --b:#f5a524;   /* thing B: teacher / target / baseline */
+  --ok:#4ade80;  /* correct, informative, win */
+  --st:#a78bfa;  /* structure / third idea */
+  --bad:#f87171; /* failure, collapse, loss */
+  --info:#60a5fa;/* neutral emphasis, numbers */
+  --r:14px; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif}
+body{background:radial-gradient(ellipse 120% 80% at 50% 30%,#18223a 0%,var(--bg) 60%) fixed}
+a{color:var(--info)}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 120px}
+#prog{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;background:var(--a);width:0;z-index:20}
+header.top{padding:56px 0 28px}
+.kicker{font:600 13px/1 var(--mono);letter-spacing:.08em;color:var(--a);text-transform:uppercase}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.12;margin:14px 0 10px;font-weight:700}
+.meta{color:var(--dim);font-size:14px}
+.tldr{margin:22px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.tldr b{color:var(--a)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px;font-size:13px;color:var(--dim)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+/* chapters, pill titles, prose */
+section.ch{padding:44px 0 8px;border-top:1px solid var(--line);scroll-margin-top:20px}
+.chap{font:500 13px/1 Inter;color:var(--dim)}
+.chap::before{content:"●";color:var(--a);margin-right:8px}
+.pill{display:inline-block;margin:14px 0 6px;padding:6px 16px;border:1.5px solid currentColor;border-radius:999px;font-weight:600;font-size:15px}
+.pill.a{color:var(--a)} .pill.b{color:var(--b)} .pill.ok{color:var(--ok)} .pill.st{color:var(--st)} .pill.bad{color:var(--bad)}
+h2{font-size:28px;line-height:1.2;margin:10px 0 14px}
+h3{font-size:20px;margin:28px 0 8px}
+p{margin:0 0 14px} .small{font-size:14px;color:var(--dim)}
+.k{font-weight:600;color:var(--ink);border-bottom:2px solid var(--a)} /* key word */
+code,.mono{font-family:var(--mono);font-size:.9em}
+.src{font:500 12px var(--mono);color:var(--faint);white-space:nowrap} .src a{color:var(--faint)}
+.mine{font:600 11px var(--mono);color:var(--b);border:1px solid var(--b);border-radius:6px;padding:1px 6px;margin-left:4px}
+.card{border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:18px 20px;margin:16px 0}
+.card.bad{border-color:rgba(248,113,113,.5)} .card.ok{border-color:rgba(74,222,128,.45)} .card.upd{border-color:rgba(96,165,250,.5)}
+.card h4{margin:0 0 6px;font-size:15px}
+/* stage: the "video frame" a scene or reader lives in */
+.stage{position:relative;border:1px solid var(--line);border-radius:var(--r);background:radial-gradient(ellipse at 50% 40%,#18223a,#0f1626 75%);padding:22px;margin:18px 0 10px;overflow:hidden}
+.stage svg{display:block;width:100%;height:auto}
+.stage svg text{font-family:Inter,sans-serif;fill:var(--ink)}
+.scroll{overflow-x:auto} .scroll>svg{min-width:640px}
+.hint{display:none;font-size:12px;color:var(--faint)} @media(max-width:640px){.hint{display:block}}
+/* scene stepper: elements with data-show="n" appear from step n, data-hl="n m" glow on those steps, data-hide="n" vanish from n */
+[data-scene] [data-show],[data-scene] [data-hide]{transition:opacity .45s ease,transform .45s ease}
+[data-scene].js [data-show].off,[data-scene].js [data-hide].off{opacity:0;pointer-events:none}
+[data-scene].js [data-hl].glow{filter:drop-shadow(0 0 8px currentColor)}
+[data-scene].js [data-hl].glow rect,[data-scene].js [data-hl].glow circle{stroke-width:3}
+.say{margin:10px 0 0;padding:0;list-style:none}
+.say li{padding:10px 14px;border-left:3px solid var(--line);color:var(--dim)}
+[data-scene].js .say li{display:none} [data-scene].js .say li.on{display:block;border-left-color:var(--a);color:var(--ink);background:rgba(45,212,191,.05)}
+.ctl{display:none;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
+.js>.ctl,.js .ctl{display:flex}
+.ctl button{font:600 13px Inter;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:9px;padding:7px 12px;cursor:pointer}
+.ctl button:hover{border-color:var(--a)} .ctl button:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:6px;margin-left:auto} .dots button{width:10px;height:10px;padding:0;border-radius:50%;background:var(--line);border:0}
+.dots button.on{background:var(--a)}
+.count{font:500 12px var(--mono);color:var(--faint)}
+/* equation reader */
+.eq{font-size:clamp(17px,2.6vw,24px);text-align:center;padding:26px 6px 70px;position:relative}
+.eq mjx-container{color:var(--ink);transition:color .3s;max-width:100%;overflow-x:auto;overflow-y:hidden}
+.stage .eq svg{display:inline;width:auto;height:auto;max-width:100%}
+.eq.reading mjx-container{color:#4a5368}
+.eq .term{transition:color .3s;cursor:help;border-radius:4px}
+.eq .term:hover{background:rgba(255,255,255,.06)}
+.eq.reading .term.on{color:var(--tc,var(--a))}
+.brace{position:absolute;height:10px;border:2px solid var(--tc,var(--a));border-top:0;border-radius:0 0 8px 8px;opacity:0;transition:all .3s;pointer-events:none}
+.brace span{position:absolute;top:14px;left:50%;transform:translateX(-50%);white-space:nowrap;font:600 13px Inter;color:var(--tc,var(--a))}
+.tip{position:fixed;z-index:30;max-width:280px;padding:8px 11px;background:#0a0f19;border:1px solid var(--line);border-radius:9px;font-size:13px;line-height:1.45;pointer-events:none;opacity:0;transition:opacity .15s}
+.reader .say li{font-size:15.5px}
+/* worked example widget */
+.lab{display:grid;gap:12px}
+.lab label{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--dim)} .lab input[type=range]{flex:1;accent-color:var(--a)}
+.lab output{font:600 15px var(--mono);color:var(--ink);min-width:64px;text-align:right}
+table.t{width:100%;border-collapse:collapse;font-size:14px} .t th,.t td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}
+.t th{color:var(--dim);font-weight:500} .t td.num{font-family:var(--mono);text-align:right}
+.t tr.hi td{background:rgba(45,212,191,.07)}
+/* bars */
+.bars{display:grid;gap:9px;margin:10px 0}
+.bar{display:grid;grid-template-columns:minmax(110px,30%) 1fr 64px;align-items:center;gap:10px;font-size:13.5px}
+.bar .track{height:14px;background:var(--bg2);border-radius:7px;overflow:hidden} .bar .fill{height:100%;border-radius:7px;background:var(--a)}
+.bar .v{font:600 13px var(--mono);text-align:right}
+/* figure walkthrough (paper/post figures) */
+figure.fig{margin:18px 0} .fig-stage{position:relative;border-radius:10px;overflow:hidden;background:#fff}
+.fig-stage img{display:block;width:100%} .hl{position:absolute;border:3px solid var(--b);border-radius:6px;box-shadow:0 0 0 9999px rgba(10,15,25,.55);transition:all .35s}
+figcaption{font-size:13.5px;color:var(--dim);margin-top:8px}
+/* interview */
+details.qa{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:var(--card)}
+details.qa summary{cursor:pointer;font-weight:600} details.qa[open] summary{margin-bottom:8px}
+details.deep{border:1px dashed var(--line);border-radius:12px;padding:12px 16px;margin:14px 0}
+details.deep summary{cursor:pointer;color:var(--info);font-weight:600}
+.say30{font-size:18px;line-height:1.7;border-left:3px solid var(--ok);padding:6px 0 6px 16px}
+/* side contents */
+/* contents: fixed column on the left from 1100px (content shifts right), a row of chapter links on top below that */
+nav.toc{display:flex;flex-wrap:wrap;gap:6px;max-width:860px;margin:0 auto;padding-block:20px 0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));font-size:12.5px}
+nav.toc a{color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 10px;white-space:nowrap}
+nav.toc a.on{color:var(--ink);border-color:var(--a)}
+@media(min-width:1100px){
+  nav.toc{display:block;position:fixed;top:calc(80px + env(safe-area-inset-top,0px));left:max(calc(16px + env(safe-area-inset-left,0px)),calc(50% - 430px - 250px));width:220px;max-height:calc(100vh - 110px);overflow-y:auto;margin:0;padding:0;font-size:13px}
+  nav.toc a{display:block;border:0;border-left:2px solid var(--line);border-radius:0;padding:4px 0 4px 12px;color:var(--faint);white-space:normal}
+  nav.toc a.on{color:var(--ink);border-left-color:var(--a)}
+  .wrap{margin-left:max(270px,calc(50% - 430px));margin-right:auto}}
+button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{body{background:#fff;color:#111}.ctl,#prog,nav.toc{display:none}[data-scene] .say li{display:block!important}}
+/* ---- page: Harness Engineering ---- */
+.tablewrap{overflow-x:auto;margin:12px 0}
+table.data td,table.data th{text-align:center;font-variant-numeric:tabular-nums}
+table.data td.y{color:var(--ok);font-weight:600} table.data td.n{color:var(--bad);font-weight:600}
+table.data tr.flag td{background:rgba(167,139,250,.08)}
+.stage svg text.cap{fill:var(--dim);font-size:13px}
+.stage svg text.lbl{fill:var(--faint);font-size:12px}
+.stage svg text.sm{fill:var(--dim);font-size:12px}
+.stage svg text.big{fill:var(--ink);font-size:15px;font-weight:600}
+.stage svg text.yr{fill:var(--dim);font:500 13px var(--mono)}
+.stage svg text.nm{fill:var(--ink);font-size:14px;font-weight:600}
+.stage svg text.stTxt,.stage svg tspan.stTxt{fill:var(--st);font-weight:600}
+.stage svg text.okTxt,.stage svg tspan.okTxt{fill:var(--ok);font-weight:600}
+.stage svg text.badTxt,.stage svg tspan.badTxt{fill:var(--bad);font-weight:600}
+.stage svg text.aTxt{fill:var(--a)}
+.stage svg .edge{stroke:#56607a;stroke-width:1.6;fill:none}
+.stage svg .axis{stroke:var(--line);stroke-width:2;fill:none}
+.stage svg .nodeB{fill:#2a2214;stroke:var(--b);stroke-width:1.6}
+.stage svg .nodeA{fill:#0f2e2c;stroke:var(--a);stroke-width:1.6}
+.stage svg .nodeInfo,.stage svg .noteInfo{fill:#132440;stroke:var(--info);stroke-width:1.4}
+.stage svg .leafY{fill:#123322;stroke:var(--ok);stroke-width:1.4}
+.stage svg .leafN{fill:#3a1a1d;stroke:var(--bad);stroke-width:1.4}
+.stage svg .noteSt{fill:#221a3c;stroke:var(--st);stroke-width:1.4}
+.stage svg .noteBad{fill:#2c171b;stroke:var(--bad);stroke-width:1.4}
+.stage svg .feat{fill:var(--bg2);stroke:var(--line);stroke-width:1.4}
+.stage svg .featOn{fill:rgba(167,139,250,.18);stroke:var(--st);stroke-width:2}
+.stage svg .dotA{fill:var(--a)} .stage svg .dotB{fill:var(--b)} .stage svg .dotSt{fill:var(--st)} .stage svg .dotBad{fill:var(--bad)}
+.stage svg .chipY{fill:#123322;stroke:var(--ok)} .stage svg .chipN{fill:#3a1a1d;stroke:var(--bad)}
+.stage svg .chipOut{fill:none;stroke:var(--bad);stroke-dasharray:4 3;stroke-width:2}
+.stage svg .ring{fill:none;stroke:var(--st);stroke-width:2.4}
+.stage svg .tbox{fill:var(--bg2);stroke:var(--line);stroke-width:1.4}
+.stage svg .tboxOn{fill:#0f2e2c;stroke:var(--a);stroke-width:2}
+.stage svg .cell{fill:var(--bg2);stroke:var(--line)} .stage svg .cellSt{fill:#221a3c;stroke:var(--st)}
+.tablewrap{overflow-x:auto;margin:12px 0}
+.stage svg .harnessBox{fill:rgba(45,212,191,.05);stroke:var(--a);stroke-width:1.8;stroke-dasharray:6 4}
+.stage svg .hub{fill:#0f2e2c;stroke:var(--a);stroke-width:2}
+.stage svg .cut{stroke:var(--st);stroke-width:2.4;stroke-dasharray:5 4}
+.stage svg text.chipT{fill:var(--a);font:600 13px var(--mono);text-anchor:middle}
+.stage svg text.mono,.stage svg tspan.mono{font-family:var(--mono)}
+.card.task{border-color:rgba(245,165,36,.5)} .taskq{font-size:20px;font-weight:600;margin:6px 0 8px;color:var(--b)}
+pre.code{overflow-x:auto;background:#0a0f19;border:1px solid var(--line);border-radius:12px;padding:14px 0;font:13px/1.65 var(--mono);color:#cfd6e4;margin:18px 0 10px}
+pre.code .cl{display:block;padding:0 16px;white-space:pre;transition:background .3s}
+pre.code .cm{color:var(--faint)}
+[data-scene].js pre.code .cl.glow{filter:none;background:rgba(45,212,191,.13);box-shadow:inset 3px 0 var(--a);color:var(--ink)}
+.grid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px} .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.grid4 .card,.grid2 .card{margin:0} .card.mini p{margin:0;font-size:15px;color:var(--dim)}
+.vsrow{display:grid;grid-template-columns:1fr 1fr;gap:12px} .vsrow>div{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;color:var(--dim)}
+.vsrow b{display:block;font-size:18px;color:var(--ink);margin-top:4px}
+.sel{font:500 14px Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:6px 10px;flex:1;min-width:0}
+.verdictTag{font:600 12px var(--mono);border-radius:6px;padding:2px 8px;border:1px solid;white-space:nowrap}
+.vt-ok{color:var(--ok);border-color:rgba(74,222,128,.5)} .vt-st{color:var(--st);border-color:rgba(167,139,250,.5)} .vt-bad{color:var(--bad);border-color:rgba(248,113,113,.5)} .vt-dim{color:var(--dim);border-color:var(--line)} .vt-b{color:var(--b);border-color:rgba(245,165,36,.5)}
+.layers{display:grid;gap:8px;margin:4px 0}
+.layer{display:grid;grid-template-columns:minmax(120px,30%) 1fr;gap:10px;align-items:start;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:14px}
+.layer .ln{font-weight:600} .layer.skip{opacity:.4}
+.layer.hit{border-color:var(--a);background:rgba(45,212,191,.06)}
+.evid .bar{grid-template-columns:minmax(130px,34%) 1fr 60px}
+.bars.signed .track{position:relative;background:var(--bg2)} .bars.signed .track::before{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--dim)}
+.bars.signed .fill{position:absolute;top:0;height:100%}
+ul.cav li,.srcs li{margin-bottom:8px} ol.recs li{margin-bottom:6px;font-size:15px}
+dl.terms{display:grid;grid-template-columns:minmax(140px,30%) 1fr;gap:8px 16px;margin:0}
+dl.terms dt{font-weight:600} dl.terms dd{margin:0;color:var(--dim)}
+.verdict{border:1px solid rgba(45,212,191,.45);border-radius:var(--r);background:var(--card);padding:18px 20px}
+@media(max-width:560px){.grid4,.grid2,.vsrow{grid-template-columns:1fr} dl.terms{grid-template-columns:1fr} .layer{grid-template-columns:1fr;gap:2px}}
+.sbars{display:grid;gap:9px;margin:10px 0}
+.sbars .track{position:relative;height:14px;background:var(--bg2);border-radius:7px} .sbars .track::before{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--dim)}
+.sbars .fill{position:absolute;top:0;height:100%;border-radius:7px}
+span.mono{font-family:var(--mono)}
+pre.code,code{font-variant-ligatures:none}
+.lab label:has(select){flex-wrap:wrap} .lab label .sel{flex:1 1 220px}
+/* ---- light theme: follows the device, or the toggle (data-theme) ---- */
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){color-scheme:light;
+  --bg:#f7f5f0; --bg2:#eeebe3; --card:#ffffff; --line:#ddd7cb; --ink:#1c2230; --dim:#525a6b; --faint:#7a8191;
+  --a:#0d8a7c; --b:#b26a00; --ok:#1f8a4c; --st:#6a4bd0; --bad:#c83a3a; --info:#2c63c6;}}
+:root[data-theme="light"]{color-scheme:light;
+  --bg:#f7f5f0; --bg2:#eeebe3; --card:#ffffff; --line:#ddd7cb; --ink:#1c2230; --dim:#525a6b; --faint:#7a8191;
+  --a:#0d8a7c; --b:#b26a00; --ok:#1f8a4c; --st:#6a4bd0; --bad:#c83a3a; --info:#2c63c6;}
+@media (prefers-color-scheme:light){
+:root:not([data-theme="dark"]) body{background:radial-gradient(ellipse 120% 80% at 50% 30%,#ffffff 0%,var(--bg) 60%) fixed}
+:root:not([data-theme="dark"]) .stage{background:radial-gradient(ellipse at 50% 40%,#fdfcf9,#f2efe7 75%)}
+:root:not([data-theme="dark"]) .eq.reading mjx-container{color:#b9bdc6} .eq .term:hover{background:rgba(0,0,0,.05)}
+:root:not([data-theme="dark"]) .tip{background:#fff;box-shadow:0 6px 20px rgba(0,0,0,.12)}
+:root:not([data-theme="dark"]) [data-scene].js .say li.on{background:rgba(13,138,124,.07)}
+:root:not([data-theme="dark"]) pre.code{background:#f3f1ea;color:#2a3140}
+:root:not([data-theme="dark"]) [data-scene].js pre.code .cl.glow{background:rgba(13,138,124,.12)}
+:root:not([data-theme="dark"]) [data-scene].js [data-hl].glow{filter:drop-shadow(0 0 3px color-mix(in srgb,currentColor 40%,transparent))}
+:root:not([data-theme="dark"]) .stage svg .edge{stroke:#a0a6b2}
+:root:not([data-theme="dark"]) .stage svg .nodeB{fill:#fcf0da} .stage svg .nodeA,.stage svg .hub,.stage svg .tboxOn{fill:#e1f4f1}
+:root:not([data-theme="dark"]) .stage svg .nodeInfo,.stage svg .noteInfo{fill:#e6eefb} .stage svg .noteSt,.stage svg .cellSt{fill:#eeeafc}
+:root:not([data-theme="dark"]) .stage svg .noteBad,.stage svg .leafN,.stage svg .chipN{fill:#fbe8e8} .stage svg .leafY,.stage svg .chipY{fill:#e4f4ea}
+:root:not([data-theme="dark"]) .stage svg .harnessBox{fill:rgba(13,138,124,.05)}
+:root:not([data-theme="dark"]) .hl{box-shadow:0 0 0 9999px rgba(20,20,20,.35)}
+:root:not([data-theme="dark"]) .layer.hit{background:rgba(13,138,124,.06)} .t tr.hi td{background:rgba(13,138,124,.07)}
+}
+:root[data-theme="light"] body{background:radial-gradient(ellipse 120% 80% at 50% 30%,#ffffff 0%,var(--bg) 60%) fixed}
+:root[data-theme="light"] .stage{background:radial-gradient(ellipse at 50% 40%,#fdfcf9,#f2efe7 75%)}
+:root[data-theme="light"] .eq.reading mjx-container{color:#b9bdc6} .eq .term:hover{background:rgba(0,0,0,.05)}
+:root[data-theme="light"] .tip{background:#fff;box-shadow:0 6px 20px rgba(0,0,0,.12)}
+:root[data-theme="light"] [data-scene].js .say li.on{background:rgba(13,138,124,.07)}
+:root[data-theme="light"] pre.code{background:#f3f1ea;color:#2a3140}
+:root[data-theme="light"] [data-scene].js pre.code .cl.glow{background:rgba(13,138,124,.12)}
+:root[data-theme="light"] [data-scene].js [data-hl].glow{filter:drop-shadow(0 0 3px color-mix(in srgb,currentColor 40%,transparent))}
+:root[data-theme="light"] .stage svg .edge{stroke:#a0a6b2}
+:root[data-theme="light"] .stage svg .nodeB{fill:#fcf0da} .stage svg .nodeA,.stage svg .hub,.stage svg .tboxOn{fill:#e1f4f1}
+:root[data-theme="light"] .stage svg .nodeInfo,.stage svg .noteInfo{fill:#e6eefb} .stage svg .noteSt,.stage svg .cellSt{fill:#eeeafc}
+:root[data-theme="light"] .stage svg .noteBad,.stage svg .leafN,.stage svg .chipN{fill:#fbe8e8} .stage svg .leafY,.stage svg .chipY{fill:#e4f4ea}
+:root[data-theme="light"] .stage svg .harnessBox{fill:rgba(13,138,124,.05)}
+:root[data-theme="light"] .hl{box-shadow:0 0 0 9999px rgba(20,20,20,.35)}
+:root[data-theme="light"] .layer.hit{background:rgba(13,138,124,.06)} .t tr.hi td{background:rgba(13,138,124,.07)}
+[data-scene].js pre.code .cl.glow{filter:none!important}
+.themeBtn{position:fixed;z-index:40;top:calc(10px + env(safe-area-inset-top,0px));right:calc(12px + env(safe-area-inset-right,0px));width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:17px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.themeBtn:hover{border-color:var(--a)}
+.sitebar{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:860px;margin:0 auto;padding-block:14px 0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:calc(max(16px,env(safe-area-inset-right,0px)) + 46px);font-size:14px}.sitebar a{color:var(--dim);text-decoration:none}.sitebar a:hover{color:var(--ink)}.sitebar .h{color:var(--a);font-weight:600}@media(min-width:1100px){.sitebar{margin-left:max(270px,calc(50% - 430px));margin-right:auto}}
+.lab .chk{display:flex;align-items:center;gap:8px;margin:8px 0;font-size:15px}
+#lrPlot{width:100%;height:auto;margin:10px 0}
+@media (max-width:700px){.eq mjx-container svg{max-width:100%;height:auto}}
+</style>
+</head>
+<body>
+<div class="sitebar"><a href="../">&larr; Papers Explained</a><a class="h" href="../../index.html">@datawithsuman</a></div>
+<button class="themeBtn" id="themeBtn" aria-label="Switch light or dark theme"></button>
+<script>
+(() => { const r = document.documentElement, b = document.getElementById('themeBtn'), mq = matchMedia('(prefers-color-scheme: light)');
+  try { const t = localStorage.getItem('dx-theme'); if (t) r.dataset.theme = t; } catch (e) {}
+  const cur = () => r.dataset.theme || (mq.matches ? 'light' : 'dark');
+  const paint = () => { const l = cur() === 'light'; b.textContent = l ? '☾' : '☀'; b.title = l ? 'Dark theme' : 'Light theme'; };
+  b.addEventListener('click', () => { const t = cur() === 'light' ? 'dark' : 'light'; r.dataset.theme = t; try { localStorage.setItem('dx-theme', t); } catch (e) {} paint(); });
+  mq.addEventListener('change', paint); paint(); })();
+</script>
+<div id="prog"></div>
+<nav class="toc" aria-label="Contents"></nav>
+<div class="wrap">
+
+<header class="top">
+  <div class="kicker">Deep explainer · Paper · Context engineering and RAG</div>
+  <h1>RIT-RAG: let retrieval pick where to look, and the agent pick what to read</h1>
+  <div class="meta">Pulivarthi, Biswal, Bhushan, Nandwani, Joshi, Raghu · IBM, IIT Kharagpur · preprint, Oct 2026 · arXiv <a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">2610.11370</a> · 8 sources, checked 8 Dec 2026</div>
+  <div class="tldr"><b>In one breath:</b> agentic RAG searches widely but hands the model <b>isolated chunks</b>, so it can't tell the real answer from text that only looks similar. Tree methods like PageIndex read a document's <b>table of contents</b>, but a whole corpus's tree won't fit in context, so they must <b>pick one document first</b> and can't recover from a wrong pick. RIT-RAG does both: retrieve chunks from the whole corpus, take the sections they fall in plus those sections' <b>ancestors</b>, and show the agent only that small <b>sub-tree</b> of titles and summaries. The agent then opens the sections it wants, or searches again. With the same retriever, model and tool budget, it beat agentic search by <b>2.4–12 points</b> and PageIndex by <b>2.0–24 points</b> across four benchmarks, and on 2.84M pages of product docs it beat the strongest baseline by <b>6.6–11.4 points</b>.</div>
+  <div class="legend"><span><i style="background:var(--a)"></i>RIT-RAG</span><span><i style="background:var(--b)"></i>baselines</span><span><i style="background:var(--st)"></i>document structure</span><span><i style="background:var(--ok)"></i>a win</span><span><i style="background:var(--bad)"></i>a cost or failure</span><span><i style="background:var(--info)"></i>retrieved chunks and numbers</span></div>
+</header>
+
+<section class="ch" id="example" data-toc="0 · The running example">
+  <div class="chap">0 · The running example</div>
+  <h2>Two guides, two sections with the same name</h2>
+  <div class="card task"><span class="mono small">illustrative, based on the paper's own example</span><p class="taskq">A user asks: <b>"How do I set the server port in version 2?"</b> The documentation has a <b>v1 Admin Guide</b> and a <b>v2 Admin Guide</b>. Both have a section called <b>"2.1 Server setup"</b>, and the text inside them is nearly the same.</p><p class="small">A chunk retriever returns both sections' chunks with similar scores. Read on their own, the chunks don't say which version they belong to. Only their place in the document tree does. The paper uses exactly this case: two sections titled "Configuring the server" from two product versions, which "only their ancestors distinguish" <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§4</a></span>.</p></div>
+</section>
+
+<section class="ch" id="c1" data-toc="1 · The problem">
+  <div class="chap">1 · The problem</div>
+  <span class="pill bad">High recall or high precision, not both</span>
+  <h2>Chunk search loses structure, tree search commits too early</h2>
+  <div class="grid2">
+    <div class="card bad"><h4>Agentic RAG: lots found, little understood</h4><p>The agent searches again and again, so the right evidence is usually <i>somewhere</i> in what it reads. But it sees chunks with no sections around them, and must read every chunk it retrieves. It struggles to tell <b>useful evidence</b> from <b>plausible evidence</b>, and its context fills up <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§1</a></span>.</p></div>
+    <div class="card bad"><h4>PageIndex: precise, if it picked the right document</h4><p>The agent reasons over one document's table of contents and reads only what it chooses. But a corpus-wide tree won't fit in context, so a retriever <b>selects one document first</b>. If that's the v1 guide, the agent never sees v2. The paper calls this the <b>early-commitment problem</b> <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§1, §3</a></span>.</p></div>
+  </div>
+  <p>Measured on the passages each method reads, with Haiku as the model: agentic search had <b>15–17% precision</b> with 71–86% recall, while PageIndex had <b>46–55% precision</b> but only 50–57% recall <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">Table 4</a></span>.</p>
+</section>
+
+<section class="ch" id="c2" data-toc="2 · How it was done before">
+  <div class="chap">2 · How it was done before</div>
+  <span class="pill b">Three families</span>
+  <h2>Chunks, built structures, or one document's tree</h2>
+  <div class="tablewrap"><table class="t">
+    <thead><tr><th>Approach</th><th>What the model sees</th><th>The catch</th></tr></thead>
+    <tbody>
+      <tr><td><b>Vanilla RAG</b></td><td>Top-k chunks, once</td><td>One shot, no way to search again</td></tr>
+      <tr><td><b>Agentic RAG</b> (ReAct, Self-RAG, IRCoT)</td><td>Chunks from repeated searches</td><td>Never sees how chunks are organised, reads everything it retrieves</td></tr>
+      <tr><td><b>Built structures</b> (RAPTOR, GraphRAG, HippoRAG)</td><td>Clusters, summaries or entity graphs made by an LLM</td><td>The retriever still decides what's read, and building the graph costs LLM calls over the whole corpus</td></tr>
+      <tr><td><b>Structure-aware agents</b> (PageIndex, PDFTriage)</td><td>One document's table of contents</td><td>One document at a time, so it must commit before seeing content</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">§2 <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§2</a></span>. RIT-RAG's difference: it uses the <b>structure the documents already have</b> (headings, tables of contents, sitemaps), not one an LLM builds.</p>
+</section>
+
+<section class="ch" id="c3" data-toc="3 · The core idea, step by step">
+  <div class="chap">3 · The core idea</div>
+  <span class="pill a">Retrieval proposes, the agent decides</span>
+  <h2>Pins on a map, then explore around the pins</h2>
+  <div data-scene>
+    <div class="stage">
+      <svg viewBox="0 0 760 410" role="img" aria-label="Two document trees. Retrieved chunks land in a few sections, those sections and their ancestors form a small sub-forest, and the agent reads the v2 section.">
+        <g style="stroke:var(--line);stroke-width:1.6;fill:none">
+          <path d="M180 52 L90 110 M180 52 L260 110 M260 142 L200 200 M260 142 L320 200"/>
+          <path d="M560 52 L470 110 M560 52 L640 110 M640 142 L580 200 M640 142 L700 200"/>
+        </g>
+        <g font-size="12.5" text-anchor="middle">
+          <rect x="105" y="20" width="150" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="180" y="41">v2 Admin Guide</text>
+          <rect x="35" y="110" width="110" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="90" y="131">1. Install</text>
+          <rect x="205" y="110" width="110" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="260" y="131">2. Configure</text>
+          <rect x="145" y="200" width="110" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="200" y="221">2.1 Server setup</text>
+          <rect x="265" y="200" width="110" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="320" y="221">2.2 TLS</text>
+          <rect x="485" y="20" width="150" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="560" y="41">v1 Admin Guide</text>
+          <rect x="415" y="110" width="110" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="470" y="131">1. Install</text>
+          <rect x="585" y="110" width="110" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="640" y="131">2. Configure</text>
+          <rect x="525" y="200" width="110" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="580" y="221">2.1 Server setup</text>
+          <rect x="645" y="200" width="110" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="700" y="221">2.2 Logging</text>
+        </g>
+        <!-- step 2: retrieved chunks land in nodes -->
+        <g data-show="2" style="fill:var(--info)">
+          <circle cx="182" cy="246" r="5"/><circle cx="198" cy="246" r="5"/><circle cx="214" cy="246" r="5"/>
+          <circle cx="562" cy="246" r="5"/><circle cx="578" cy="246" r="5"/>
+          <circle cx="320" cy="246" r="5"/>
+          <circle cx="90" cy="156" r="5"/>
+          <text x="380" y="270" text-anchor="middle" font-size="12" style="fill:var(--info)">● = a retrieved chunk (the paper keeps the top 200)</text>
+        </g>
+        <!-- step 3: node scores and top-n -->
+        <g data-show="3" font-size="12" style="fill:var(--a)" font-weight="600">
+          <text x="200" y="194" text-anchor="middle">0.81</text><text x="580" y="194" text-anchor="middle">0.83</text><text x="320" y="194" text-anchor="middle">0.66</text>
+          <text x="90" y="104" text-anchor="middle" style="fill:var(--faint)">0.41</text>
+        </g>
+        <g data-show="3" style="fill:none;stroke:var(--a);stroke-width:2.4">
+          <rect x="145" y="200" width="110" height="32" rx="7"/><rect x="525" y="200" width="110" height="32" rx="7"/><rect x="265" y="200" width="110" height="32" rx="7"/>
+        </g>
+        <!-- step 4: ancestors -->
+        <g data-show="4" style="fill:none;stroke:var(--st);stroke-width:2.4">
+          <rect x="105" y="20" width="150" height="32" rx="7"/><rect x="205" y="110" width="110" height="32" rx="7"/>
+          <rect x="485" y="20" width="150" height="32" rx="7"/><rect x="585" y="110" width="110" height="32" rx="7"/>
+        </g>
+        <g data-show="4" style="fill:var(--bg);fill-opacity:.8">
+          <rect x="30" y="104" width="120" height="60" rx="7"/><rect x="410" y="104" width="120" height="44" rx="7"/><rect x="640" y="194" width="120" height="44" rx="7"/>
+        </g>
+        <!-- step 5: agent reads -->
+        <g data-show="5" data-hl="5" style="color:var(--ok)">
+          <rect x="145" y="200" width="110" height="32" rx="7" style="fill:none;stroke:var(--ok);stroke-width:3"/>
+          <text x="139" y="221" text-anchor="end" font-size="12.5" font-weight="700" style="fill:var(--ok)">Read ✓</text>
+          <text x="519" y="221" text-anchor="end" font-size="12.5" font-weight="700" style="fill:var(--bad)">v1, skip</text>
+        </g>
+        <!-- bottom panel -->
+        <rect x="20" y="288" width="720" height="110" rx="10" style="fill:var(--bg2);stroke:var(--line)"/>
+        <g font-size="13">
+          <g data-hide="2"><text x="40" y="318" style="fill:var(--dim)">Offline: each document becomes a tree from its table of contents or sitemap.</text><text x="40" y="342" style="fill:var(--dim)">Every chunk stores its section and that section's ancestors.</text></g>
+          <g data-show="2"><g data-hide="4"><text x="40" y="318" style="fill:var(--b)" font-weight="600">What agentic search would see:</text><text x="40" y="342" style="fill:var(--dim)">"Set server.port in config.yaml and restart…"   (score 0.83)</text><text x="40" y="364" style="fill:var(--dim)">"Set server.port in config.yaml and restart…"   (score 0.81)</text><text x="40" y="386" style="fill:var(--bad)">Same text, no version. Which one is v2?</text></g></g>
+          <g data-show="4"><text x="40" y="318" style="fill:var(--st)" font-weight="600">What RIT-RAG's agent sees (titles and summaries, no text yet):</text><text x="40" y="342" class="mono" style="fill:var(--ink)">v1 Admin Guide › 2. Configure › 2.1 Server setup</text><text x="40" y="364" class="mono" style="fill:var(--ink)">v2 Admin Guide › 2. Configure › 2.1 Server setup</text><text x="40" y="386" class="mono" style="fill:var(--ink)">v2 Admin Guide › 2. Configure › 2.2 TLS</text></g>
+        </g>
+      </svg>
+    </div>
+    <ol class="say">
+      <li><b>Offline.</b> Each document becomes a tree, built from its table of contents, headings or sitemap. Every chunk is tagged with its section (node) and the section's ancestors.</li>
+      <li><b>Search the whole corpus.</b> The question goes to an ordinary hybrid retriever, which returns a broad set of chunks from any document. The paper keeps the top 200.</li>
+      <li><b>Score the sections.</b> Each section gets the score of its best chunk. Keep the top n sections (the paper uses n = 50). The v1 section actually scores higher than v2.</li>
+      <li><b>Add the ancestors.</b> Walk up from each kept section to its document's root. That small sub-forest, titles and summaries only, is what the agent sees. Siblings that weren't retrieved stay hidden.</li>
+      <li><b>The agent decides what to read.</b> The ancestors show which section belongs to v2, so the agent opens only that one and reads its full text.</li>
+      <li><b>Not there? Search again.</b> Every new query searches the whole corpus and builds a new sub-forest, so the agent is never stuck with an earlier choice of document.</li>
+    </ol>
+  </div>
+  <p>The score of a section v for the query q̃ is its best chunk's similarity:</p>
+  <div class="reader" data-reader='[
+    {"t":"s","c":"a","label":"the section score","say":"How promising section v is for this search. Used only to rank sections; the agent never sees the number."},
+    {"t":"m","c":"info","label":"the best chunk","say":"Take the maximum over the retrieved chunks, not the average, so one strong match is enough to keep a long section."},
+    {"t":"c","c":"st","label":"chunks in this section","say":"Only the top-k′ retrieved chunks that belong to v. A chunk never crosses a section boundary, so each belongs to exactly one section."},
+    {"t":"q","c":"b","label":"the similarity","say":"The hybrid retriever’s score for chunk c against the agent’s query q̃ (BM25 plus dense, fused)."}
+  ]'>
+    <div class="stage"><div class="eq" data-tex="\class{term t-s}{s(v,\tilde q)} = \class{term t-m}{\max}_{\class{term t-c}{c\,\in\,R_{k'}(\tilde q),\ \mathrm{node}(c)=v}}\ \class{term t-q}{\mathrm{sim}(\tilde q, c)}"></div></div>
+    <ol class="say"></ol>
+    <p class="small">Equation 1 <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§4</a></span> · hover a term.</p>
+  </div>
+  <div class="card ok"><h4>Why the ancestors matter</h4><p>Two things. They put each section "in a global context", as with the two "Server setup" sections. And sections that share an ancestor appear together under it, which "shows the agent where the evidence concentrates" <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§4</a></span>.</p></div>
+</section>
+
+<section class="ch" id="c4" data-toc="4 · Building the trees">
+  <div class="chap">4 · Building the trees</div>
+  <span class="pill st">Use the structure documents already have</span>
+  <h2>Tables of contents, headings and sitemaps</h2>
+  <div class="tablewrap"><table class="t">
+    <thead><tr><th>Corpus</th><th>Where the tree comes from</th><th>A node is</th></tr></thead>
+    <tbody>
+      <tr><td><b>WixQA</b>, 6,221 help pages</td><td>HTML headings, pages grouped into products and categories</td><td>An article section</td></tr>
+      <tr><td><b>QASPER</b>, 1,585 NLP papers</td><td>The paper's sections</td><td>A paper section</td></tr>
+      <tr><td><b>FinanceBench</b>, 364 SEC filings (PDF)</td><td>Native table of contents too coarse, so an LLM induced a finer one (PageIndex pipeline)</td><td>A span of pages</td></tr>
+      <tr><td><b>EntDocs</b>, 2.84M webpages</td><td>Breadcrumbs give the sitemap, up to 17 levels deep</td><td>One webpage</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">§5.1 and Tables 5–6 <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§5.1, App. C</a></span>.</p>
+  <ul>
+    <li><b>Each node owns its own text</b>, the part not under any child (for example a chapter's introduction), so every piece of text belongs to exactly one node.</li>
+    <li><b>Chunks never cross a node,</b> up to 512 tokens each. That keeps the chunk-to-section mapping exact.</li>
+    <li><b>Node metadata:</b> a title (required), plus an LLM-written summary and keywords (optional). At 2.84M pages, the paper used titles only.</li>
+  </ul>
+  <p>This is why parsing matters: RIT-RAG needs the heading hierarchy. Formats that keep it (HTML, Markdown, DOCX with heading styles, PDFs with an outline) give a tree for free. Flat PDFs need one induced by an LLM. See <a href="../../ai-engineering/parsing-and-chunking/">Parsing and Chunking</a>.</p>
+</section>
+
+<section class="ch" id="c5" data-toc="5 · The agent loop">
+  <div class="chap">5 · The agent loop</div>
+  <span class="pill a">Two tools: GetToC and Read</span>
+  <h2>Search for a map, then read what's on it</h2>
+  <ol>
+    <li><b>GetToC(query):</b> retrieve the top k′ = 200 chunks, keep the top n = 50 sections, add their ancestors, and return that sub-forest as JSON with titles, summaries and keywords.</li>
+    <li><b>Read(node ids):</b> return the full text of the chosen sections. The agent usually asked for 2–3 at once.</li>
+    <li><b>Answer, read more, or search again.</b> The budget is 10 tool calls, at most 3 of them GetToC.</li>
+  </ol>
+  <p>In practice the agent needed <b>2.7–3.0 calls</b> per question and read only <b>2.7–5.5 sections</b>, on every benchmark. Corpus size didn't add extra rounds <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">App. J, Table 16</a></span>.</p>
+  <h3>Try it: build the sub-forest</h3>
+  <div class="card lab" id="subLab">
+    <label for="sn">Sections kept, n <input type="range" id="sn" min="1" max="8" step="1" value="3"><output></output></label>
+    <label for="sa"><input type="checkbox" id="sa" checked> Add ancestors (path to the root)</label>
+    <div id="sTree" class="mono" style="font-size:13.5px;line-height:1.75;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;white-space:pre-wrap"></div>
+    <div class="vsrow"><div>Nodes the agent sees: <b class="mono" id="sN">—</b></div><div>Documents: <b class="mono" id="sD">—</b></div><div>v2 "Server setup" included: <b class="mono" id="sG">—</b></div></div>
+    <p class="small">Illustrative. Nine retrieved chunks for "How do I set the server port in version 2?", scored by an imaginary retriever. A section's score is its best chunk (Equation 1).</p>
+  </div>
+  <p>Two lessons from the lab. With n = 1 the right section is cut, because the v1 lookalike scores higher: n has to be generous, and the paper found accuracy rose up to n = 50, then dipped slightly <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">App. K</a></span>. And without ancestors the agent sees two identical titles, which is the agentic-search problem again.</p>
+</section>
+
+<section class="ch" id="c6" data-toc="6 · Results">
+  <div class="chap">6 · Evidence</div>
+  <span class="pill ok">Best on all four benchmarks</span>
+  <h2>Highest accuracy with every model tested</h2>
+  <div class="tablewrap"><table class="t">
+    <thead><tr><th>Answer accuracy (%), Haiku 4.5</th><th>WixQA</th><th>QASPER</th><th>FinanceBench</th><th>EntDocs (2.84M pages)</th></tr></thead>
+    <tbody>
+      <tr><td>Vanilla RAG (top 5)</td><td class="num">79.5</td><td class="num">72.0</td><td class="num">41.3</td><td class="num">43.2</td></tr>
+      <tr><td>Cog-RAG (graph)</td><td class="num">87.0</td><td class="num">44.4</td><td class="num">32.0</td><td class="num">not run</td></tr>
+      <tr><td>Agentic search</td><td class="num">84.5</td><td class="num">86.2</td><td class="num">74.0</td><td class="num">73.5</td></tr>
+      <tr><td>PageIndex</td><td class="num">93.0</td><td class="num">76.0</td><td class="num">72.0</td><td class="num">57.4</td></tr>
+      <tr class="hi"><td><b>RIT-RAG</b></td><td class="num"><b>95.0</b></td><td class="num"><b>88.6</b></td><td class="num"><b>84.0</b></td><td class="num"><b>81.4</b></td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Tables 1 and 3 <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§5.2</a></span>. Also tested with GPT-5-mini and GPT-5.6-Luna, where RIT-RAG was again highest on every dataset. Judged by Gemini 2.5 Flash against gold answers.</p>
+  <div class="card evid"><h4>The cleanest comparison: same retriever, same model, same 10-call budget</h4><div class="bars" id="gainBars" data-max="12"></div><p class="small">Accuracy points RIT-RAG gains over agentic search on the two datasets with native structure, by model (Haiku, GPT-5-mini, Luna) <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§5.2</a></span>. The only difference is what the agent sees after a search: chunks, or the sub-forest built from them.</p></div>
+  <ul>
+    <li><b>PageIndex trails most where documents are many and alike:</b> 12–13 points behind on QASPER (1,585 papers) and 20–24 points on EntDocs, where it often picks the wrong document.</li>
+    <li><b>Graph methods are unstable:</b> competitive on WixQA, but below even vanilla RAG on QASPER and FinanceBench.</li>
+  </ul>
+</section>
+
+<section class="ch" id="c7" data-toc="7 · Why it works">
+  <div class="chap">7 · Why it works</div>
+  <span class="pill st">Recall of chunks, precision of structure</span>
+  <h2>It reads less, and more of what it reads is right</h2>
+  <div class="tablewrap"><table class="t">
+    <thead><tr><th>Passages read vs gold evidence, Haiku</th><th>QASPER P</th><th>QASPER R</th><th>FinanceBench P</th><th>FinanceBench R</th></tr></thead>
+    <tbody>
+      <tr><td>Agentic search</td><td class="num">17.3</td><td class="num"><b>85.5</b></td><td class="num">11.5</td><td class="num">71.0</td></tr>
+      <tr><td>PageIndex</td><td class="num"><b>54.9</b></td><td class="num">50.4</td><td class="num">33.1</td><td class="num">56.8</td></tr>
+      <tr class="hi"><td><b>RIT-RAG</b></td><td class="num">47.9</td><td class="num">80.6</td><td class="num"><b>44.7</b></td><td class="num"><b>73.2</b></td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Table 4 <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§5.3</a></span>. P = precision, R = recall of passages read. RIT-RAG had the highest F1 on all three datasets with Haiku. With GPT-5-mini, PageIndex had a slightly higher F1, though RIT-RAG still had the highest recall.</p>
+  <div class="card ok"><h4>Robust to a weaker structure-builder</h4><p>On FinanceBench the trees were induced by an LLM. Swapping Qwen3-32B for Haiku as the tree-builder moved RIT-RAG's accuracy by at most <b>1.4 points</b>, while baselines moved up to 4.7, because the induced sections also set every method's chunk boundaries <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">Table 2</a></span>.</p></div>
+</section>
+
+<section class="ch" id="c8" data-toc="8 · What it costs">
+  <div class="chap">8 · What it costs</div>
+  <span class="pill bad">More tokens per question than agentic search</span>
+  <h2>Slower than vanilla RAG, cheaper to build than graphs</h2>
+  <div class="tablewrap"><table class="t">
+    <thead><tr><th>Haiku, per question</th><th>FinanceBench ¢</th><th>FinanceBench s</th><th>EntDocs ¢</th><th>EntDocs s</th></tr></thead>
+    <tbody>
+      <tr><td>Vanilla RAG</td><td class="num">0.4</td><td class="num">4</td><td class="num">0.5</td><td class="num">9</td></tr>
+      <tr><td>Agentic search</td><td class="num">6.3</td><td class="num">23</td><td class="num">6.2</td><td class="num">53</td></tr>
+      <tr><td>PageIndex</td><td class="num">16.6</td><td class="num">14</td><td class="num">29.9</td><td class="num">23</td></tr>
+      <tr class="hi"><td><b>RIT-RAG</b></td><td class="num">13.3</td><td class="num">19</td><td class="num">6.0</td><td class="num">25</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Table 8 <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">App. E</a></span>. Cents and seconds per question.</p>
+  <ul>
+    <li><b>Online:</b> 5.7–13.3 cents a question against agentic search's 1.3–6.3, because the sub-forest carries summaries and keywords. With titles only (EntDocs) it cost the same as agentic search, and it was faster than agentic search everywhere.</li>
+    <li><b>Offline:</b> summaries cost $17–20 for WixQA and QASPER. Inducing tables of contents for 364 long filings cost $773. Graph methods would cost an estimated $106K–131K to build on EntDocs, which is why they weren't run there <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">Table 9</a></span>.</li>
+  </ul>
+</section>
+
+<section class="ch" id="c9" data-toc="9 · Limits and critique">
+  <div class="chap">9 · Takeaways and caveats</div>
+  <span class="pill bad">Where it falls short</span>
+  <h2>What to keep in mind</h2>
+  <ul>
+    <li><b>It needs structure.</b> Flat text, chat logs, tickets or spreadsheets have no tree to navigate. Without a good table of contents, you pay an LLM to induce one.</li>
+    <li><b>Closed models only.</b> Answers came from Haiku 4.5, GPT-5-mini and GPT-5.6-Luna. Open models were used only to build summaries and trees, so how an open agent would do is untested.</li>
+    <li><b>An LLM judge.</b> Accuracy was judged by Gemini 2.5 Flash, and EntQABench's 317 questions were generated synthetically, from the authors' own company's documentation.</li>
+    <li><b>Cost per question</b> was 2–5× agentic search's when nodes carried summaries (6.4 vs 1.3 cents on WixQA).</li>
+    <li><b>A preprint.</b> Not yet peer reviewed, and the paper doesn't report variation across runs.</li>
+  </ul>
+  <p class="small">These points are our reading of the paper's setup (§5.1, App. D–E), not limitations the authors list.</p>
+</section>
+
+<section class="ch" id="c10" data-toc="10 · Where it fits">
+  <div class="chap">10 · What it changes</div>
+  <span class="pill ok">Structure as a navigation tool, at corpus scale</span>
+  <h2>A middle path between agentic RAG and PageIndex</h2>
+  <div class="tablewrap"><table class="t">
+    <thead><tr><th>If your corpus is…</th><th>Reach for</th></tr></thead>
+    <tbody>
+      <tr><td>One long, well-structured document (a contract, a 10-K)</td><td>PageIndex-style tree navigation, or put it in the prompt</td></tr>
+      <tr><td>Many short, flat texts (tickets, emails, chats)</td><td>Hybrid retrieval and re-ranking, with an agent loop only if needed</td></tr>
+      <tr><td><b>Many structured documents that look alike</b> (versioned docs, manuals, filings, papers)</td><td><b>RIT-RAG-style:</b> retrieve broadly, show the sub-tree, let the agent choose</td></tr>
+    </tbody>
+  </table></div>
+  <p>The practical takeaway, even without the full system: <b>store each chunk's section path as metadata, and show it to the model.</b> That alone answers "which version is this?". Related lessons: <a href="../../ai-engineering/agentic-rag/">Agentic RAG, and When Not to Index</a>, <a href="../../ai-engineering/advanced-rag/">Advanced RAG</a> and <a href="../../ai-engineering/parsing-and-chunking/">Parsing and Chunking</a>.</p>
+</section>
+
+<section class="ch" id="c11" data-toc="11 · Key terms">
+  <div class="chap">11 · Key terms</div>
+  <h2>Words to know</h2>
+  <dl class="terms">
+    <dt>Node</dt><dd>One unit of a document's tree: a chapter, section, subsection or webpage. It owns the text not under any child.</dd>
+    <dt>Ancestors</dt><dd>Every node on the path from a node up to its document's root.</dd>
+    <dt>Sub-forest</dt><dd>The retrieved sections plus their ancestors, one small tree per document they come from.</dd>
+    <dt>Early commitment</dt><dd>Choosing one document before seeing its content, with no way back if it's wrong.</dd>
+    <dt>Useful vs plausible evidence</dt><dd>Text that answers the question, versus text that only shares its words or topic.</dd>
+    <dt>Induced table of contents</dt><dd>Section structure an LLM extracts from a document that lacks a good one.</dd>
+    <dt>GetToC / Read</dt><dd>RIT-RAG's two tools: search and return the sub-forest, then read chosen nodes in full.</dd>
+  </dl>
+</section>
+
+<section class="ch" id="c12" data-toc="12 · Verdict">
+  <div class="chap">12 · Verdict</div>
+  <h2>Read it if you build RAG over documentation</h2>
+  <p><b>Read</b> §1 and §4: short, and they hold the whole idea. <b>Read</b> Table 4 for the precision and recall story, and Table 8 for cost. <b>Skim</b> the baselines and appendix. The idea is simple to copy in part: keep section paths on chunks, and let the agent see structure before reading text.</p>
+</section>
+
+<section class="ch" id="iv" data-toc="13 · Say it in an interview">
+  <div class="chap">13 · Say it in an interview</div>
+  <h2>How to explain it</h2>
+  <h3>The 30-second answer</h3>
+  <p class="say30">"Agentic RAG finds a lot but sees isolated chunks, so it can't tell the answer from lookalikes. Tree methods like PageIndex navigate a table of contents, but must pick one document first. RIT-RAG retrieves chunks from the whole corpus, maps them to their sections, adds each section's ancestors, and shows the agent only that sub-tree of titles and summaries. The agent reads the sections it picks or searches again. With the same retriever it beat agentic search by 2 to 12 points and PageIndex by 2 to 24, and it read fewer irrelevant passages without missing more evidence."</p>
+  <h3>Likely follow-ups</h3>
+  <details class="qa"><summary>Why max and not the average chunk score?</summary><p>A long section has many chunks, most unrelated to the question. One strong chunk is enough reason to show the section; averaging would bury it.</p></details>
+  <details class="qa"><summary>Why not show the whole tree?</summary><p>A corpus's tree doesn't fit in context: EntDocs has 2.9M nodes. Retrieval cuts it down to the few branches that matter.</p></details>
+  <details class="qa"><summary>What if documents have no table of contents?</summary><p>Induce one with an LLM, as the paper did for SEC filings. RIT-RAG's accuracy barely changed when a different LLM built the trees, but it costs money upfront: $773 for 364 filings.</p></details>
+  <details class="qa"><summary>Is it more expensive than agentic RAG?</summary><p>Per question, 2–5× more when nodes carry summaries, because the sub-forest text is longer, but it was faster on every benchmark. With titles only, the cost was about the same.</p></details>
+  <h3>What not to say</h3>
+  <ul>
+    <li>"It's vectorless." It relies on an ordinary hybrid retriever to decide where to look.</li>
+    <li>"The agent explores neighbouring sections." It sees only the retrieved sections and their ancestors; to reach others, it searches again.</li>
+    <li>"It beats PageIndex everywhere on precision." PageIndex was more precise on WixQA and QASPER; RIT-RAG wins on balance.</li>
+  </ul>
+</section>
+
+<section class="ch" id="src" data-toc="Sources">
+  <div class="chap">Sources</div>
+  <h2>Everything on this page comes from these</h2>
+  <ol class="srcs">
+    <li>Pulivarthi et al. (2026). RIT-RAG: Navigating Document Corpora with Retrieval-Induced Trees. <a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">arXiv 2610.11370</a> (v2, main text and appendix read)</li>
+    <li>Vectify AI (2025). PageIndex. <a href="https://github.com/VectifyAI/PageIndex" target="_blank" rel="noopener">github.com/VectifyAI/PageIndex</a></li>
+    <li>Lewis et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. <a href="https://arxiv.org/abs/2005.11401" target="_blank" rel="noopener">arXiv 2005.11401</a></li>
+    <li>Sarthi et al. (2024). RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval. <a href="https://arxiv.org/abs/2401.18059" target="_blank" rel="noopener">arXiv 2401.18059</a></li>
+    <li>Edge et al. (2024). From Local to Global: A Graph RAG Approach. <a href="https://arxiv.org/abs/2404.16130" target="_blank" rel="noopener">arXiv 2404.16130</a></li>
+    <li>Saad-Falcon et al. (2024). PDFTriage: Question Answering over Long, Structured Documents. <a href="https://arxiv.org/abs/2309.08872" target="_blank" rel="noopener">arXiv 2309.08872</a></li>
+    <li>Dasigi et al. (2021). QASPER: A Dataset of Information-Seeking Questions and Answers Anchored in Research Papers. <a href="https://arxiv.org/abs/2105.03011" target="_blank" rel="noopener">arXiv 2105.03011</a></li>
+    <li>Islam et al. (2023). FinanceBench. <a href="https://arxiv.org/abs/2311.11944" target="_blank" rel="noopener">arXiv 2311.11944</a></li>
+  </ol>
+  <p class="small">The lab uses invented scores to show the mechanism; every other number is from the paper. @datawithsuman</p>
+</section>
+
+</div>
+<div class="tip" id="tip" role="tooltip"></div>
+<script>
+// ---------- page content generated before the engine runs ----------
+(() => {
+  const bar = (label, v, color, shown) => `<div class="bar"><span>${label}</span><div class="track"><div class="fill" style="--v:${v};background:${color}"></div></div><span class="v mono">${shown || ('+' + v)}</span></div>`;
+  // §5.2: RIT-RAG minus Agentic Search, same retriever, LLM and budget
+  document.getElementById('gainBars').innerHTML = [['WixQA · Haiku', 10.5], ['WixQA · GPT-5-mini', 5.0], ['WixQA · Luna', 4.5], ['QASPER · Haiku', 2.4], ['QASPER · GPT-5-mini', 2.9], ['QASPER · Luna', 3.5]].map(([l, v]) => bar(l, v, 'var(--a)')).join('');
+})();
+</script>
+<script>
+// ---------- deep-explainer engine (keep unchanged; content lives in the HTML) ----------
+(() => {
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  // reading progress + side contents
+  const prog = document.getElementById('prog'), toc = document.querySelector('nav.toc'), chs = $$('section.ch[data-toc]');
+  toc.innerHTML = chs.map(c => `<a href="#${c.id}">${c.dataset.toc}</a>`).join('');
+  const onScroll = () => {
+    const h = document.documentElement; prog.style.width = (100 * h.scrollTop / (h.scrollHeight - h.clientHeight)) + '%';
+    let cur = chs[0]; for (const c of chs) if (c.getBoundingClientRect().top < 140) cur = c;
+    $$('a', toc).forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + cur?.id));
+  };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // generic stepper used by scenes and readers
+  function stepper(root, n, render) {
+    root.classList.add('js');
+    const ctl = document.createElement('div'); ctl.className = 'ctl';
+    ctl.innerHTML = `<button data-a="prev">← Back</button><button data-a="next">Next →</button><button data-a="play">▶ Play</button><span class="count"></span><span class="dots">${Array.from({ length: n }, (_, i) => `<button aria-label="step ${i + 1}"></button>`).join('')}</span>`;
+    root.appendChild(ctl);
+    let i = 0, timer = null;
+    const go = (k) => { i = Math.max(0, Math.min(n - 1, k)); render(i);
+      ctl.querySelector('[data-a=prev]').disabled = i === 0; ctl.querySelector('[data-a=next]').disabled = i === n - 1;
+      ctl.querySelector('.count').textContent = `${i + 1} / ${n}`; $$('.dots button', ctl).forEach((d, k) => d.classList.toggle('on', k === i)); };
+    const stop = () => { clearInterval(timer); timer = null; ctl.querySelector('[data-a=play]').textContent = '▶ Play'; };
+    ctl.addEventListener('click', (e) => { const a = e.target.dataset.a;
+      if (a === 'prev') { stop(); go(i - 1); } if (a === 'next') { stop(); go(i + 1); }
+      if (a === 'play') { if (timer) stop(); else { if (i === n - 1) go(0); timer = setInterval(() => (i < n - 1 ? go(i + 1) : stop()), 4200); e.target.textContent = '❚❚ Pause'; } }
+      const d = $$('.dots button', ctl).indexOf(e.target); if (d >= 0) { stop(); go(d); } });
+    root.tabIndex = 0; root.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') go(i + 1); if (e.key === 'ArrowLeft') go(i - 1); });
+    go(0); return go;
+  }
+
+  // scenes
+  $$('[data-scene]').forEach(sc => {
+    const lines = $$('.say li', sc), n = Math.max(1, lines.length);
+    stepper(sc, n, (i) => { const s = i + 1;
+      $$('[data-show]', sc).forEach(el => el.classList.toggle('off', s < +el.dataset.show));
+      $$('[data-hide]', sc).forEach(el => el.classList.toggle('off', s >= +el.dataset.hide));
+      $$('[data-hl]', sc).forEach(el => el.classList.toggle('glow', el.dataset.hl.split(' ').map(Number).includes(s)));
+      lines.forEach((l, k) => l.classList.toggle('on', k === i)); });
+  });
+
+  // equation readers (need MathJax; the page still reads without it)
+  const tip = document.getElementById('tip');
+  function initReaders() {
+    try { document.head.appendChild(MathJax.svgStylesheet()); } catch (e) { console.error(e); } // hides MathJax's assistive MathML copy
+    $$('[data-tex]').forEach(el => { try { el.prepend(MathJax.tex2svg(el.dataset.tex, { display: true })); } catch (e) { console.error(e); } });
+    $$('.reader').forEach(rd => {
+      const steps = JSON.parse(rd.dataset.reader), eq = rd.querySelector('.eq'), say = rd.querySelector('.say');
+      say.innerHTML = steps.map(s => `<li><b style="color:var(--${s.c || 'a'})">${s.label}.</b> ${s.say}</li>`).join('');
+      const brace = document.createElement('div'); brace.className = 'brace'; brace.innerHTML = '<span></span>'; eq.appendChild(brace);
+      const lines = $$('li', say);
+      // hover tooltips on every term
+      steps.forEach(s => $$('.t-' + s.t, eq).forEach(t => {
+        t.addEventListener('mousemove', (e) => { tip.innerHTML = `<b>${s.label}</b><br>${s.say}`; tip.style.opacity = 1; tip.style.left = Math.min(innerWidth - 300, e.clientX + 14) + 'px'; tip.style.top = (e.clientY + 16) + 'px'; });
+        t.addEventListener('mouseleave', () => (tip.style.opacity = 0));
+      }));
+      rd.setAttribute('data-scene', ''); // reuse scene styling for the narration list
+      stepper(rd, steps.length, (i) => {
+        const s = steps[i]; eq.classList.add('reading'); eq.style.setProperty('--tc', `var(--${s.c || 'a'})`);
+        $$('.term', eq).forEach(t => t.classList.toggle('on', t.classList.contains('t-' + s.t)));
+        const on = $$('.t-' + s.t, eq); lines.forEach((l, k) => l.classList.toggle('on', k === i));
+        if (!on.length) { brace.style.opacity = 0; return; }
+        const box = eq.getBoundingClientRect(), r = on.map(x => x.getBoundingClientRect());
+        const l = Math.min(...r.map(x => x.left)) - box.left, rr = Math.max(...r.map(x => x.right)) - box.left, b = Math.max(...r.map(x => x.bottom)) - box.top;
+        Object.assign(brace.style, { left: l + 'px', width: (rr - l) + 'px', top: (b + 6) + 'px', opacity: 1 });
+        brace.querySelector('span').textContent = s.label;
+      });
+    });
+  }
+  const waitMJ = () => window.MathJax?.startup?.promise ? MathJax.startup.promise.then(initReaders) : console.error('MathJax failed to load');
+  if (document.readyState === 'complete') waitMJ(); else addEventListener('load', waitMJ);
+
+  // bars: width from --v / data-max
+  $$('.bars').forEach(b => { const m = +b.dataset.max || 100; $$('.fill', b).forEach(f => (f.style.width = (100 * parseFloat(getComputedStyle(f).getPropertyValue('--v')) / m) + '%')); });
+
+  // figure walkthroughs: <figure class="fig" data-walk> + .step buttons with data-rect="[x,y,w,h]" (fractions)
+  $$('figure.fig[data-walk]').forEach(fg => { const hl = fg.querySelector('.hl'), st = $$('.step', fg), pn = $$('.step-panel', fg);
+    const go = (k) => { const r = JSON.parse(st[k].dataset.rect); hl.hidden = false; Object.assign(hl.style, { left: r[0] * 100 + '%', top: r[1] * 100 + '%', width: r[2] * 100 + '%', height: r[3] * 100 + '%' });
+      st.forEach((b, j) => b.classList.toggle('on', j === k)); pn.forEach((p, j) => (p.hidden = j !== k)); };
+    st.forEach((b, k) => b.addEventListener('click', () => go(k))); if (st.length) go(0); });
+})();
+
+</script>
+<script>
+// ---------- page widgets ----------
+(() => {
+  const $ = (s, r = document) => r.querySelector(s);
+  // sub-forest lab (illustrative scores). Each chunk: [document, chapter, section, score]
+  const CHUNKS = [
+    ['v1 Admin Guide', '2. Configure', '2.1 Server setup', 0.83], ['v2 Admin Guide', '2. Configure', '2.1 Server setup', 0.81],
+    ['v2 Admin Guide', '2. Configure', '2.1 Server setup', 0.77], ['v1 Admin Guide', '2. Configure', '2.1 Server setup', 0.70],
+    ['v2 Admin Guide', '2. Configure', '2.2 TLS', 0.66], ['v1 Admin Guide', '4. Troubleshooting', '4.3 Port conflicts', 0.64],
+    ['Cloud Guide', '3. Networking', '3.2 Ports', 0.58], ['v2 Admin Guide', '1. Install', '1.1 Requirements', 0.52],
+    ['v1 Admin Guide', '2. Configure', '2.3 Logging', 0.47], ['v2 Admin Guide', '4. Troubleshooting', '4.3 Port conflicts', 0.45]];
+  const GOLD = 'v2 Admin Guide|2. Configure|2.1 Server setup';
+  // Equation 1: a section's score is its best chunk's score
+  const best = new Map();
+  CHUNKS.forEach(([d, c, s, x]) => { const k = [d, c, s].join('|'); best.set(k, Math.max(best.get(k) || 0, x)); });
+  const ranked = [...best.entries()].sort((a, b) => b[1] - a[1]);
+  const sn = $('#sn'), sa = $('#sa'), esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  const draw = () => {
+    const n = +sn.value, kept = ranked.slice(0, n); sn.nextElementSibling.textContent = n;
+    const gold = kept.some(([k]) => k === GOLD), docs = new Set(kept.map(([k]) => k.split('|')[0]));
+    let html = '', nodes = 0;
+    if (sa.checked) {
+      // group by document, then chapter, ordered by each document's best section
+      const order = [...docs];
+      order.forEach(d => {
+        nodes++; html += `<span style="color:var(--st);font-weight:600">${esc(d)}</span>\n`;
+        const chs = [...new Set(kept.filter(([k]) => k.startsWith(d + '|')).map(([k]) => k.split('|')[1]))];
+        chs.forEach(c => {
+          nodes++; html += `  <span style="color:var(--st)">└ ${esc(c)}</span>\n`;
+          kept.filter(([k]) => k.startsWith(d + '|' + c + '|')).forEach(([k, x]) => {
+            nodes++; const g = k === GOLD;
+            html += `      <span style="color:${g ? 'var(--ok)' : 'var(--a)'};font-weight:${g ? 700 : 500}">└ ${esc(k.split('|')[2])}</span> <span style="color:var(--faint)">${x.toFixed(2)}</span>\n`;
+          });
+        });
+      });
+    } else {
+      const counts = {}; kept.forEach(([k]) => { const t = k.split('|')[2]; counts[t] = (counts[t] || 0) + 1; });
+      kept.forEach(([k, x]) => { nodes++; const t = k.split('|')[2], dup = counts[t] > 1;
+        html += `<span style="color:${dup ? 'var(--bad)' : 'var(--a)'}">${esc(t)}</span> <span style="color:var(--faint)">${x.toFixed(2)}</span>${dup ? ' <span style="color:var(--bad)">← which version?</span>' : ''}\n`; });
+    }
+    $('#sTree').innerHTML = html.trimEnd();
+    $('#sN').textContent = nodes; $('#sD').textContent = docs.size;
+    const g = $('#sG'); g.textContent = gold ? 'yes' : 'no, cut'; g.style.color = gold ? 'var(--ok)' : 'var(--bad)';
+  };
+  [sn, sa].forEach(e => e.addEventListener('input', draw)); draw();
+})();
+</script>
+</body>
+</html>

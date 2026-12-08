@@ -373,6 +373,7 @@ Every lesson is also available as Markdown under https://aimlrounds.com/api/v1/l
 - [LoRA](https://aimlrounds.com/api/v1/lessons/papers/lora.md): How do you fine-tune a 175B model by training only a few million numbers?
 - [Harness Engineering](https://aimlrounds.com/api/v1/lessons/papers/harness-engineering.md): What is actually inside a coding agent?
 - [Context Language Models](https://aimlrounds.com/api/v1/lessons/papers/context-language-models.md): What if an AI agent could edit its own memory?
+- [RIT-RAG](https://aimlrounds.com/api/v1/lessons/papers/rit-rag.md): How can an agent use document structure across millions of pages?
 - [Understanding AI from the Inside](https://aimlrounds.com/api/v1/lessons/papers/mech-interp-survey.md): Does looking inside a model actually make it safer?
 
 ## Practice

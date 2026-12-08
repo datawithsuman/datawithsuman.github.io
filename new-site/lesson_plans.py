@@ -196,7 +196,39 @@ LORA_PICTURE = """<svg viewBox="0 0 480 190" role="img" aria-label="A large froz
   <text x="310" y="60" font-size="12" fill="var(--muted)">rank r, often 1–16</text>
 </svg>"""
 
+RIT_PICTURE = """<svg viewBox="0 0 480 200" role="img" aria-label="Retrieved chunks act as pins in two document trees. Only the pinned sections and their ancestors are shown, and the agent reads one of them.">
+  <g font-size="14" fill="var(--ink)" font-weight="600"><text x="10" y="18">1. Retrieve chunks</text><text x="250" y="18">2. Show the sub-tree, agent reads</text></g>
+  <g stroke="var(--muted)" stroke-width="1.4" fill="none"><path d="M60 58 L30 98 M60 58 L95 98 M95 120 L95 150"/><path d="M180 58 L150 98 M180 58 L210 98 M210 120 L210 150"/></g>
+  <g fill="var(--tint)" stroke="var(--muted)" stroke-width="1.3"><rect x="30" y="38" width="60" height="20" rx="5"/><rect x="10" y="98" width="40" height="22" rx="5"/><rect x="75" y="98" width="40" height="22" rx="5"/><rect x="75" y="150" width="40" height="22" rx="5"/><rect x="150" y="38" width="60" height="20" rx="5"/><rect x="130" y="98" width="40" height="22" rx="5"/><rect x="190" y="98" width="40" height="22" rx="5"/><rect x="190" y="150" width="40" height="22" rx="5"/></g>
+  <g fill="var(--c)"><circle cx="88" cy="182" r="4"/><circle cx="100" cy="182" r="4"/><circle cx="208" cy="182" r="4"/><circle cx="30" cy="130" r="4"/></g>
+  <g stroke="var(--c)" stroke-width="1.4" fill="none"><path d="M300 58 L300 98 M300 120 L300 150"/><path d="M410 58 L410 98 M410 120 L410 150"/></g>
+  <g fill="var(--tint)" stroke="var(--c)" stroke-width="1.5"><rect x="265" y="38" width="70" height="20" rx="5"/><rect x="280" y="98" width="40" height="22" rx="5"/><rect x="375" y="38" width="70" height="20" rx="5"/><rect x="390" y="98" width="40" height="22" rx="5"/><rect x="390" y="150" width="40" height="22" rx="5"/></g>
+  <rect x="280" y="150" width="40" height="22" rx="5" fill="var(--tint)" stroke="var(--ink)" stroke-width="2.4"/>
+  <g font-size="11" fill="var(--muted)" text-anchor="middle"><text x="300" y="52">v2 guide</text><text x="410" y="52">v1 guide</text></g>
+  <text x="300" y="192" font-size="12" text-anchor="middle" fill="var(--ink)" font-weight="600">read</text>
+</svg>"""
+
 PAPER_PLANS = {
+    "papers/rit-rag": {
+        "analogy": "Think of a huge library with a search kiosk. The kiosk drops pins on the shelves where matching pages sit, but a pinned page on its own doesn't say which edition of a book it's from. So instead of handing you the loose pages, a librarian shows you each pinned page's spot in its book's table of contents, edition and chapter included. You pick the right one and read that section.",
+        "picture": RIT_PICTURE,
+        "caption": "Retrieved chunks pick the sections. Only those sections and their ancestors are shown, and the agent decides what to read.",
+        "problem": ["example", "c1"],
+        "play": {"lab": "subLab", "chapter": "c5",
+                 "try": "<b>Try it.</b> Change how many sections are kept, then switch the ancestors off, and watch what the agent would see.",
+                 "why": "<b>Notice:</b> keep only one section and the right one is cut, because a v1 lookalike scores higher. Turn ancestors off and the two \"Server setup\" sections look identical. Ancestors are what tell them apart."},
+        "how": ["c2", "c3", "c4", "c5"],
+        "found": ["c6", "c7", "c8"],
+        "limits": ["c9"],
+        "changed_chapters": ["c10"],
+        "verdict": ["c12"],
+        "reference": ["c11", "src"],
+        "hidden": ["iv"],
+        "changed_html": """<p>The paper came out in October 2026, so it's too early to say what it changed. Its lasting idea is that a corpus's own structure, its tables of contents and sitemaps, can be a navigation tool at any scale, once retrieval picks the few branches worth showing.</p>
+<p><b>What to remember.</b> Retrieve broadly, score each section by its best chunk, show the agent those sections plus their ancestors, and let it choose what to read or search again. It wins most where many structured documents look alike.</p>""",
+        "strip": [r'<h3>Try it: build the sub-forest</h3>\s*'],
+        "edits": [],
+    },
     "papers/lora": {
         "analogy": "Think of a huge printed encyclopedia that needs a few corrections for each customer. Reprinting the whole book for every customer is absurd. Instead you keep one copy and give each customer a thin booklet of corrections that you apply on top. LoRA's A and B matrices are that booklet.",
         "picture": LORA_PICTURE,

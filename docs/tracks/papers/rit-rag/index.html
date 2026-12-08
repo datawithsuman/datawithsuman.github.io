@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RIT-RAG · Papers Explained · AIML Rounds</title>
+<meta name="description" content="How can an agent use document structure across millions of pages?">
+<link rel="canonical" href="https://aimlrounds.com/tracks/papers/rit-rag/">
+<meta property="og:url" content="https://aimlrounds.com/tracks/papers/rit-rag/">
+<meta property="og:site_name" content="AIML Rounds">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RIT-RAG · Papers Explained · AIML Rounds">
+<meta property="og:description" content="How can an agent use document structure across millions of pages?">
+<meta property="og:image" content="https://aimlrounds.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add('has-js')</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AIML Rounds: what's new" href="../../../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../../../assets/site.css?v=83194d75">
+<link rel="stylesheet" href="../../../assets/lx-53874e35.css">
+<script>window.MathJax={tex:{packages:{'[+]':['html']}},svg:{fontCache:'local'},startup:{typeset:false}};</script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg-full.js"></script>
+<!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
+</head>
+<body class="t-papers" data-root="../../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="page-wide head-inner">
+<a class="brand" href="../../../"><svg class="logo" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#11141B"/><circle cx="8" cy="14" r="2.4" fill="#fff"/><circle cx="14" cy="14" r="2.4" fill="#fff"/><circle cx="20" cy="14" r="2.4" fill="#fff"/></svg><span>AIML Rounds</span></a>
+<nav class="tabs" aria-label="Tracks"><a class="t-fundamentals" href="../../../tracks/fundamentals/">Fundamentals</a><a class="t-ai-engineering" href="../../../tracks/ai-engineering/">AI Engineering</a><a class="t-system-design" href="../../../tracks/system-design/">System Design</a><a class="t-papers active" href="../../../tracks/papers/" aria-current="true">Papers Explained</a></nav>
+<a class="head-link" href="../../../roadmap/">Roadmap</a><a class="head-link" href="../../../mock/">Mocks</a><a class="head-link" href="../../../sql/">SQL</a><a class="head-link" href="../../../jobs/">Jobs</a>
+<button type="button" class="search-btn" id="searchOpen" aria-haspopup="dialog"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="m11 11 3.5 3.5"/></svg><span class="search-label">Search lessons</span><kbd>Ctrl K</kbd></button>
+</div></header>
+<main id="main" class="page-wide lesson-grid" data-lesson="papers/rit-rag">
+<aside class="contents" id="sideLeft" aria-label="Papers Explained contents">
+  <button type="button" class="side-handle" data-side="left" aria-controls="sideLeft" aria-expanded="true" aria-label="Collapse contents" title="Collapse contents" hidden></button>
+  <div class="side-resizer" data-side="left" role="separator" aria-orientation="vertical" aria-label="Drag to resize contents" tabindex="0" hidden></div>
+  <details class="contents-box" open><summary>Papers Explained contents</summary><details class="mod"><summary>Foundational</summary><ol><li><a href="../../../tracks/papers/attention-is-all-you-need/"><span class="dot" data-key="papers/attention-is-all-you-need" role="img" aria-label="Not started"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 6.2 5.1 8.3 9 4" fill="none" stroke="#fff" stroke-width="1.7"/></svg></span><span>Attention Is All You Need</span></a></li><li><a href="../../../tracks/papers/scaling-laws-and-chinchilla/"><span class="dot" data-key="papers/scaling-laws-and-chinchilla" role="img" aria-label="Not started"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 6.2 5.1 8.3 9 4" fill="none" stroke="#fff" stroke-width="1.7"/></svg></span><span>Scaling Laws and Chinchilla</span></a></li><li><a href="../../../tracks/papers/instructgpt/"><span class="dot" data-key="papers/instructgpt" role="img" aria-label="Not started"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 6.2 5.1 8.3 9 4" fill="none" stroke="#fff" stroke-width="1.7"/></svg></span><span>InstructGPT</span></a></li><li><a href="../../../tracks/papers/deepseek-r1/"><span class="dot" data-key="papers/deepseek-r1" role="img" aria-label="Not started"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 6.2 5.1 8.3 9 4" fill="none" stroke="#fff" stroke-width="1.7"/></svg></span><span>DeepSeek-R1</span></a></li><li><a href="../../../tracks/papers/lora/"><span class="dot" data-key="papers/lora" role="img" aria-label="Not started"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 6.2 5.1 8.3 9 4" fill="none" stroke="#fff" stroke-width="1.7"/></svg></span><span>LoRA</span></a></li></ol></details><details class="mod"><summary>Agents and tool use</summary><ol><li><a href="../../../tracks/papers/harness-engineering/"><span class="dot" data-key="papers/harness-engineering" role="img" aria-label="Not started"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 6.2 5.1 8.3 9 4" fill="none" stroke="#fff" stroke-width="1.7"/></svg></span><span>Harness Engineering</span></a></li></ol></details><details class="mod" open><summary>Context engineering and RAG</summary><ol><li><a href="../../../tracks/papers/context-language-models/"><span class="dot" data-key="papers/context-language-models" role="img" aria-label="Not started"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 6.2 5.1 8.3 9 4" fill="none" stroke="#fff" stroke-width="1.7"/></svg></span><span>Context Language Models</span></a></li><li><a class="current" aria-current="page" href="../../../tracks/papers/rit-rag/"><span class="dot" data-key="papers/rit-rag" role="img" aria-label="Not started"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 6.2 5.1 8.3 9 4" fill="none" stroke="#fff" stroke-width="1.7"/></svg></span><span>RIT-RAG</span></a></li></ol></details><details class="mod"><summary>AI interpretability</summary><ol><li><a href="../../../tracks/papers/mech-interp-survey/"><span class="dot" data-key="papers/mech-interp-survey" role="img" aria-label="Not started"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 6.2 5.1 8.3 9 4" fill="none" stroke="#fff" stroke-width="1.7"/></svg></span><span>Understanding AI from the Inside</span></a></li></ol></details></details>
+</aside>
+<article class="lesson">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a><span aria-hidden="true">/</span><a href="../../../tracks/papers/">Papers Explained</a><span aria-hidden="true">/</span><a href="../../../tracks/papers/#module-3">Context engineering and RAG</a><span aria-hidden="true">/</span><b aria-current="page">RIT-RAG</b></nav>
+  <div class="lesson-meta"><span class="chip type-paper">Paper</span><span class="mins">20 min</span><span class="before">Before this:</span><a class="chip chip-link t-ai-engineering" href="../../../tracks/ai-engineering/agentic-rag/">Agentic RAG, and When Not to Index</a></div>
+  <h1 class="h1-lesson">RIT-RAG</h1>
+  <p class="lead">How can an agent use document structure across millions of pages?</p>
+  <div class="lesson-tabs" role="tablist" aria-label="Lesson sections"><button type="button" role="tab" id="tab-gist" aria-controls="panel-gist" data-tab="gist" aria-selected="true">Gist</button><button type="button" role="tab" id="tab-method" aria-controls="panel-method" data-tab="method" aria-selected="false">Method</button><button type="button" role="tab" id="tab-results" aria-controls="panel-results" data-tab="results" aria-selected="false">Results</button><button type="button" role="tab" id="tab-why" aria-controls="panel-why" data-tab="why" aria-selected="false">Why it matters</button></div><div class="lx"><div class="tab-panel" id="panel-gist" role="tabpanel" aria-labelledby="tab-gist" tabindex="-1"><section class="panel block paper-card" id="paper"><h2 class="eyebrow">The paper</h2><p class="paper-meta">Pulivarthi, Biswal, Bhushan, Nandwani, Joshi, Raghu · IBM, IIT Kharagpur · preprint, Oct 2026 · arXiv <a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">2610.11370</a> · 8 sources, checked 8 Dec 2026</p><div class="paper-tldr">Agentic RAG searches widely but hands the model <b>isolated chunks</b>, so it can't tell the real answer from text that only looks similar. Tree methods like PageIndex read a document's <b>table of contents</b>, but a whole corpus's tree won't fit in context, so they must <b>pick one document first</b> and can't recover from a wrong pick. RIT-RAG does both: retrieve chunks from the whole corpus, take the sections they fall in plus those sections' <b>ancestors</b>, and show the agent only that small <b>sub-tree</b> of titles and summaries. The agent then opens the sections it wants, or searches again. With the same retriever, model and tool budget, it beat agentic search by <b>2.4–12 points</b> and PageIndex by <b>2.0–24 points</b> across four benchmarks, and on 2.84M pages of product docs it beat the strongest baseline by <b>6.6–11.4 points</b>.</div><div class="legend"><span><i style="background:var(--a)"></i>RIT-RAG</span><span><i style="background:var(--b)"></i>baselines</span><span><i style="background:var(--st)"></i>document structure</span><span><i style="background:var(--ok)"></i>a win</span><span><i style="background:var(--bad)"></i>a cost or failure</span><span><i style="background:var(--info)"></i>retrieved chunks and numbers</span></div></section><div class="sec" id="problem-sec"><h2 class="sec-title">The problem</h2><section class="ch" id="example" data-toc="0 · The running example">
+  <h3>Two guides, two sections with the same name</h3>
+  <div class="card task"><span class="mono small">illustrative, based on the paper's own example</span><p class="taskq">A user asks: <b>"How do I set the server port in version 2?"</b> The documentation has a <b>v1 Admin Guide</b> and a <b>v2 Admin Guide</b>. Both have a section called <b>"2.1 Server setup"</b>, and the text inside them is nearly the same.</p><p class="small">A chunk retriever returns both sections' chunks with similar scores. Read on their own, the chunks don't say which version they belong to. Only their place in the document tree does. The paper uses exactly this case: two sections titled "Configuring the server" from two product versions, which "only their ancestors distinguish" <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§4</a></span>.</p></div>
+</section><section class="ch" id="c1" data-toc="1 · The problem">
+  <span class="pill bad">High recall or high precision, not both</span>
+  <h3>Chunk search loses structure, tree search commits too early</h3>
+  <div class="grid2">
+    <div class="card bad"><h4>Agentic RAG: lots found, little understood</h4><p>The agent searches again and again, so the right evidence is usually <i>somewhere</i> in what it reads. But it sees chunks with no sections around them, and must read every chunk it retrieves. It struggles to tell <b>useful evidence</b> from <b>plausible evidence</b>, and its context fills up <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§1</a></span>.</p></div>
+    <div class="card bad"><h4>PageIndex: precise, if it picked the right document</h4><p>The agent reasons over one document's table of contents and reads only what it chooses. But a corpus-wide tree won't fit in context, so a retriever <b>selects one document first</b>. If that's the v1 guide, the agent never sees v2. The paper calls this the <b>early-commitment problem</b> <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§1, §3</a></span>.</p></div>
+  </div>
+  <p>Measured on the passages each method reads, with Haiku as the model: agentic search had <b>15–17% precision</b> with 71–86% recall, while PageIndex had <b>46–55% precision</b> but only 50–57% recall <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">Table 4</a></span>.</p>
+</section></div><section class="panel block idea" id="idea"><h2 class="eyebrow">The idea</h2><p class="idea-analogy">Think of a huge library with a search kiosk. The kiosk drops pins on the shelves where matching pages sit, but a pinned page on its own doesn&#x27;t say which edition of a book it&#x27;s from. So instead of handing you the loose pages, a librarian shows you each pinned page&#x27;s spot in its book&#x27;s table of contents, edition and chapter included. You pick the right one and read that section.</p><figure class="picture"><svg viewBox="0 0 480 200" role="img" aria-label="Retrieved chunks act as pins in two document trees. Only the pinned sections and their ancestors are shown, and the agent reads one of them.">
+  <g font-size="14" fill="var(--ink)" font-weight="600"><text x="10" y="18">1. Retrieve chunks</text><text x="250" y="18">2. Show the sub-tree, agent reads</text></g>
+  <g stroke="var(--muted)" stroke-width="1.4" fill="none"><path d="M60 58 L30 98 M60 58 L95 98 M95 120 L95 150"/><path d="M180 58 L150 98 M180 58 L210 98 M210 120 L210 150"/></g>
+  <g fill="var(--tint)" stroke="var(--muted)" stroke-width="1.3"><rect x="30" y="38" width="60" height="20" rx="5"/><rect x="10" y="98" width="40" height="22" rx="5"/><rect x="75" y="98" width="40" height="22" rx="5"/><rect x="75" y="150" width="40" height="22" rx="5"/><rect x="150" y="38" width="60" height="20" rx="5"/><rect x="130" y="98" width="40" height="22" rx="5"/><rect x="190" y="98" width="40" height="22" rx="5"/><rect x="190" y="150" width="40" height="22" rx="5"/></g>
+  <g fill="var(--c)"><circle cx="88" cy="182" r="4"/><circle cx="100" cy="182" r="4"/><circle cx="208" cy="182" r="4"/><circle cx="30" cy="130" r="4"/></g>
+  <g stroke="var(--c)" stroke-width="1.4" fill="none"><path d="M300 58 L300 98 M300 120 L300 150"/><path d="M410 58 L410 98 M410 120 L410 150"/></g>
+  <g fill="var(--tint)" stroke="var(--c)" stroke-width="1.5"><rect x="265" y="38" width="70" height="20" rx="5"/><rect x="280" y="98" width="40" height="22" rx="5"/><rect x="375" y="38" width="70" height="20" rx="5"/><rect x="390" y="98" width="40" height="22" rx="5"/><rect x="390" y="150" width="40" height="22" rx="5"/></g>
+  <rect x="280" y="150" width="40" height="22" rx="5" fill="var(--tint)" stroke="var(--ink)" stroke-width="2.4"/>
+  <g font-size="11" fill="var(--muted)" text-anchor="middle"><text x="300" y="52">v2 guide</text><text x="410" y="52">v1 guide</text></g>
+  <text x="300" y="192" font-size="12" text-anchor="middle" fill="var(--ink)" font-weight="600">read</text>
+</svg><figcaption>Retrieved chunks pick the sections. Only those sections and their ancestors are shown, and the agent decides what to read.</figcaption></figure></section><div class="sec" id="play"><h2 class="sec-title">Play</h2><p class="play-try"><b>Try it.</b> Change how many sections are kept, then switch the ancestors off, and watch what the agent would see.</p><section class="ch"><div class="card lab" id="subLab">
+    <label for="sn">Sections kept, n <input type="range" id="sn" min="1" max="8" step="1" value="3"><output></output></label>
+    <label for="sa"><input type="checkbox" id="sa" checked> Add ancestors (path to the root)</label>
+    <div id="sTree" class="mono" style="font-size:13.5px;line-height:1.75;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;white-space:pre-wrap"></div>
+    <div class="vsrow"><div>Nodes the agent sees: <b class="mono" id="sN">—</b></div><div>Documents: <b class="mono" id="sD">—</b></div><div>v2 "Server setup" included: <b class="mono" id="sG">—</b></div></div>
+    <p class="small">Illustrative. Nine retrieved chunks for "How do I set the server port in version 2?", scored by an imaginary retriever. A section's score is its best chunk (Equation 1).</p>
+  </div></section><p class="play-why"><b>Notice:</b> keep only one section and the right one is cut, because a v1 lookalike scores higher. Turn ancestors off and the two "Server setup" sections look identical. Ancestors are what tell them apart.</p></div><button type="button" class="btn btn-track panel-next" data-tab-go="method">Next: Method</button></div><div class="tab-panel" id="panel-method" role="tabpanel" aria-labelledby="tab-method" tabindex="-1"><div class="sec" id="how"><h2 class="sec-title">Method</h2><section class="ch" id="c2" data-toc="2 · How it was done before">
+  <span class="pill b">Three families</span>
+  <h3>Chunks, built structures, or one document's tree</h3>
+  <div class="tablewrap"><table class="t">
+    <thead><tr><th>Approach</th><th>What the model sees</th><th>The catch</th></tr></thead>
+    <tbody>
+      <tr><td><b>Vanilla RAG</b></td><td>Top-k chunks, once</td><td>One shot, no way to search again</td></tr>
+      <tr><td><b>Agentic RAG</b> (ReAct, Self-RAG, IRCoT)</td><td>Chunks from repeated searches</td><td>Never sees how chunks are organised, reads everything it retrieves</td></tr>
+      <tr><td><b>Built structures</b> (RAPTOR, GraphRAG, HippoRAG)</td><td>Clusters, summaries or entity graphs made by an LLM</td><td>The retriever still decides what's read, and building the graph costs LLM calls over the whole corpus</td></tr>
+      <tr><td><b>Structure-aware agents</b> (PageIndex, PDFTriage)</td><td>One document's table of contents</td><td>One document at a time, so it must commit before seeing content</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">§2 <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§2</a></span>. RIT-RAG's difference: it uses the <b>structure the documents already have</b> (headings, tables of contents, sitemaps), not one an LLM builds.</p>
+</section><section class="ch" id="c3" data-toc="3 · The core idea, step by step">
+  <span class="pill a">Retrieval proposes, the agent decides</span>
+  <h3>Pins on a map, then explore around the pins</h3>
+  <div data-scene>
+    <div class="stage">
+      <svg viewBox="0 0 760 410" role="img" aria-label="Two document trees. Retrieved chunks land in a few sections, those sections and their ancestors form a small sub-forest, and the agent reads the v2 section.">
+        <g style="stroke:var(--line);stroke-width:1.6;fill:none">
+          <path d="M180 52 L90 110 M180 52 L260 110 M260 142 L200 200 M260 142 L320 200"/>
+          <path d="M560 52 L470 110 M560 52 L640 110 M640 142 L580 200 M640 142 L700 200"/>
+        </g>
+        <g font-size="12.5" text-anchor="middle">
+          <rect x="105" y="20" width="150" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="180" y="41">v2 Admin Guide</text>
+          <rect x="35" y="110" width="110" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="90" y="131">1. Install</text>
+          <rect x="205" y="110" width="110" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="260" y="131">2. Configure</text>
+          <rect x="145" y="200" width="110" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="200" y="221">2.1 Server setup</text>
+          <rect x="265" y="200" width="110" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="320" y="221">2.2 TLS</text>
+          <rect x="485" y="20" width="150" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="560" y="41">v1 Admin Guide</text>
+          <rect x="415" y="110" width="110" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="470" y="131">1. Install</text>
+          <rect x="585" y="110" width="110" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="640" y="131">2. Configure</text>
+          <rect x="525" y="200" width="110" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="580" y="221">2.1 Server setup</text>
+          <rect x="645" y="200" width="110" height="32" rx="7" style="fill:var(--bg2);stroke:var(--line)"/><text x="700" y="221">2.2 Logging</text>
+        </g>
+        <!-- step 2: retrieved chunks land in nodes -->
+        <g data-show="2" style="fill:var(--info)">
+          <circle cx="182" cy="246" r="5"/><circle cx="198" cy="246" r="5"/><circle cx="214" cy="246" r="5"/>
+          <circle cx="562" cy="246" r="5"/><circle cx="578" cy="246" r="5"/>
+          <circle cx="320" cy="246" r="5"/>
+          <circle cx="90" cy="156" r="5"/>
+          <text x="380" y="270" text-anchor="middle" font-size="12" style="fill:var(--info)">● = a retrieved chunk (the paper keeps the top 200)</text>
+        </g>
+        <!-- step 3: node scores and top-n -->
+        <g data-show="3" font-size="12" style="fill:var(--a)" font-weight="600">
+          <text x="200" y="194" text-anchor="middle">0.81</text><text x="580" y="194" text-anchor="middle">0.83</text><text x="320" y="194" text-anchor="middle">0.66</text>
+          <text x="90" y="104" text-anchor="middle" style="fill:var(--faint)">0.41</text>
+        </g>
+        <g data-show="3" style="fill:none;stroke:var(--a);stroke-width:2.4">
+          <rect x="145" y="200" width="110" height="32" rx="7"/><rect x="525" y="200" width="110" height="32" rx="7"/><rect x="265" y="200" width="110" height="32" rx="7"/>
+        </g>
+        <!-- step 4: ancestors -->
+        <g data-show="4" style="fill:none;stroke:var(--st);stroke-width:2.4">
+          <rect x="105" y="20" width="150" height="32" rx="7"/><rect x="205" y="110" width="110" height="32" rx="7"/>
+          <rect x="485" y="20" width="150" height="32" rx="7"/><rect x="585" y="110" width="110" height="32" rx="7"/>
+        </g>
+        <g data-show="4" style="fill:var(--bg);fill-opacity:.8">
+          <rect x="30" y="104" width="120" height="60" rx="7"/><rect x="410" y="104" width="120" height="44" rx="7"/><rect x="640" y="194" width="120" height="44" rx="7"/>
+        </g>
+        <!-- step 5: agent reads -->
+        <g data-show="5" data-hl="5" style="color:var(--ok)">
+          <rect x="145" y="200" width="110" height="32" rx="7" style="fill:none;stroke:var(--ok);stroke-width:3"/>
+          <text x="139" y="221" text-anchor="end" font-size="12.5" font-weight="700" style="fill:var(--ok)">Read ✓</text>
+          <text x="519" y="221" text-anchor="end" font-size="12.5" font-weight="700" style="fill:var(--bad)">v1, skip</text>
+        </g>
+        <!-- bottom panel -->
+        <rect x="20" y="288" width="720" height="110" rx="10" style="fill:var(--bg2);stroke:var(--line)"/>
+        <g font-size="13">
+          <g data-hide="2"><text x="40" y="318" style="fill:var(--dim)">Offline: each document becomes a tree from its table of contents or sitemap.</text><text x="40" y="342" style="fill:var(--dim)">Every chunk stores its section and that section's ancestors.</text></g>
+          <g data-show="2"><g data-hide="4"><text x="40" y="318" style="fill:var(--b)" font-weight="600">What agentic search would see:</text><text x="40" y="342" style="fill:var(--dim)">"Set server.port in config.yaml and restart…"   (score 0.83)</text><text x="40" y="364" style="fill:var(--dim)">"Set server.port in config.yaml and restart…"   (score 0.81)</text><text x="40" y="386" style="fill:var(--bad)">Same text, no version. Which one is v2?</text></g></g>
+          <g data-show="4"><text x="40" y="318" style="fill:var(--st)" font-weight="600">What RIT-RAG's agent sees (titles and summaries, no text yet):</text><text x="40" y="342" class="mono" style="fill:var(--ink)">v1 Admin Guide › 2. Configure › 2.1 Server setup</text><text x="40" y="364" class="mono" style="fill:var(--ink)">v2 Admin Guide › 2. Configure › 2.1 Server setup</text><text x="40" y="386" class="mono" style="fill:var(--ink)">v2 Admin Guide › 2. Configure › 2.2 TLS</text></g>
+        </g>
+      </svg>
+    </div>
+    <ol class="say">
+      <li><b>Offline.</b> Each document becomes a tree, built from its table of contents, headings or sitemap. Every chunk is tagged with its section (node) and the section's ancestors.</li>
+      <li><b>Search the whole corpus.</b> The question goes to an ordinary hybrid retriever, which returns a broad set of chunks from any document. The paper keeps the top 200.</li>
+      <li><b>Score the sections.</b> Each section gets the score of its best chunk. Keep the top n sections (the paper uses n = 50). The v1 section actually scores higher than v2.</li>
+      <li><b>Add the ancestors.</b> Walk up from each kept section to its document's root. That small sub-forest, titles and summaries only, is what the agent sees. Siblings that weren't retrieved stay hidden.</li>
+      <li><b>The agent decides what to read.</b> The ancestors show which section belongs to v2, so the agent opens only that one and reads its full text.</li>
+      <li><b>Not there? Search again.</b> Every new query searches the whole corpus and builds a new sub-forest, so the agent is never stuck with an earlier choice of document.</li>
+    </ol>
+  </div>
+  <p>The score of a section v for the query q̃ is its best chunk's similarity:</p>
+  <div class="reader" data-reader='[
+    {"t":"s","c":"a","label":"the section score","say":"How promising section v is for this search. Used only to rank sections; the agent never sees the number."},
+    {"t":"m","c":"info","label":"the best chunk","say":"Take the maximum over the retrieved chunks, not the average, so one strong match is enough to keep a long section."},
+    {"t":"c","c":"st","label":"chunks in this section","say":"Only the top-k′ retrieved chunks that belong to v. A chunk never crosses a section boundary, so each belongs to exactly one section."},
+    {"t":"q","c":"b","label":"the similarity","say":"The hybrid retriever’s score for chunk c against the agent’s query q̃ (BM25 plus dense, fused)."}
+  ]'>
+    <div class="stage"><div class="eq" data-tex="\class{term t-s}{s(v,\tilde q)} = \class{term t-m}{\max}_{\class{term t-c}{c\,\in\,R_{k'}(\tilde q),\ \mathrm{node}(c)=v}}\ \class{term t-q}{\mathrm{sim}(\tilde q, c)}"></div></div>
+    <ol class="say"></ol>
+    <p class="small">Equation 1 <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§4</a></span> · hover a term.</p>
+  </div>
+  <div class="card ok"><h4>Why the ancestors matter</h4><p>Two things. They put each section "in a global context", as with the two "Server setup" sections. And sections that share an ancestor appear together under it, which "shows the agent where the evidence concentrates" <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§4</a></span>.</p></div>
+</section><section class="ch" id="c4" data-toc="4 · Building the trees">
+  <span class="pill st">Use the structure documents already have</span>
+  <h3>Tables of contents, headings and sitemaps</h3>
+  <div class="tablewrap"><table class="t">
+    <thead><tr><th>Corpus</th><th>Where the tree comes from</th><th>A node is</th></tr></thead>
+    <tbody>
+      <tr><td><b>WixQA</b>, 6,221 help pages</td><td>HTML headings, pages grouped into products and categories</td><td>An article section</td></tr>
+      <tr><td><b>QASPER</b>, 1,585 NLP papers</td><td>The paper's sections</td><td>A paper section</td></tr>
+      <tr><td><b>FinanceBench</b>, 364 SEC filings (PDF)</td><td>Native table of contents too coarse, so an LLM induced a finer one (PageIndex pipeline)</td><td>A span of pages</td></tr>
+      <tr><td><b>EntDocs</b>, 2.84M webpages</td><td>Breadcrumbs give the sitemap, up to 17 levels deep</td><td>One webpage</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">§5.1 and Tables 5–6 <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§5.1, App. C</a></span>.</p>
+  <ul>
+    <li><b>Each node owns its own text</b>, the part not under any child (for example a chapter's introduction), so every piece of text belongs to exactly one node.</li>
+    <li><b>Chunks never cross a node,</b> up to 512 tokens each. That keeps the chunk-to-section mapping exact.</li>
+    <li><b>Node metadata:</b> a title (required), plus an LLM-written summary and keywords (optional). At 2.84M pages, the paper used titles only.</li>
+  </ul>
+  <p>This is why parsing matters: RIT-RAG needs the heading hierarchy. Formats that keep it (HTML, Markdown, DOCX with heading styles, PDFs with an outline) give a tree for free. Flat PDFs need one induced by an LLM. See <a href="../../ai-engineering/parsing-and-chunking/">Parsing and Chunking</a>.</p>
+</section><section class="ch" id="c5" data-toc="5 · The agent loop">
+  <span class="pill a">Two tools: GetToC and Read</span>
+  <h3>Search for a map, then read what's on it</h3>
+  <ol>
+    <li><b>GetToC(query):</b> retrieve the top k′ = 200 chunks, keep the top n = 50 sections, add their ancestors, and return that sub-forest as JSON with titles, summaries and keywords.</li>
+    <li><b>Read(node ids):</b> return the full text of the chosen sections. The agent usually asked for 2–3 at once.</li>
+    <li><b>Answer, read more, or search again.</b> The budget is 10 tool calls, at most 3 of them GetToC.</li>
+  </ol>
+  <p>In practice the agent needed <b>2.7–3.0 calls</b> per question and read only <b>2.7–5.5 sections</b>, on every benchmark. Corpus size didn't add extra rounds <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">App. J, Table 16</a></span>.</p>
+  
+  <p>Two lessons from the lab. With n = 1 the right section is cut, because the v1 lookalike scores higher: n has to be generous, and the paper found accuracy rose up to n = 50, then dipped slightly <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">App. K</a></span>. And without ancestors the agent sees two identical titles, which is the agentic-search problem again.</p>
+</section></div><button type="button" class="btn btn-track panel-next" data-tab-go="results">Next: Results</button></div><div class="tab-panel" id="panel-results" role="tabpanel" aria-labelledby="tab-results" tabindex="-1"><div class="sec" id="found"><h2 class="sec-title">What they found</h2><section class="ch" id="c6" data-toc="6 · Results">
+  <span class="pill ok">Best on all four benchmarks</span>
+  <h3>Highest accuracy with every model tested</h3>
+  <div class="tablewrap"><table class="t">
+    <thead><tr><th>Answer accuracy (%), Haiku 4.5</th><th>WixQA</th><th>QASPER</th><th>FinanceBench</th><th>EntDocs (2.84M pages)</th></tr></thead>
+    <tbody>
+      <tr><td>Vanilla RAG (top 5)</td><td class="num">79.5</td><td class="num">72.0</td><td class="num">41.3</td><td class="num">43.2</td></tr>
+      <tr><td>Cog-RAG (graph)</td><td class="num">87.0</td><td class="num">44.4</td><td class="num">32.0</td><td class="num">not run</td></tr>
+      <tr><td>Agentic search</td><td class="num">84.5</td><td class="num">86.2</td><td class="num">74.0</td><td class="num">73.5</td></tr>
+      <tr><td>PageIndex</td><td class="num">93.0</td><td class="num">76.0</td><td class="num">72.0</td><td class="num">57.4</td></tr>
+      <tr class="hi"><td><b>RIT-RAG</b></td><td class="num"><b>95.0</b></td><td class="num"><b>88.6</b></td><td class="num"><b>84.0</b></td><td class="num"><b>81.4</b></td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Tables 1 and 3 <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§5.2</a></span>. Also tested with GPT-5-mini and GPT-5.6-Luna, where RIT-RAG was again highest on every dataset. Judged by Gemini 2.5 Flash against gold answers.</p>
+  <div class="card evid"><h4>The cleanest comparison: same retriever, same model, same 10-call budget</h4><div class="bars" id="gainBars" data-max="12"></div><p class="small">Accuracy points RIT-RAG gains over agentic search on the two datasets with native structure, by model (Haiku, GPT-5-mini, Luna) <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§5.2</a></span>. The only difference is what the agent sees after a search: chunks, or the sub-forest built from them.</p></div>
+  <ul>
+    <li><b>PageIndex trails most where documents are many and alike:</b> 12–13 points behind on QASPER (1,585 papers) and 20–24 points on EntDocs, where it often picks the wrong document.</li>
+    <li><b>Graph methods are unstable:</b> competitive on WixQA, but below even vanilla RAG on QASPER and FinanceBench.</li>
+  </ul>
+</section><section class="ch" id="c7" data-toc="7 · Why it works">
+  <span class="pill st">Recall of chunks, precision of structure</span>
+  <h3>It reads less, and more of what it reads is right</h3>
+  <div class="tablewrap"><table class="t">
+    <thead><tr><th>Passages read vs gold evidence, Haiku</th><th>QASPER P</th><th>QASPER R</th><th>FinanceBench P</th><th>FinanceBench R</th></tr></thead>
+    <tbody>
+      <tr><td>Agentic search</td><td class="num">17.3</td><td class="num"><b>85.5</b></td><td class="num">11.5</td><td class="num">71.0</td></tr>
+      <tr><td>PageIndex</td><td class="num"><b>54.9</b></td><td class="num">50.4</td><td class="num">33.1</td><td class="num">56.8</td></tr>
+      <tr class="hi"><td><b>RIT-RAG</b></td><td class="num">47.9</td><td class="num">80.6</td><td class="num"><b>44.7</b></td><td class="num"><b>73.2</b></td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Table 4 <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">§5.3</a></span>. P = precision, R = recall of passages read. RIT-RAG had the highest F1 on all three datasets with Haiku. With GPT-5-mini, PageIndex had a slightly higher F1, though RIT-RAG still had the highest recall.</p>
+  <div class="card ok"><h4>Robust to a weaker structure-builder</h4><p>On FinanceBench the trees were induced by an LLM. Swapping Qwen3-32B for Haiku as the tree-builder moved RIT-RAG's accuracy by at most <b>1.4 points</b>, while baselines moved up to 4.7, because the induced sections also set every method's chunk boundaries <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">Table 2</a></span>.</p></div>
+</section><section class="ch" id="c8" data-toc="8 · What it costs">
+  <span class="pill bad">More tokens per question than agentic search</span>
+  <h3>Slower than vanilla RAG, cheaper to build than graphs</h3>
+  <div class="tablewrap"><table class="t">
+    <thead><tr><th>Haiku, per question</th><th>FinanceBench ¢</th><th>FinanceBench s</th><th>EntDocs ¢</th><th>EntDocs s</th></tr></thead>
+    <tbody>
+      <tr><td>Vanilla RAG</td><td class="num">0.4</td><td class="num">4</td><td class="num">0.5</td><td class="num">9</td></tr>
+      <tr><td>Agentic search</td><td class="num">6.3</td><td class="num">23</td><td class="num">6.2</td><td class="num">53</td></tr>
+      <tr><td>PageIndex</td><td class="num">16.6</td><td class="num">14</td><td class="num">29.9</td><td class="num">23</td></tr>
+      <tr class="hi"><td><b>RIT-RAG</b></td><td class="num">13.3</td><td class="num">19</td><td class="num">6.0</td><td class="num">25</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Table 8 <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">App. E</a></span>. Cents and seconds per question.</p>
+  <ul>
+    <li><b>Online:</b> 5.7–13.3 cents a question against agentic search's 1.3–6.3, because the sub-forest carries summaries and keywords. With titles only (EntDocs) it cost the same as agentic search, and it was faster than agentic search everywhere.</li>
+    <li><b>Offline:</b> summaries cost $17–20 for WixQA and QASPER. Inducing tables of contents for 364 long filings cost $773. Graph methods would cost an estimated $106K–131K to build on EntDocs, which is why they weren't run there <span class="src"><a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">Table 9</a></span>.</li>
+  </ul>
+</section></div><div class="sec" id="limits"><h2 class="sec-title">Where it falls short</h2><section class="ch" id="c9" data-toc="9 · Limits and critique">
+  <span class="pill bad">Where it falls short</span>
+  <h3>What to keep in mind</h3>
+  <ul>
+    <li><b>It needs structure.</b> Flat text, chat logs, tickets or spreadsheets have no tree to navigate. Without a good table of contents, you pay an LLM to induce one.</li>
+    <li><b>Closed models only.</b> Answers came from Haiku 4.5, GPT-5-mini and GPT-5.6-Luna. Open models were used only to build summaries and trees, so how an open agent would do is untested.</li>
+    <li><b>An LLM judge.</b> Accuracy was judged by Gemini 2.5 Flash, and EntQABench's 317 questions were generated synthetically, from the authors' own company's documentation.</li>
+    <li><b>Cost per question</b> was 2–5× agentic search's when nodes carried summaries (6.4 vs 1.3 cents on WixQA).</li>
+    <li><b>A preprint.</b> Not yet peer reviewed, and the paper doesn't report variation across runs.</li>
+  </ul>
+  <p class="small">These points are our reading of the paper's setup (§5.1, App. D–E), not limitations the authors list.</p>
+</section></div><button type="button" class="btn btn-track panel-next" data-tab-go="why">Next: Why it matters</button></div><div class="tab-panel" id="panel-why" role="tabpanel" aria-labelledby="tab-why" tabindex="-1"><div class="sec" id="changed"><h2 class="sec-title">What it changed</h2><section class="ch"><p>The paper came out in October 2026, so it's too early to say what it changed. Its lasting idea is that a corpus's own structure, its tables of contents and sitemaps, can be a navigation tool at any scale, once retrieval picks the few branches worth showing.</p>
+<p><b>What to remember.</b> Retrieve broadly, score each section by its best chunk, show the agent those sections plus their ancestors, and let it choose what to read or search again. It wins most where many structured documents look alike.</p></section><section class="ch" id="c10" data-toc="10 · Where it fits">
+  <span class="pill ok">Structure as a navigation tool, at corpus scale</span>
+  <h3>A middle path between agentic RAG and PageIndex</h3>
+  <div class="tablewrap"><table class="t">
+    <thead><tr><th>If your corpus is…</th><th>Reach for</th></tr></thead>
+    <tbody>
+      <tr><td>One long, well-structured document (a contract, a 10-K)</td><td>PageIndex-style tree navigation, or put it in the prompt</td></tr>
+      <tr><td>Many short, flat texts (tickets, emails, chats)</td><td>Hybrid retrieval and re-ranking, with an agent loop only if needed</td></tr>
+      <tr><td><b>Many structured documents that look alike</b> (versioned docs, manuals, filings, papers)</td><td><b>RIT-RAG-style:</b> retrieve broadly, show the sub-tree, let the agent choose</td></tr>
+    </tbody>
+  </table></div>
+  <p>The practical takeaway, even without the full system: <b>store each chunk's section path as metadata, and show it to the model.</b> That alone answers "which version is this?". Related lessons: <a href="../../ai-engineering/agentic-rag/">Agentic RAG, and When Not to Index</a>, <a href="../../ai-engineering/advanced-rag/">Advanced RAG</a> and <a href="../../ai-engineering/parsing-and-chunking/">Parsing and Chunking</a>.</p>
+</section><section class="ch" id="c12" data-toc="12 · Verdict">
+  <h3>Read it if you build RAG over documentation</h3>
+  <p><b>Read</b> §1 and §4: short, and they hold the whole idea. <b>Read</b> Table 4 for the precision and recall story, and Table 8 for cost. <b>Skim</b> the baselines and appendix. The idea is simple to copy in part: keep section paths on chunks, and let the agent see structure before reading text.</p>
+</section></div><p class="mark-done"><button type="button" class="link-btn" id="markDone">Mark done</button></p></div><details class="more" id="reference"><summary>Key terms and sources</summary><section class="ch" id="c11" data-toc="11 · Key terms">
+  <h3>Words to know</h3>
+  <dl class="terms">
+    <dt>Node</dt><dd>One unit of a document's tree: a chapter, section, subsection or webpage. It owns the text not under any child.</dd>
+    <dt>Ancestors</dt><dd>Every node on the path from a node up to its document's root.</dd>
+    <dt>Sub-forest</dt><dd>The retrieved sections plus their ancestors, one small tree per document they come from.</dd>
+    <dt>Early commitment</dt><dd>Choosing one document before seeing its content, with no way back if it's wrong.</dd>
+    <dt>Useful vs plausible evidence</dt><dd>Text that answers the question, versus text that only shares its words or topic.</dd>
+    <dt>Induced table of contents</dt><dd>Section structure an LLM extracts from a document that lacks a good one.</dd>
+    <dt>GetToC / Read</dt><dd>RIT-RAG's two tools: search and return the sub-forest, then read chosen nodes in full.</dd>
+  </dl>
+</section><section class="ch" id="src" data-toc="Sources">
+  <h3>Everything on this page comes from these</h3>
+  <ol class="srcs">
+    <li>Pulivarthi et al. (2026). RIT-RAG: Navigating Document Corpora with Retrieval-Induced Trees. <a href="https://arxiv.org/abs/2610.11370" target="_blank" rel="noopener">arXiv 2610.11370</a> (v2, main text and appendix read)</li>
+    <li>Vectify AI (2025). PageIndex. <a href="https://github.com/VectifyAI/PageIndex" target="_blank" rel="noopener">github.com/VectifyAI/PageIndex</a></li>
+    <li>Lewis et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. <a href="https://arxiv.org/abs/2005.11401" target="_blank" rel="noopener">arXiv 2005.11401</a></li>
+    <li>Sarthi et al. (2024). RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval. <a href="https://arxiv.org/abs/2401.18059" target="_blank" rel="noopener">arXiv 2401.18059</a></li>
+    <li>Edge et al. (2024). From Local to Global: A Graph RAG Approach. <a href="https://arxiv.org/abs/2404.16130" target="_blank" rel="noopener">arXiv 2404.16130</a></li>
+    <li>Saad-Falcon et al. (2024). PDFTriage: Question Answering over Long, Structured Documents. <a href="https://arxiv.org/abs/2309.08872" target="_blank" rel="noopener">arXiv 2309.08872</a></li>
+    <li>Dasigi et al. (2021). QASPER: A Dataset of Information-Seeking Questions and Answers Anchored in Research Papers. <a href="https://arxiv.org/abs/2105.03011" target="_blank" rel="noopener">arXiv 2105.03011</a></li>
+    <li>Islam et al. (2023). FinanceBench. <a href="https://arxiv.org/abs/2311.11944" target="_blank" rel="noopener">arXiv 2311.11944</a></li>
+  </ol>
+  <p class="small">The lab uses invented scores to show the mechanism; every other number is from the paper. @datawithsuman</p>
+</section></details><div class="tip" id="tip"></div></div><div hidden><div id="prog"></div><nav class="toc" aria-hidden="true"></nav></div>
+  
+  <nav class="prev-next" aria-label="Previous and next lesson"><a class="btn btn-secondary" rel="prev" href="../../../tracks/papers/context-language-models/"><span class="pn-label">Previous</span>Context Language Models</a><a class="btn btn-track" rel="next" href="../../../tracks/papers/mech-interp-survey/"><span class="pn-label">Next</span>Understanding AI from the Inside</a></nav>
+</article>
+<div class="rail" id="sideRight"><button type="button" class="side-handle" data-side="right" aria-controls="sideRight" aria-expanded="true" aria-label="Collapse side panel" title="Collapse side panel" hidden></button><div class="side-resizer" data-side="right" role="separator" aria-orientation="vertical" aria-label="Drag to resize side panel" tabindex="0" hidden></div><nav class="page-toc" aria-label="On this page"><p class="eyebrow">On this page</p><ul><li data-panel="gist"><a href="#paper">The paper</a></li><li data-panel="gist"><a href="#problem-sec">The problem</a></li><li data-panel="gist"><a href="#idea">The idea</a></li><li data-panel="gist"><a href="#play">Play</a></li><li data-panel="method"><a href="#c2">How it was done before</a></li><li data-panel="method"><a href="#c3">The core idea, step by step</a></li><li data-panel="method"><a href="#c4">Building the trees</a></li><li data-panel="method"><a href="#c5">The agent loop</a></li><li data-panel="results"><a href="#found">What they found</a></li><li data-panel="results"><a href="#limits">Where it falls short</a></li><li data-panel="why"><a href="#changed">What it changed</a></li><li><a href="#reference">Key terms and sources</a></li></ul></nav><aside class="related" aria-label="Related"><p class="eyebrow">Related</p><ul><li><span class="mono-mini">Lesson</span><a href="../../../tracks/ai-engineering/parsing-and-chunking/">Parsing and Chunking</a></li></ul></aside></div>
+</main>
+<script>
+// ---------- page content generated before the engine runs ----------
+(() => {
+  const bar = (label, v, color, shown) => `<div class="bar"><span>${label}</span><div class="track"><div class="fill" style="--v:${v};background:${color}"></div></div><span class="v mono">${shown || ('+' + v)}</span></div>`;
+  // §5.2: RIT-RAG minus Agentic Search, same retriever, LLM and budget
+  document.getElementById('gainBars').innerHTML = [['WixQA · Haiku', 10.5], ['WixQA · GPT-5-mini', 5.0], ['WixQA · Luna', 4.5], ['QASPER · Haiku', 2.4], ['QASPER · GPT-5-mini', 2.9], ['QASPER · Luna', 3.5]].map(([l, v]) => bar(l, v, 'var(--a)')).join('');
+})();
+</script>
+<script>
+// ---------- deep-explainer engine (keep unchanged; content lives in the HTML) ----------
+(() => {
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  // reading progress + side contents
+  const prog = document.getElementById('prog'), toc = document.querySelector('nav.toc'), chs = $$('section.ch[data-toc]');
+  toc.innerHTML = chs.map(c => `<a href="#${c.id}">${c.dataset.toc}</a>`).join('');
+  const onScroll = () => {
+    const h = document.documentElement; prog.style.width = (100 * h.scrollTop / (h.scrollHeight - h.clientHeight)) + '%';
+    let cur = chs[0]; for (const c of chs) if (c.getBoundingClientRect().top < 140) cur = c;
+    $$('a', toc).forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + cur?.id));
+  };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // generic stepper used by scenes and readers
+  function stepper(root, n, render) {
+    root.classList.add('js');
+    const ctl = document.createElement('div'); ctl.className = 'ctl';
+    ctl.innerHTML = `<button data-a="prev">← Back</button><button data-a="next">Next →</button><button data-a="play">▶ Play</button><span class="count"></span><span class="dots">${Array.from({ length: n }, (_, i) => `<button aria-label="step ${i + 1}"></button>`).join('')}</span>`;
+    root.appendChild(ctl);
+    let i = 0, timer = null;
+    const go = (k) => { i = Math.max(0, Math.min(n - 1, k)); render(i);
+      ctl.querySelector('[data-a=prev]').disabled = i === 0; ctl.querySelector('[data-a=next]').disabled = i === n - 1;
+      ctl.querySelector('.count').textContent = `${i + 1} / ${n}`; $$('.dots button', ctl).forEach((d, k) => d.classList.toggle('on', k === i)); };
+    const stop = () => { clearInterval(timer); timer = null; ctl.querySelector('[data-a=play]').textContent = '▶ Play'; };
+    ctl.addEventListener('click', (e) => { const a = e.target.dataset.a;
+      if (a === 'prev') { stop(); go(i - 1); } if (a === 'next') { stop(); go(i + 1); }
+      if (a === 'play') { if (timer) stop(); else { if (i === n - 1) go(0); timer = setInterval(() => (i < n - 1 ? go(i + 1) : stop()), 4200); e.target.textContent = '❚❚ Pause'; } }
+      const d = $$('.dots button', ctl).indexOf(e.target); if (d >= 0) { stop(); go(d); } });
+    root.tabIndex = 0; root.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') go(i + 1); if (e.key === 'ArrowLeft') go(i - 1); });
+    go(0); return go;
+  }
+
+  // scenes
+  $$('[data-scene]').forEach(sc => {
+    const lines = $$('.say li', sc), n = Math.max(1, lines.length);
+    stepper(sc, n, (i) => { const s = i + 1;
+      $$('[data-show]', sc).forEach(el => el.classList.toggle('off', s < +el.dataset.show));
+      $$('[data-hide]', sc).forEach(el => el.classList.toggle('off', s >= +el.dataset.hide));
+      $$('[data-hl]', sc).forEach(el => el.classList.toggle('glow', el.dataset.hl.split(' ').map(Number).includes(s)));
+      lines.forEach((l, k) => l.classList.toggle('on', k === i)); });
+  });
+
+  // equation readers (need MathJax; the page still reads without it)
+  const tip = document.getElementById('tip');
+  function initReaders() {
+    try { document.head.appendChild(MathJax.svgStylesheet()); } catch (e) { console.error(e); } // hides MathJax's assistive MathML copy
+    $$('[data-tex]').forEach(el => { try { el.prepend(MathJax.tex2svg(el.dataset.tex, { display: true })); } catch (e) { console.error(e); } });
+    $$('.reader').forEach(rd => {
+      const steps = JSON.parse(rd.dataset.reader), eq = rd.querySelector('.eq'), say = rd.querySelector('.say');
+      say.innerHTML = steps.map(s => `<li><b style="color:var(--${s.c || 'a'})">${s.label}.</b> ${s.say}</li>`).join('');
+      const brace = document.createElement('div'); brace.className = 'brace'; brace.innerHTML = '<span></span>'; eq.appendChild(brace);
+      const lines = $$('li', say);
+      // hover tooltips on every term
+      steps.forEach(s => $$('.t-' + s.t, eq).forEach(t => {
+        t.addEventListener('mousemove', (e) => { tip.innerHTML = `<b>${s.label}</b><br>${s.say}`; tip.style.opacity = 1; tip.style.left = Math.min(innerWidth - 300, e.clientX + 14) + 'px'; tip.style.top = (e.clientY + 16) + 'px'; });
+        t.addEventListener('mouseleave', () => (tip.style.opacity = 0));
+      }));
+      rd.setAttribute('data-scene', ''); // reuse scene styling for the narration list
+      stepper(rd, steps.length, (i) => {
+        const s = steps[i]; eq.classList.add('reading'); eq.style.setProperty('--tc', `var(--${s.c || 'a'})`);
+        $$('.term', eq).forEach(t => t.classList.toggle('on', t.classList.contains('t-' + s.t)));
+        const on = $$('.t-' + s.t, eq); lines.forEach((l, k) => l.classList.toggle('on', k === i));
+        if (!on.length) { brace.style.opacity = 0; return; }
+        const box = eq.getBoundingClientRect(), r = on.map(x => x.getBoundingClientRect());
+        const l = Math.min(...r.map(x => x.left)) - box.left, rr = Math.max(...r.map(x => x.right)) - box.left, b = Math.max(...r.map(x => x.bottom)) - box.top;
+        Object.assign(brace.style, { left: l + 'px', width: (rr - l) + 'px', top: (b + 6) + 'px', opacity: 1 });
+        brace.querySelector('span').textContent = s.label;
+      });
+    });
+  }
+  const waitMJ = () => window.MathJax?.startup?.promise ? MathJax.startup.promise.then(initReaders) : console.error('MathJax failed to load');
+  if (document.readyState === 'complete') waitMJ(); else addEventListener('load', waitMJ);
+
+  // bars: width from --v / data-max
+  $$('.bars').forEach(b => { const m = +b.dataset.max || 100; $$('.fill', b).forEach(f => (f.style.width = (100 * parseFloat(getComputedStyle(f).getPropertyValue('--v')) / m) + '%')); });
+
+  // figure walkthroughs: <figure class="fig" data-walk> + .step buttons with data-rect="[x,y,w,h]" (fractions)
+  $$('figure.fig[data-walk]').forEach(fg => { const hl = fg.querySelector('.hl'), st = $$('.step', fg), pn = $$('.step-panel', fg);
+    const go = (k) => { const r = JSON.parse(st[k].dataset.rect); hl.hidden = false; Object.assign(hl.style, { left: r[0] * 100 + '%', top: r[1] * 100 + '%', width: r[2] * 100 + '%', height: r[3] * 100 + '%' });
+      st.forEach((b, j) => b.classList.toggle('on', j === k)); pn.forEach((p, j) => (p.hidden = j !== k)); };
+    st.forEach((b, k) => b.addEventListener('click', () => go(k))); if (st.length) go(0); });
+})();
+
+</script>
+<script>
+// ---------- page widgets ----------
+(() => {
+  const $ = (s, r = document) => r.querySelector(s);
+  // sub-forest lab (illustrative scores). Each chunk: [document, chapter, section, score]
+  const CHUNKS = [
+    ['v1 Admin Guide', '2. Configure', '2.1 Server setup', 0.83], ['v2 Admin Guide', '2. Configure', '2.1 Server setup', 0.81],
+    ['v2 Admin Guide', '2. Configure', '2.1 Server setup', 0.77], ['v1 Admin Guide', '2. Configure', '2.1 Server setup', 0.70],
+    ['v2 Admin Guide', '2. Configure', '2.2 TLS', 0.66], ['v1 Admin Guide', '4. Troubleshooting', '4.3 Port conflicts', 0.64],
+    ['Cloud Guide', '3. Networking', '3.2 Ports', 0.58], ['v2 Admin Guide', '1. Install', '1.1 Requirements', 0.52],
+    ['v1 Admin Guide', '2. Configure', '2.3 Logging', 0.47], ['v2 Admin Guide', '4. Troubleshooting', '4.3 Port conflicts', 0.45]];
+  const GOLD = 'v2 Admin Guide|2. Configure|2.1 Server setup';
+  // Equation 1: a section's score is its best chunk's score
+  const best = new Map();
+  CHUNKS.forEach(([d, c, s, x]) => { const k = [d, c, s].join('|'); best.set(k, Math.max(best.get(k) || 0, x)); });
+  const ranked = [...best.entries()].sort((a, b) => b[1] - a[1]);
+  const sn = $('#sn'), sa = $('#sa'), esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  const draw = () => {
+    const n = +sn.value, kept = ranked.slice(0, n); sn.nextElementSibling.textContent = n;
+    const gold = kept.some(([k]) => k === GOLD), docs = new Set(kept.map(([k]) => k.split('|')[0]));
+    let html = '', nodes = 0;
+    if (sa.checked) {
+      // group by document, then chapter, ordered by each document's best section
+      const order = [...docs];
+      order.forEach(d => {
+        nodes++; html += `<span style="color:var(--st);font-weight:600">${esc(d)}</span>\n`;
+        const chs = [...new Set(kept.filter(([k]) => k.startsWith(d + '|')).map(([k]) => k.split('|')[1]))];
+        chs.forEach(c => {
+          nodes++; html += `  <span style="color:var(--st)">└ ${esc(c)}</span>\n`;
+          kept.filter(([k]) => k.startsWith(d + '|' + c + '|')).forEach(([k, x]) => {
+            nodes++; const g = k === GOLD;
+            html += `      <span style="color:${g ? 'var(--ok)' : 'var(--a)'};font-weight:${g ? 700 : 500}">└ ${esc(k.split('|')[2])}</span> <span style="color:var(--faint)">${x.toFixed(2)}</span>\n`;
+          });
+        });
+      });
+    } else {
+      const counts = {}; kept.forEach(([k]) => { const t = k.split('|')[2]; counts[t] = (counts[t] || 0) + 1; });
+      kept.forEach(([k, x]) => { nodes++; const t = k.split('|')[2], dup = counts[t] > 1;
+        html += `<span style="color:${dup ? 'var(--bad)' : 'var(--a)'}">${esc(t)}</span> <span style="color:var(--faint)">${x.toFixed(2)}</span>${dup ? ' <span style="color:var(--bad)">← which version?</span>' : ''}\n`; });
+    }
+    $('#sTree').innerHTML = html.trimEnd();
+    $('#sN').textContent = nodes; $('#sD').textContent = docs.size;
+    const g = $('#sG'); g.textContent = gold ? 'yes' : 'no, cut'; g.style.color = gold ? 'var(--ok)' : 'var(--bad)';
+  };
+  [sn, sa].forEach(e => e.addEventListener('input', draw)); draw();
+})();
+</script>
+<footer class="site-foot"><div class="page-wide foot-inner"><span class="foot-tag">AI &amp; ML, explained simply.</span><nav class="foot-links" aria-label="Site"><a href="../../../about/">About</a><a href="../../../new/">What's new</a><a href="../../../news/">AI news</a><a href="../../../progress/">My progress</a><a href="../../../mcp/">MCP server</a><a href="../../../privacy/">Privacy</a></nav><nav class="foot-social" aria-label="Find us elsewhere"><a href="https://www.linkedin.com/in/sumandey02/" aria-label="LinkedIn" title="LinkedIn" rel=me><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.54h.05c.53-1 1.82-2.05 3.75-2.05 4 0 4.75 2.63 4.75 6.06V21h-4v-5c0-1.2-.02-2.73-1.66-2.73-1.67 0-1.92 1.3-1.92 2.65V21h-4z"/></svg></a><a href="https://x.com/datawithsuman" aria-label="X" title="X" rel=me><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M17.53 3h3.06l-6.69 7.65L21.77 21h-6.16l-4.83-6.31L5.26 21H2.2l7.16-8.18L1.8 3h6.32l4.36 5.77zm-1.07 16.17h1.7L7.2 4.73H5.38z"/></svg></a><a href="mailto:datawithsuman@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 8.2L4.4 7.5v9.5h15.2V7.5zM5.8 7l6.2 4.6L18.2 7z"/></svg></a></nav></div></footer>
+<dialog class="search" id="searchDialog" aria-label="Search lessons">
+<div class="search-top"><label class="sr" for="searchInput">Search lessons</label><input id="searchInput" type="search" placeholder="Search lessons" autocomplete="off"><button type="button" class="btn-close" id="searchClose">Close</button></div>
+<div id="searchResults" class="search-results" aria-live="polite"></div>
+</dialog>
+<script src="../../../assets/search-index.js?v=83194d75"></script>
+<script src="../../../assets/site.js?v=83194d75"></script>
+</body>
+</html>
