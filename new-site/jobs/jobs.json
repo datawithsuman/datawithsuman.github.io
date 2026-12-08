@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-08",
  "days": 7,
- "count": 69,
+ "count": 67,
  "jobs": [
   {
    "title": "Director - Data Science",
@@ -9,12 +9,12 @@
    "location": "Bengaluru",
    "posted": "2026-12-08",
    "url": "https://tredence.ripplehire.com/candidate/?token=rzuz0vttMaz0VxxVzDiY&source=CAREERSITE#detail/job/929263",
-   "jd": {},
    "exp": [
     8,
     null
    ],
-   "exp_from": "title"
+   "exp_from": "title",
+   "jd": {}
   },
   {
    "title": "Staff Data Scientist",
@@ -22,6 +22,11 @@
    "location": "Bengaluru",
    "posted": "2026-12-08",
    "url": "https://jobs.smartrecruiters.com/swiggy/6000000001636516",
+   "exp": [
+    8,
+    12
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "PyTorch",
@@ -35,12 +40,7 @@
      "Risk/Fraud: graph-based models (e.g., entity graphs, GNNs for fraud rings), classical ML (GBMs, tree ensembles, logistic regression), and deep learning frameworks such…",
      "Hands-on experience with: Strong system design skills for low-latency, high-throughput ML platforms; fluency with Python, PySpark, PyTorch/TensorFlow, feature stores…"
     ]
-   },
-   "exp": [
-    8,
-    12
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "DataOps / MLOps Engineer II",
@@ -48,6 +48,11 @@
    "location": "Bengaluru",
    "posted": "2026-12-08",
    "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8936127002",
+   "exp": [
+    4,
+    5
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "MLOps",
@@ -61,10 +66,82 @@
      "Role Overview We are looking for a skilled DataOps / MLOps Engineer with 4–5 years of experience in building, deploying, and managing end-to-end Machine Learning and…",
      "Hands-on experience with Git, GitHub/GitLab, branching strategies, and CI/CD pipelines."
     ]
+   }
+  },
+  {
+   "title": "Lead AI/ML Engineer - Databricks , Java",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Bengaluru",
+   "posted": "2026-12-08",
+   "url": "https://careers.unitedhealthgroup.com/job/bengaluru/lead-ai-ml-engineer-databricks-java/34088/104107939168",
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "Azure",
+     "Databricks",
+     "Snowflake",
+     "Spark",
+     "Optimisation",
+     "Python"
+    ],
+    "needs": [
+     "5+ years of experience designing, implementing, and integrating enterprise data solutions spanning data engineering, cloud platforms, system integration, solution…",
+     "5+ years of hands-on experience with modern data platforms , Databricks, Snowflake, and/or Microsoft Fabric , including lakehouse design, warehouse modeling, semantic…",
+     "5+ years of hands-on experience architecting and implementing solutions on public cloud platforms such as Azure, AWS, or Google Cloud"
+    ]
+   }
+  },
+  {
+   "title": "Data Scientist",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Bengaluru",
+   "posted": "2026-12-08",
+   "url": "https://careers.unitedhealthgroup.com/job/bengaluru/data-scientist/34088/104331573440",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "Python",
+     "SQL",
+     "PyTorch",
+     "TensorFlow",
+     "scikit-learn"
+    ],
+    "needs": [
+     "Bachelor's degree in Computer Science, Data Science, Statistics, Mathematics, Engineering, or a related quantitative field",
+     "Experience in Data Science, Machine Learning, Analytics, or a related field",
+     "Familiarity with data visualization tools such as Power BI, Tableau, or Matplotlib"
+    ]
+   },
+   "exp_from": "none"
+  },
+  {
+   "title": "AI or ML Engineer",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Hyderabad",
+   "posted": "2026-12-08",
+   "url": "https://careers.unitedhealthgroup.com/job/hyderabad/ai-or-ml-engineer/34088/101972236512",
+   "jd": {
+    "skills": [
+     "Azure",
+     "Agents",
+     "RAG",
+     "Vector databases",
+     "LangChain",
+     "Python"
+    ],
+    "needs": [
+     "Graduate or Postgraduate in Computer Science /Engineering/Science or related field, B.Tech./MCA/Graduation (15+ years of formal education, Correspondence courses are not…",
+     "Hands-on expertise with: Lang Chain, Lang Graph and MCP (Model Context Protocol)",
+     "Experience with RAG architecture, including Vector storage and retrieval, Embedding pipelines, Query routing and relevance tuning"
+    ]
    },
    "exp": [
-    4,
-    5
+    15,
+    null
    ],
    "exp_from": "jd"
   },
@@ -74,6 +151,11 @@
    "location": "Bengaluru",
    "posted": "2026-12-08",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804197",
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "LLMs",
@@ -88,12 +170,7 @@
      "Demonstrated experience building and operating LLM/agentic systems in production with strict latency and reliability requirements.",
      "Strong understanding of foundation models, LLM behavior, prompting strategies, and tool-augmented generation patterns."
     ]
-   },
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Data Scientist_Gen AI",
@@ -101,26 +178,33 @@
    "location": "Gurugram",
    "posted": "2026-12-08",
    "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/20602",
-   "jd": {},
-   "exp_from": "none"
+   "exp_from": "none",
+   "jd": {}
   },
   {
-   "title": "Data Scientist",
-   "company": "EXL",
-   "location": "Bengaluru",
+   "title": "Data Scientist I A - GBS IND",
+   "company": "Bank of America",
+   "location": "Chennai",
    "posted": "2026-12-08",
-   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/21795",
+   "url": "https://careers.bankofamerica.com/en-us/job-detail/26038301/data-scientist-i-a-gbs-ind-chennai-india",
    "jd": {
     "skills": [
-     "Statistics"
+     "Statistics",
+     "Python",
+     "SQL",
+     "Spark",
+     "Time series",
+     "Optimisation"
     ],
     "needs": [
-     "Bachelor's/Master's in Engineering 2-5 years Data Scientists design and implement data analysis processes to derive actionable insights."
+     "Bachelor's degree in statistics, operations research, economics, finance, physics or mathematics",
+     "Proficiency in programming languages such as SQL, Python, or R",
+     "Knowledge of databases and SQL language for Oracle, and Hive/Impala"
     ]
    },
    "exp": [
-    2,
-    5
+    6,
+    9
    ],
    "exp_from": "jd"
   },
@@ -130,6 +214,11 @@
    "location": "Bengaluru",
    "posted": "2026-12-08",
    "url": "https://www.amazon.jobs/en/jobs/10621955/applied-scientist-ii-risk-and-compliance-solutions-rcs",
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Generative AI",
@@ -144,12 +233,7 @@
      "Experience in patents or publications at top-tier peer-reviewed conferences or journals",
      "Experience in any of the following areas: algorithms and data structures, parsing, numerical optimization, data mining, parallel and distributed computing…"
     ]
-   },
-   "exp": [
-    3,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Data Scientist II, Risk and Compliance Solutions (RCS)",
@@ -157,6 +241,11 @@
    "location": "Bengaluru",
    "posted": "2026-12-08",
    "url": "https://www.amazon.jobs/en/jobs/10621957/data-scientist-ii-risk-and-compliance-solutions-rcs",
+   "exp": [
+    2,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Python",
@@ -170,12 +259,7 @@
      "3+ years of data querying languages (e.g. SQL), scripting languages (e.g. Python) or statistical/mathematical software (e.g. R, SAS, Matlab, etc.) experience",
      "3+ years of machine learning/statistical modeling data analysis tools and techniques, and parameters that affect their performance experience"
     ]
-   },
-   "exp": [
-    2,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Director - Data Science (BFSI)",
@@ -223,6 +307,11 @@
    "location": "Hyderabad",
    "posted": "2026-12-07",
    "url": "https://careers.unitedhealthgroup.com/job/hyderabad/lead-ai-ml-engineer/34088/104320815376",
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "LLMs",
@@ -237,12 +326,7 @@
      "2+ years of hands-on AI/ML experience",
      "2+ years of experience building and deploying Generative AI solutions"
     ]
-   },
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "AI/ML Engineer",
@@ -336,7 +420,7 @@
   {
    "title": "Senior AI Engineer",
    "company": "EXL",
-   "location": "India",
+   "location": "Gurugram",
    "posted": "2026-12-07",
    "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23400",
    "exp": [
@@ -421,33 +505,6 @@
    "exp_from": "none"
   },
   {
-   "title": "Senior AI/ML Engineer",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Bengaluru",
-   "posted": "2026-12-04",
-   "url": "https://careers.unitedhealthgroup.com/job/bengaluru/senior-ai-ml-engineer/34088/96936504608",
-   "exp": [
-    12,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Agents",
-     "MLOps",
-     "LLMs",
-     "RAG",
-     "Generative AI",
-     "AWS"
-    ],
-    "needs": [
-     "Bachelor's degree in Computer Science, Engineering, Artificial Intelligence, Data Science, or related field; Master's degree preferred",
-     "12+ years of software engineering, AI engineering, platform engineering, or backend systems development experience",
-     "Experience building and deploying AI/ML solutions into production environments"
-    ]
-   }
-  },
-  {
    "title": "Senior Applied Scientist, Amazon Supply Chain Services",
    "company": "Amazon",
    "location": "Gurugram",
@@ -519,32 +576,6 @@
     "needs": [
      "Required Skills & Qualifications The candidate should have 3–5 years of professional engineering experience building and deploying production software systems across…",
      "For GenAI and agentic frameworks, the candidate should have hands-on experience with LLM APIs (OpenAI, Anthropic Claude, Gemini, and open-source models)."
-    ]
-   }
-  },
-  {
-   "title": "AI/ML Engineer",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Bengaluru",
-   "posted": "2026-12-03",
-   "url": "https://careers.unitedhealthgroup.com/job/bengaluru/ai-ml-engineer/34088/93992038320",
-   "exp": [
-    4,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "MLOps",
-     "GCP",
-     "Azure",
-     "LLMs",
-     "Generative AI",
-     "Transformers"
-    ],
-    "needs": [
-     "4+ years of experience in AIML engineering and research.",
-     "Experience with experiment tracking tools (e.g., Weights & Biases, MLflow)."
     ]
    }
   },
@@ -867,33 +898,6 @@
     null
    ],
    "exp_from": "jd"
-  },
-  {
-   "title": "Lead AI/ML Engineer - Databricks , Java",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Bengaluru",
-   "posted": "2026-12-02",
-   "url": "https://careers.unitedhealthgroup.com/job/bengaluru/lead-ai-ml-engineer-databricks-java/34088/104107939168",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Azure",
-     "Databricks",
-     "Snowflake",
-     "Spark",
-     "Optimisation",
-     "Python"
-    ],
-    "needs": [
-     "5+ years of experience designing, implementing, and integrating enterprise data solutions spanning data engineering, cloud platforms, system integration, solution…",
-     "5+ years of hands-on experience with modern data platforms , Databricks, Snowflake, and/or Microsoft Fabric , including lakehouse design, warehouse modeling, semantic…",
-     "5+ years of hands-on experience architecting and implementing solutions on public cloud platforms such as Azure, AWS, or Google Cloud"
-    ]
-   }
   },
   {
    "title": "Manager, Applied AI Architects (India)",
@@ -1550,57 +1554,6 @@
      "3+ years of scientists or machine learning engineers management experience",
      "6+ years of building machine learning models or developing algorithms for business application experience",
      "Knowledge of ML, NLP, Information Retrieval and Analytics"
-    ]
-   }
-  },
-  {
-   "title": "Silicon AI/ML lead Hardware Architect, Google Cloud",
-   "company": "Google",
-   "location": "Bengaluru",
-   "posted": "2026-11-30",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/124753167664456390",
-   "exp": [
-    10,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "GCP",
-     "Python",
-     "C++"
-    ],
-    "needs": [
-     "Bachelor's degree in Electrical Engineering, Computer Engineering, Computer Science, a related field, or equivalent practical experience.",
-     "10 years of experience in architecture and micro-architecture design of graphics or Machine Learning (ML) or Ethernet/ROCE/UAL/NVlink scaleup/out fabrics or managing Low…",
-     "15 years of experience working with software teams optimizing the hardware/software interface."
-    ]
-   }
-  },
-  {
-   "title": "Engineering Manager, Cloud ML Compute Services",
-   "company": "Google",
-   "location": "Hyderabad",
-   "posted": "2026-11-30",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/133478891942486726",
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "GCP",
-     "RAG",
-     "Generative AI",
-     "NLP",
-     "Prompt engineering",
-     "Search and ranking"
-    ],
-    "needs": [
-     "8 years of experience in an Infrastructure-as-a-Service (IaaS) or Platform-as-a-Service (PaaS) sales role.",
-     "5 years of experience in software engineering leadership in ML Infrastructure, ML, or product-focused AI.",
-     "5 years of experience with large-scale distributed systems."
     ]
    }
   }
