@@ -1,8 +1,62 @@
 {
  "updated": "2026-12-08",
  "days": 7,
- "count": 67,
+ "count": 69,
  "jobs": [
+  {
+   "title": "Senior Manager, Data Science — Compass (Payments Intelligence)",
+   "company": "Walmart Global Tech",
+   "location": "2 locations in India",
+   "posted": "2026-12-08",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/Senior-Manager--Data-Science---Compass--Payments-Intelligence-_R-2721784",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "MLOps",
+     "A/B testing",
+     "Optimisation",
+     "LLMs",
+     "Agents"
+    ],
+    "needs": [
+     "Extensive, hands-on experience in data science, applied statistics, and machine learning — including supervised, unsupervised, and deep learning techniques — with a…",
+     "Bachelor's degree in Computer Science, Statistics, Mathematics, Data Science, Engineering, or related quantitative field and 6 years' experience in data science, machine…",
+     "8 years' experience in data science, machine learning, or a related area, including 2 years' people management or technical leadership experience."
+    ]
+   },
+   "exp": [
+    6,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "STAFF, DATA SCIENTIST",
+   "company": "Walmart Global Tech",
+   "location": "Bengaluru",
+   "posted": "2026-12-08",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--DATA-SCIENTIST_R-2697734",
+   "jd": {
+    "skills": [
+     "Generative AI",
+     "Statistics",
+     "Optimisation",
+     "LLMs",
+     "NLP",
+     "Computer vision"
+    ],
+    "needs": [
+     "PhD with >5 years of relevant experience / 4-year bachelor’s degree with > 10 years of experience / Master’s degree with > 8 years of experience. Educational…",
+     "Demonstrated history of strong hands-on experience in AI/ML modeling",
+     "Past experience in building Vision based models"
+    ]
+   },
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd"
+  },
   {
    "title": "Director - Data Science",
    "company": "Tredence",
@@ -101,6 +155,7 @@
    "location": "Bengaluru",
    "posted": "2026-12-08",
    "url": "https://careers.unitedhealthgroup.com/job/bengaluru/data-scientist/34088/104331573440",
+   "exp_from": "none",
    "jd": {
     "skills": [
      "Statistics",
@@ -115,8 +170,7 @@
      "Experience in Data Science, Machine Learning, Analytics, or a related field",
      "Familiarity with data visualization tools such as Power BI, Tableau, or Matplotlib"
     ]
-   },
-   "exp_from": "none"
+   }
   },
   {
    "title": "AI or ML Engineer",
@@ -124,6 +178,11 @@
    "location": "Hyderabad",
    "posted": "2026-12-08",
    "url": "https://careers.unitedhealthgroup.com/job/hyderabad/ai-or-ml-engineer/34088/101972236512",
+   "exp": [
+    15,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Azure",
@@ -138,12 +197,7 @@
      "Hands-on expertise with: Lang Chain, Lang Graph and MCP (Model Context Protocol)",
      "Experience with RAG architecture, including Vector storage and retrieval, Embedding pipelines, Query routing and relevance tuning"
     ]
-   },
-   "exp": [
-    15,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Lead Software Engineer- AI Agent Developer",
@@ -187,6 +241,11 @@
    "location": "Chennai",
    "posted": "2026-12-08",
    "url": "https://careers.bankofamerica.com/en-us/job-detail/26038301/data-scientist-i-a-gbs-ind-chennai-india",
+   "exp": [
+    6,
+    9
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Statistics",
@@ -201,12 +260,7 @@
      "Proficiency in programming languages such as SQL, Python, or R",
      "Knowledge of databases and SQL language for Oracle, and Hive/Impala"
     ]
-   },
-   "exp": [
-    6,
-    9
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Applied Scientist II, Risk and Compliance Solutions (RCS)",
