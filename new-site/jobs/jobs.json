@@ -1,13 +1,200 @@
 {
  "updated": "2026-12-08",
  "days": 7,
- "count": 61,
+ "count": 69,
  "jobs": [
+  {
+   "title": "Director - Data Science",
+   "company": "Tredence",
+   "location": "Bengaluru",
+   "posted": "2026-12-08",
+   "url": "https://tredence.ripplehire.com/candidate/?token=rzuz0vttMaz0VxxVzDiY&source=CAREERSITE#detail/job/929263",
+   "jd": {},
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "title"
+  },
+  {
+   "title": "Staff Data Scientist",
+   "company": "Swiggy",
+   "location": "Bengaluru",
+   "posted": "2026-12-08",
+   "url": "https://jobs.smartrecruiters.com/swiggy/6000000001636516",
+   "jd": {
+    "skills": [
+     "PyTorch",
+     "Generative AI",
+     "Deep learning",
+     "MLOps",
+     "A/B testing",
+     "Causal inference"
+    ],
+    "needs": [
+     "Risk/Fraud: graph-based models (e.g., entity graphs, GNNs for fraud rings), classical ML (GBMs, tree ensembles, logistic regression), and deep learning frameworks such…",
+     "Hands-on experience with: Strong system design skills for low-latency, high-throughput ML platforms; fluency with Python, PySpark, PyTorch/TensorFlow, feature stores…"
+    ]
+   },
+   "exp": [
+    8,
+    12
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "DataOps / MLOps Engineer II",
+   "company": "Sigmoid",
+   "location": "Bengaluru",
+   "posted": "2026-12-08",
+   "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8936127002",
+   "jd": {
+    "skills": [
+     "MLOps",
+     "Python",
+     "AWS",
+     "GCP",
+     "Agents",
+     "LLMs"
+    ],
+    "needs": [
+     "Role Overview We are looking for a skilled DataOps / MLOps Engineer with 4–5 years of experience in building, deploying, and managing end-to-end Machine Learning and…",
+     "Hands-on experience with Git, GitHub/GitLab, branching strategies, and CI/CD pipelines."
+    ]
+   },
+   "exp": [
+    4,
+    5
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Lead Software Engineer- AI Agent Developer",
+   "company": "JPMorgan Chase",
+   "location": "Bengaluru",
+   "posted": "2026-12-08",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804197",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "Agents",
+     "Vector databases",
+     "Python",
+     "Optimisation",
+     "Java"
+    ],
+    "needs": [
+     "8+ years of software engineering experience, including leading design and delivery of large-scale production systems.",
+     "Demonstrated experience building and operating LLM/agentic systems in production with strict latency and reliability requirements.",
+     "Strong understanding of foundation models, LLM behavior, prompting strategies, and tool-augmented generation patterns."
+    ]
+   },
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Data Scientist_Gen AI",
+   "company": "EXL",
+   "location": "Gurugram",
+   "posted": "2026-12-08",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/20602",
+   "jd": {},
+   "exp_from": "none"
+  },
+  {
+   "title": "Data Scientist",
+   "company": "EXL",
+   "location": "Bengaluru",
+   "posted": "2026-12-08",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/21795",
+   "jd": {
+    "skills": [
+     "Statistics"
+    ],
+    "needs": [
+     "Bachelor's/Master's in Engineering 2-5 years Data Scientists design and implement data analysis processes to derive actionable insights."
+    ]
+   },
+   "exp": [
+    2,
+    5
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Applied Scientist II, Risk and Compliance Solutions (RCS)",
+   "company": "Amazon",
+   "location": "Bengaluru",
+   "posted": "2026-12-08",
+   "url": "https://www.amazon.jobs/en/jobs/10621955/applied-scientist-ii-risk-and-compliance-solutions-rcs",
+   "jd": {
+    "skills": [
+     "Generative AI",
+     "AWS",
+     "Python",
+     "LLMs",
+     "Statistics",
+     "Optimisation"
+    ],
+    "needs": [
+     "3+ years of building models for business application experience",
+     "Experience in patents or publications at top-tier peer-reviewed conferences or journals",
+     "Experience in any of the following areas: algorithms and data structures, parsing, numerical optimization, data mining, parallel and distributed computing…"
+    ]
+   },
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Data Scientist II, Risk and Compliance Solutions (RCS)",
+   "company": "Amazon",
+   "location": "Bengaluru",
+   "posted": "2026-12-08",
+   "url": "https://www.amazon.jobs/en/jobs/10621957/data-scientist-ii-risk-and-compliance-solutions-rcs",
+   "jd": {
+    "skills": [
+     "Python",
+     "AWS",
+     "Generative AI",
+     "Statistics",
+     "SQL"
+    ],
+    "needs": [
+     "2+ years of data scientist experience",
+     "3+ years of data querying languages (e.g. SQL), scripting languages (e.g. Python) or statistical/mathematical software (e.g. R, SAS, Matlab, etc.) experience",
+     "3+ years of machine learning/statistical modeling data analysis tools and techniques, and parameters that affect their performance experience"
+    ]
+   },
+   "exp": [
+    2,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Director - Data Science (BFSI)",
+   "company": "Tredence",
+   "location": "Bengaluru",
+   "posted": "2026-12-07",
+   "url": "https://tredence.ripplehire.com/candidate/?token=rzuz0vttMaz0VxxVzDiY&source=CAREERSITE#detail/job/905300",
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "title",
+   "jd": {}
+  },
   {
    "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
    "company": "Salesforce",
    "location": "2 locations in India",
-   "posted": "2026-12-08",
+   "posted": "2026-12-07",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
    "exp": [
     10,
@@ -29,42 +216,6 @@
      "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
     ]
    }
-  },
-  {
-   "title": "Data Scientist II, Competitive Intellegence",
-   "company": "Expedia",
-   "location": "2 locations in India",
-   "posted": "2026-12-08",
-   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Competitive-Intellegence_R-111780",
-   "exp": [
-    2,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "Python",
-     "SQL"
-    ],
-    "needs": [
-     "Relevant experience in data science, analytics, or a related quantitative role; typically 2+ years of relevant experience or equivalent demonstrated capability.",
-     "Bachelor’s or master’s degree in a quantitative discipline, or equivalent practical experience."
-    ]
-   }
-  },
-  {
-   "title": "Director - Data Science (BFSI)",
-   "company": "Tredence",
-   "location": "Bengaluru",
-   "posted": "2026-12-07",
-   "url": "https://tredence.ripplehire.com/candidate/?token=rzuz0vttMaz0VxxVzDiY&source=CAREERSITE#detail/job/905300",
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "title",
-   "jd": {}
   },
   {
    "title": "Lead AI/ ML Engineer",
@@ -134,6 +285,29 @@
    "jd": {
     "skills": [
      "MLOps"
+    ]
+   }
+  },
+  {
+   "title": "Data Scientist II, Competitive Intellegence",
+   "company": "Expedia",
+   "location": "2 locations in India",
+   "posted": "2026-12-07",
+   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Competitive-Intellegence_R-111780",
+   "exp": [
+    2,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "Python",
+     "SQL"
+    ],
+    "needs": [
+     "Relevant experience in data science, analytics, or a related quantitative role; typically 2+ years of relevant experience or equivalent demonstrated capability.",
+     "Bachelor’s or master’s degree in a quantitative discipline, or equivalent practical experience."
     ]
    }
   },
@@ -214,7 +388,7 @@
    "title": "Data Scientist III - Product Analytics: Payments, Orders & Reservations",
    "company": "Expedia",
    "location": "Gurugram",
-   "posted": "2026-12-06",
+   "posted": "2026-12-05",
    "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Data-Scientist-III---Product-Analytics--Payments--Orders---Reservations_R-111402-1",
    "exp": [
     5,
@@ -236,6 +410,15 @@
      "Strong proficiency in SQL and Python, including experience with data extraction, transformation, statistical analysis, modeling, automation, and large, multisource…"
     ]
    }
+  },
+  {
+   "title": "Gen AI Engineer",
+   "company": "Siemens Healthineers",
+   "location": "India",
+   "posted": "2026-12-04",
+   "url": "https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/PUN-MIC-T-4/SW-AI-Engineer_R-31941",
+   "jd": {},
+   "exp_from": "none"
   },
   {
    "title": "Senior AI/ML Engineer",
@@ -562,31 +745,6 @@
      "BE/B. Tech, ME/MS or PhD degree in Computer Science, or Machine learning related field.",
      "Strong hands-on skills in Python, Pydantic, FastAPI, LangGraph, and Vector Databases for building RAG based AI agent solutions integrating with multi-agent orchestration…",
      "Experience with LLMs integration, prompt/context engineering, AI Agent frameworks like Langchain/LangGraph, Autogen, MCPs, A2A."
-    ]
-   }
-  },
-  {
-   "title": "Data Scientist III – Loyalty Analytics",
-   "company": "Expedia",
-   "location": "Bengaluru",
-   "posted": "2026-12-03",
-   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-III---Loyalty-Analytics_R-111579-1",
-   "exp": [
-    2,
-    4
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "SQL",
-     "Python",
-     "Optimisation"
-    ],
-    "needs": [
-     "PhD, Masters or Bachelors (pref for Mathematics or Scientific degree) with 2-4 years work experience",
-     "Familiar with common charting packages used in scripting languages like R/python (e.g. ggplot, plotly) and seeks out alternatives when needed.",
-     "Can write new / understand existing advanced SQL such as creating views and tables, use of partitions, advanced SQL functions (e.g. RANK() Over, PARTITION BY), and is…"
     ]
    }
   },
@@ -1038,7 +1196,7 @@
    }
   },
   {
-   "title": "Senior Data Scientist",
+   "title": "Senior Operational Data Scientist",
    "company": "Microsoft",
    "location": "Bengaluru",
    "posted": "2026-12-01",
