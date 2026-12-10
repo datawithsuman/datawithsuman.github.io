@@ -1,34 +1,154 @@
 {
  "updated": "2026-12-10",
  "days": 7,
- "count": 52,
+ "count": 54,
  "jobs": [
   {
-   "title": "Data Scientist II, Artificial Intelligence",
-   "company": "Expedia",
+   "title": "SENIOR, DATA SCIENTIST",
+   "company": "Walmart Global Tech",
    "location": "Bengaluru",
    "posted": "2026-12-10",
-   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Artificial-Intelligence_R-111736",
-   "exp": [
-    2,
-    5
-   ],
-   "exp_from": "jd",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--DATA-SCIENTIST_R-2727691",
    "jd": {
     "skills": [
-     "A/B testing",
-     "Python",
-     "SQL",
      "LLMs",
-     "Generative AI",
-     "Prompt engineering"
+     "Fine-tuning",
+     "Statistics",
+     "A/B testing",
+     "Optimisation",
+     "Generative AI"
     ],
     "needs": [
-     "2–5 years of experience in Data Science, Applied AI, or a related role",
-     "Proven experience building and deploying AI or data-driven solutions that delivered measurable business impact",
-     "Bachelor’s or Master’s degree in Computer Science, Data Science, Statistics, Mathematics, Engineering, or a related quantitative field"
+     "Strong hands-on expertise in Python, machine learning, deep learning, NLP, information retrieval, computer vision, multimodal AI, and model evaluation.",
+     "Experience with distributed training and inference, large-scale model serving, and massively parallel GPU systems; ability to use AI coding assistants effectively and…",
+     "4+ years of experience building machine learning models or developing algorithms for business applications."
     ]
-   }
+   },
+   "exp": [
+    4,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "AI/ML Engineer, Cloud Experience - Multiple Locations",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Chennai",
+   "posted": "2026-12-10",
+   "url": "https://careers.unitedhealthgroup.com/job/chennai/ai-ml-engineer-cloud-experience-multiple-locations/34088/104419517024",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "Python",
+     "Docker",
+     "AWS",
+     "GCP",
+     "Azure"
+    ],
+    "needs": [
+     "5+ years of experience in Python programming",
+     "3+ years of hands-on experience in modern cloud infrastructure (AWS, Azure or Google. GCP is a plus)",
+     "3+ years of experience working with various AI/ML infrastructure, tools and platforms across the full stack of AI/ML technology"
+    ]
+   },
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Senior Data Scientist - Python, ML, LLM",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Noida",
+   "posted": "2026-12-10",
+   "url": "https://careers.unitedhealthgroup.com/job/noida/senior-data-scientist-python-ml-llm/34088/104419517008",
+   "jd": {
+    "skills": [
+     "Generative AI",
+     "LLMs",
+     "NLP",
+     "Spark",
+     "Python",
+     "RAG"
+    ],
+    "needs": [
+     "Bachelor's or Master's degree in Engineering, Computer Science, Statistics, Mathematics, Economics, or related quantitative discipline, or equivalent practical experience",
+     "5+ years of hands-on experience in Data Science, AI/ML, or Advanced Analytics roles",
+     "Solid hands-on experience with Spark, Hive, Databricks, and distributed data processing"
+    ]
+   },
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "AI or ML Engineer",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Hyderabad",
+   "posted": "2026-12-10",
+   "url": "https://careers.unitedhealthgroup.com/job/hyderabad/ai-or-ml-engineer/34088/103973035264",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "RAG",
+     "Agents",
+     "Python",
+     "Docker",
+     "AWS"
+    ],
+    "needs": [
+     "Bachelor's degree or higher in computer science engineering. Overall 7+ years of experience in AI ML roles",
+     "Experience in implementing real projects and developing AI Agents using Gen AI, Fine tuning LLMs , RAG",
+     "Experience in AIDLC framework and AI tools like Claude, Codex, CoPilot etc."
+    ]
+   },
+   "exp": [
+    7,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Principal Data Science Manager",
+   "company": "Microsoft",
+   "location": "Hyderabad",
+   "posted": "2026-12-10",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557131055",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "Optimisation",
+     "A/B testing",
+     "Causal inference",
+     "Python",
+     "SQL"
+    ],
+    "needs": [
+     "Doctorate in Data Science, Mathematics, Statistics, Econometrics, Economics, Operations Research, Computer Science, or related field AND 3+ years data-science experience…",
+     "OR Master's Degree in Data Science, Mathematics, Statistics, Econometrics, Economics, Operations Research, Computer Science, or related field AND 5+ years data-science…"
+    ]
+   },
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Applied Scientist I, Amazon Supply Chain Services",
+   "company": "Amazon",
+   "location": "Gurugram",
+   "posted": "2026-12-10",
+   "url": "https://www.amazon.jobs/en/jobs/10624110/applied-scientist-i-amazon-supply-chain-services",
+   "jd": {},
+   "exp": [
+    0,
+    2
+   ],
+   "exp_from": "title"
   },
   {
    "title": "Applied Scientist II",
@@ -114,6 +234,11 @@
    "location": "Noida",
    "posted": "2026-12-09",
    "url": "https://careers.unitedhealthgroup.com/job/noida/lead-data-scientist-ai-or-ml-python-sql-databricks-spark/34088/104404768976",
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Optimisation",
@@ -128,12 +253,7 @@
      "8+ years of experience in healthcare analytics, business intelligence, data science, or advanced analytics with demonstrated success delivering data-driven business…",
      "5+ years of leadership experience managing analytics, data science, or AI/ML teams and leading cross-functional initiatives"
     ]
-   },
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Software Engineer, ML Infrastructure, PhD, Early Career, 2027",
@@ -182,6 +302,33 @@
      "8 years of experience in software development.",
      "5 years of experience in a people management, supervision/team leadership role.",
      "5 years of experience in a technical leadership role; overseeing projects."
+    ]
+   }
+  },
+  {
+   "title": "Data Scientist II, Artificial Intelligence",
+   "company": "Expedia",
+   "location": "Bengaluru",
+   "posted": "2026-12-09",
+   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Artificial-Intelligence_R-111736",
+   "exp": [
+    2,
+    5
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "A/B testing",
+     "Python",
+     "SQL",
+     "LLMs",
+     "Generative AI",
+     "Prompt engineering"
+    ],
+    "needs": [
+     "2–5 years of experience in Data Science, Applied AI, or a related role",
+     "Proven experience building and deploying AI or data-driven solutions that delivered measurable business impact",
+     "Bachelor’s or Master’s degree in Computer Science, Data Science, Statistics, Mathematics, Engineering, or a related quantitative field"
     ]
    }
   },
@@ -244,6 +391,11 @@
    "location": "2 locations in India",
    "posted": "2026-12-08",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/Senior-Manager--Data-Science---Compass--Payments-Intelligence-_R-2721784",
+   "exp": [
+    6,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Statistics",
@@ -258,12 +410,7 @@
      "Bachelor's degree in Computer Science, Statistics, Mathematics, Data Science, Engineering, or related quantitative field and 6 years' experience in data science, machine…",
      "8 years' experience in data science, machine learning, or a related area, including 2 years' people management or technical leadership experience."
     ]
-   },
-   "exp": [
-    6,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "STAFF, DATA SCIENTIST",
@@ -271,6 +418,11 @@
    "location": "Bengaluru",
    "posted": "2026-12-08",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--DATA-SCIENTIST_R-2697734",
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Generative AI",
@@ -285,12 +437,7 @@
      "Demonstrated history of strong hands-on experience in AI/ML modeling",
      "Past experience in building Vision based models"
     ]
-   },
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Director - Data Science",
@@ -332,31 +479,31 @@
    }
   },
   {
-   "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
-   "company": "Salesforce",
+   "title": "Staff Machine Learning Engineer, Fraud (Crypto & Debit Card)",
+   "company": "PayPal",
    "location": "2 locations in India",
    "posted": "2026-12-08",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
-   "exp": [
-    10,
-    null
-   ],
-   "exp_from": "jd",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Staff-Machine-Learning-Engineer--Fraud--Crypto---Debit-Card-_R0139151",
    "jd": {
     "skills": [
-     "Fine-tuning",
-     "LLMs",
-     "Optimisation",
-     "Agents",
-     "Python",
-     "PyTorch"
+     "PyTorch",
+     "TensorFlow",
+     "scikit-learn",
+     "AWS",
+     "GCP",
+     "Azure"
     ],
     "needs": [
-     "10+ years of software engineering experience, including technical leadership on production systems.",
-     "Strong Python engineering experience building and maintaining reliable production systems.",
-     "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
+     "5+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience.",
+     "5+ years relevant experience and a Bachelor’s degree OR any equivalent combination of education and experience.",
+     "Familiarity with card network ecosystems (Visa/Mastercard authorization flows, chargebacks, dispute rules) and debit-specific regulations such as Reg E."
     ]
-   }
+   },
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd"
   },
   {
    "title": "Lead AI/ML Engineer - Databricks , Java",
@@ -386,29 +533,6 @@
    }
   },
   {
-   "title": "Data Scientist",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Bengaluru",
-   "posted": "2026-12-08",
-   "url": "https://careers.unitedhealthgroup.com/job/bengaluru/data-scientist/34088/104331573440",
-   "exp_from": "none",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "Python",
-     "SQL",
-     "PyTorch",
-     "TensorFlow",
-     "scikit-learn"
-    ],
-    "needs": [
-     "Bachelor's degree in Computer Science, Data Science, Statistics, Mathematics, Engineering, or a related quantitative field",
-     "Experience in Data Science, Machine Learning, Analytics, or a related field",
-     "Familiarity with data visualization tools such as Power BI, Tableau, or Matplotlib"
-    ]
-   }
-  },
-  {
    "title": "AI or ML Engineer",
    "company": "Optum (UnitedHealth Group)",
    "location": "Hyderabad",
@@ -432,33 +556,6 @@
      "Graduate or Postgraduate in Computer Science /Engineering/Science or related field, B.Tech./MCA/Graduation (15+ years of formal education, Correspondence courses are not…",
      "Hands-on expertise with: Lang Chain, Lang Graph and MCP (Model Context Protocol)",
      "Experience with RAG architecture, including Vector storage and retrieval, Embedding pipelines, Query routing and relevance tuning"
-    ]
-   }
-  },
-  {
-   "title": "Lead Software Engineer- AI Agent Developer",
-   "company": "JPMorgan Chase",
-   "location": "Bengaluru",
-   "posted": "2026-12-08",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804197",
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "Agents",
-     "Vector databases",
-     "Python",
-     "Optimisation",
-     "Java"
-    ],
-    "needs": [
-     "8+ years of software engineering experience, including leading design and delivery of large-scale production systems.",
-     "Demonstrated experience building and operating LLM/agentic systems in production with strict latency and reliability requirements.",
-     "Strong understanding of foundation models, LLM behavior, prompting strategies, and tool-augmented generation patterns."
     ]
    }
   },
@@ -563,6 +660,59 @@
    ],
    "exp_from": "title",
    "jd": {}
+  },
+  {
+   "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
+   "company": "Salesforce",
+   "location": "2 locations in India",
+   "posted": "2026-12-07",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "Fine-tuning",
+     "LLMs",
+     "Optimisation",
+     "Agents",
+     "Python",
+     "PyTorch"
+    ],
+    "needs": [
+     "10+ years of software engineering experience, including technical leadership on production systems.",
+     "Strong Python engineering experience building and maintaining reliable production systems.",
+     "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
+    ]
+   }
+  },
+  {
+   "title": "Senior Data Science Engineer",
+   "company": "Sabre",
+   "location": "Bengaluru",
+   "posted": "2026-12-07",
+   "url": "https://sabre.wd1.myworkdayjobs.com/SabreJobs/job/Bengaluru-Karnataka-India/Senior-Data-Science-Engineer_JR108346",
+   "jd": {
+    "skills": [
+     "Optimisation",
+     "GCP",
+     "Agents",
+     "MLOps",
+     "Python",
+     "LLMs"
+    ],
+    "needs": [
+     "and Education Requirements: Minimum 4 years of related experience in Data Science, AI Engineering, or Operations Research.",
+     "Advanced Degree (Masters/PhD preferred) in Mathematics, Machine Learning, Statistics, Computer Science, or Physics with a strong research background and a proven track…"
+    ]
+   },
+   "exp": [
+    4,
+    null
+   ],
+   "exp_from": "jd"
   },
   {
    "title": "Lead AI/ ML Engineer",
@@ -687,7 +837,7 @@
    "title": "Data Scientist III - Product Analytics: Payments, Orders & Reservations",
    "company": "Expedia",
    "location": "Gurugram",
-   "posted": "2026-12-06",
+   "posted": "2026-12-05",
    "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Data-Scientist-III---Product-Analytics--Payments--Orders---Reservations_R-111402-1",
    "exp": [
     5,
@@ -772,15 +922,6 @@
      "Experience with large scale distributed systems such as Hadoop, Spark etc."
     ]
    }
-  },
-  {
-   "title": "Python Full Stack and AI Engineer",
-   "company": "Tredence",
-   "location": "Bengaluru",
-   "posted": "2026-12-03",
-   "url": "https://tredence.ripplehire.com/candidate/?token=rzuz0vttMaz0VxxVzDiY&source=CAREERSITE#detail/job/926019",
-   "exp_from": "none",
-   "jd": {}
   },
   {
    "title": "Sr AI Architect",
@@ -1086,63 +1227,6 @@
      "Experience with computer skills, including proficiency in MS Office (Word, Excel, PowerPoint)"
     ]
    }
-  },
-  {
-   "title": "Manager, Applied AI Architects (India)",
-   "company": "OpenAI",
-   "location": "Bengaluru, Mumbai, Delhi · Remote",
-   "posted": "2026-12-02",
-   "url": "https://jobs.ashbyhq.com/openai/66421a9a-d7be-4a42-84a2-4aea105a45ee",
-   "exp": [
-    10,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Agents"
-    ],
-    "needs": [
-     "Bring 10+ years of experience in customer-facing technical roles such as solutions architecture, solutions engineering, technical account leadership, AI deployment, or…",
-     "Have 4+ years of people-management experience hiring, coaching, and developing high-performing customer-facing technical teams."
-    ]
-   }
-  },
-  {
-   "title": "Applied Scientist II - Machine Learning",
-   "company": "Microsoft",
-   "location": "Hyderabad",
-   "posted": "2026-12-02",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557045191",
-   "exp": [
-    2,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "Python",
-     "MLOps"
-    ],
-    "needs": [
-     "Bachelor's Degree in Statistics, Econometrics, Computer Science, Electrical or Computer Engineering, or related field AND 2+ years related experience (e.g., statistics…",
-     "OR Master's Degree in Statistics, Econometrics, Computer Science, Electrical or Computer Engineering, or related field AND 1+ year(s) related experience (e.g.…"
-    ]
-   }
-  },
-  {
-   "title": "Software Engineering - Data, Lakehouse and AI Data Platform Engineer-Bangalore-Associate",
-   "company": "Goldman Sachs",
-   "location": "Bengaluru",
-   "posted": "2026-12-02",
-   "url": "https://higher.gs.com/roles/169324",
-   "exp": [
-    3,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {}
   }
  ]
 }
