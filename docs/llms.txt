@@ -231,6 +231,7 @@ Every lesson is also available as Markdown under https://aimlrounds.com/api/v1/l
 - [Agentic RAG, and When Not to Index](https://aimlrounds.com/api/v1/lessons/ai-engineering/agentic-rag.md): Should your RAG be an agent? When do you skip the index altogether?
 - [Permissions and Poisoning in RAG](https://aimlrounds.com/api/v1/lessons/ai-engineering/permissions-and-poisoning.md): How do you stop users retrieving documents they can't see, or attackers planting bad ones?
 - [Keeping an Index Current](https://aimlrounds.com/api/v1/lessons/ai-engineering/keeping-an-index-current.md): Documents change daily, and a better embedding model has come out. How do you keep your index current?
+- [RAG Interview Questions](https://aimlrounds.com/api/v1/lessons/ai-engineering/rag-interview-questions.md): 50 questions across the RAG pipeline, from indexing to security, with follow-ups.
 - [RAG: Wrong Answer, Where to Look First](https://aimlrounds.com/api/v1/lessons/ai-engineering/rag-wrong-answer.md): Your chatbot gave a confident, wrong answer. Where do you look first?
 - [RAG at Scale: Slow and Wrong](https://aimlrounds.com/api/v1/lessons/ai-engineering/rag-at-scale.md): Your RAG worked on 100 docs, but broke at 10 million. Why?
 - [RAG Practice](https://aimlrounds.com/api/v1/lessons/ai-engineering/rag-practice.md): 10 questions to work by hand: recall, MRR, fusion, memory, filters, tokens and migrations.

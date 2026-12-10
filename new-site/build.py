@@ -491,6 +491,18 @@ def practice_card(questions):
     return f'<section class="say-card practice-card" id="questions"><ol class="say-stepper many" aria-label="Questions">{stepper}</ol>{body}</section>'
 
 
+def question_list(questions):
+    """Interview question lessons: every question in order, each answer folded away."""
+    items = ""
+    for i, q in enumerate(questions, 1):
+        topic = q["label"].split(" · ", 1)[1] if " · " in q["label"] else ""
+        items += f"""<li class="iq" id="{q['id']}">
+<p class="iq-q"><span class="iq-n">{i}.</span> {q['q']}</p>{f'<p class="iq-topic">{topic}</p>' if topic else ""}
+<details class="iq-ans"><summary>Answer</summary><div class="iq-body">{q['answer']}</div></details>
+</li>"""
+    return f'<section class="iq-card" id="questions"><ol class="iq-list">{items}</ol></section>'
+
+
 def imported_lesson(l, root):
     """Returns the centre column, page contents, head tags and scripts for a moved lesson."""
     src = ml_import.read_lesson(l["src_dir"], l["slug"])
@@ -525,7 +537,7 @@ def imported_lesson(l, root):
     more_block = f"""<details class="more" id="reference"><summary>{more_title}</summary><p class="small built-from">{src['built_from']}</p>{reference}</details>"""
     eyebrow = "How to use this page" if src["questions"] else "The idea"
     if src["questions"]:
-        questions = practice_card(src["questions"])
+        questions = question_list(src["questions"]) if l["slug"].endswith("interview-questions") else practice_card(src["questions"])
     else:
         questions = interview_card("interview", "Interview question", esc(l["q"]), src["answer"])
     center += f"""<div class="lx">

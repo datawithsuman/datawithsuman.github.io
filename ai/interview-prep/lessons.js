@@ -304,6 +304,7 @@ window.LESSONS = {
           {slug: "agentic-rag",title: "Agentic RAG, and When Not to Index",sub: "Should your RAG be an agent? When do you skip the index altogether?",level: "Intermediate",mins: 20,group: "lessons"},
           {slug: "permissions-and-poisoning",title: "Permissions and Poisoning in RAG",sub: "How do you stop users retrieving documents they can't see, or attackers planting bad ones?",level: "Advanced",mins: 20,group: "lessons"},
           {slug: "keeping-an-index-current",title: "Keeping an Index Current",sub: "Documents change daily, and a better embedding model has come out. How do you keep your index current?",level: "Intermediate",mins: 18,group: "lessons"},
+          {slug: "rag-interview-questions",title: "RAG Interview Questions",sub: "50 questions across the RAG pipeline, from indexing to security, with follow-ups.",level: "Intermediate",mins: 60,group: "lessons"},
           {slug: "rag-wrong-answer",title: "RAG: Wrong Answer, Where to Look First",sub: "Your chatbot gave a confident, wrong answer. Where do you look first?",level: "Intermediate",mins: 8,group: "scenarios"},
           {slug: "rag-at-scale",title: "RAG at Scale: Slow and Wrong",sub: "Your RAG worked on 100 docs, but broke at 10 million. Why?",level: "Intermediate",mins: 8,group: "scenarios"},
           {slug: "rag-practice",title: "RAG Practice",sub: "10 questions to work by hand: recall, MRR, fusion, memory, filters, tokens and migrations.",level: "Intermediate",mins: 40,group: "scenarios"},

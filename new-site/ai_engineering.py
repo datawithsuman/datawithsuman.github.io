@@ -53,6 +53,7 @@ PARTS = [
         "agentic-rag": {"prereqs": [_a("advanced-rag"), _a("what-is-an-agent")]},
         "permissions-and-poisoning": {"prereqs": [_a("rag-end-to-end"), _a("guardrails-and-prompt-injection")]},
         "keeping-an-index-current": {"prereqs": [_a("embeddings-and-vector-indexes")]},
+        "rag-interview-questions": {"type": "interview", "prereqs": [_a("advanced-rag"), _a("grounded-answers")]},
         "rag-wrong-answer": {"type": "interview", "prereqs": [_a("rag-end-to-end")]},
         "rag-at-scale": {"type": "interview", "prereqs": [_a("rag-end-to-end"), _a("advanced-rag")]},
         "rag-practice": {"type": "interview", "prereqs": [_a("reranking-and-late-interaction"), _a("rag-evals")]},
