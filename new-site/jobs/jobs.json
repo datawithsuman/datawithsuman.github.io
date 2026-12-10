@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-10",
  "days": 7,
- "count": 54,
+ "count": 55,
  "jobs": [
   {
    "title": "SENIOR, DATA SCIENTIST",
@@ -36,6 +36,11 @@
    "location": "Chennai",
    "posted": "2026-12-10",
    "url": "https://careers.unitedhealthgroup.com/job/chennai/ai-ml-engineer-cloud-experience-multiple-locations/34088/104419517024",
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "LLMs",
@@ -50,12 +55,7 @@
      "3+ years of hands-on experience in modern cloud infrastructure (AWS, Azure or Google. GCP is a plus)",
      "3+ years of experience working with various AI/ML infrastructure, tools and platforms across the full stack of AI/ML technology"
     ]
-   },
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Senior Data Scientist - Python, ML, LLM",
@@ -63,6 +63,11 @@
    "location": "Noida",
    "posted": "2026-12-10",
    "url": "https://careers.unitedhealthgroup.com/job/noida/senior-data-scientist-python-ml-llm/34088/104419517008",
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Generative AI",
@@ -77,12 +82,7 @@
      "5+ years of hands-on experience in Data Science, AI/ML, or Advanced Analytics roles",
      "Solid hands-on experience with Spark, Hive, Databricks, and distributed data processing"
     ]
-   },
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "AI or ML Engineer",
@@ -90,6 +90,11 @@
    "location": "Hyderabad",
    "posted": "2026-12-10",
    "url": "https://careers.unitedhealthgroup.com/job/hyderabad/ai-or-ml-engineer/34088/103973035264",
+   "exp": [
+    7,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "LLMs",
@@ -104,12 +109,7 @@
      "Experience in implementing real projects and developing AI Agents using Gen AI, Fine tuning LLMs , RAG",
      "Experience in AIDLC framework and AI tools like Claude, Codex, CoPilot etc."
     ]
-   },
-   "exp": [
-    7,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Principal Data Science Manager",
@@ -117,6 +117,11 @@
    "location": "Hyderabad",
    "posted": "2026-12-10",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557131055",
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Statistics",
@@ -130,10 +135,27 @@
      "Doctorate in Data Science, Mathematics, Statistics, Econometrics, Economics, Operations Research, Computer Science, or related field AND 3+ years data-science experience…",
      "OR Master's Degree in Data Science, Mathematics, Statistics, Econometrics, Economics, Operations Research, Computer Science, or related field AND 5+ years data-science…"
     ]
+   }
+  },
+  {
+   "title": "GenAI/Agentic AI specialists",
+   "company": "Bosch",
+   "location": "Bengaluru",
+   "posted": "2026-12-10",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166471249",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "Agents",
+     "LangChain",
+     "RAG",
+     "Transformers",
+     "Azure"
+    ]
    },
    "exp": [
-    3,
-    null
+    5,
+    8
    ],
    "exp_from": "jd"
   },
@@ -143,12 +165,12 @@
    "location": "Gurugram",
    "posted": "2026-12-10",
    "url": "https://www.amazon.jobs/en/jobs/10624110/applied-scientist-i-amazon-supply-chain-services",
-   "jd": {},
    "exp": [
     0,
     2
    ],
-   "exp_from": "title"
+   "exp_from": "title",
+   "jd": {}
   },
   {
    "title": "Applied Scientist II",
