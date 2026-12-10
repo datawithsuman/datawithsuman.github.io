@@ -956,7 +956,10 @@ body.rm-open { overflow: hidden; }
 @media (max-width: 900px) { .sqa-pos { display: none; } }
 
 /* Interview question lessons: one list, answers folded */
-.iq-card { margin: 8px 0 24px; }
+.iq-card { margin: 8px 0 24px; height: min(70vh, 720px); overflow-y: auto; overscroll-behavior: contain; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card); padding: 0 20px; scrollbar-gutter: stable; }
+.iq-card .iq:first-child { border-top: 0; }
+.iq-card .iq:last-child { border-bottom: 0; }
+.iq-card .iq-ans { background: var(--bg); }
 .iq-list { list-style: none; padding: 0; margin: 0; }
 .iq { border-top: 1px solid var(--line); padding: 18px 0; }
 .iq:last-child { border-bottom: 1px solid var(--line); }
