@@ -1,14 +1,46 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "days": 7,
- "count": 58,
+ "count": 52,
  "jobs": [
+  {
+   "title": "Data Scientist II, Artificial Intelligence",
+   "company": "Expedia",
+   "location": "Bengaluru",
+   "posted": "2026-12-10",
+   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Artificial-Intelligence_R-111736",
+   "exp": [
+    2,
+    5
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "A/B testing",
+     "Python",
+     "SQL",
+     "LLMs",
+     "Generative AI",
+     "Prompt engineering"
+    ],
+    "needs": [
+     "2–5 years of experience in Data Science, Applied AI, or a related role",
+     "Proven experience building and deploying AI or data-driven solutions that delivered measurable business impact",
+     "Bachelor’s or Master’s degree in Computer Science, Data Science, Statistics, Mathematics, Engineering, or a related quantitative field"
+    ]
+   }
+  },
   {
    "title": "Applied Scientist II",
    "company": "Swiggy",
    "location": "Bengaluru",
    "posted": "2026-12-09",
    "url": "https://jobs.smartrecruiters.com/swiggy/6000000001640114",
+   "exp": [
+    3,
+    5
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Optimisation",
@@ -20,12 +52,7 @@
      "3 to 5 years of industry/research lab experience",
      "Masters degree in areas related to Applied Mathematics, Machine Learning, Statistics"
     ]
-   },
-   "exp": [
-    3,
-    5
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Senior AI ML Engineer with Databricks Experience",
@@ -33,6 +60,11 @@
    "location": "Hyderabad",
    "posted": "2026-12-09",
    "url": "https://careers.unitedhealthgroup.com/job/hyderabad/senior-ai-ml-engineer-with-databricks-experience/34088/104057297280",
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Databricks",
@@ -47,12 +79,7 @@
      "3+ years of hands-on experience with the Databricks platform, including notebooks, Lakeflow Jobs, Delta Lake, Unity Catalog, MLflow and Model Serving",
      "Hands-on experience with scikit-learn, XGBoost or LightGBM, and PyTorch or TensorFlow"
     ]
-   },
-   "exp": [
-    3,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Associate AI/ML Engineer",
@@ -82,11 +109,39 @@
    }
   },
   {
+   "title": "Lead Data Scientist - AI or ML, Python, SQL, Databricks, Spark",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Noida",
+   "posted": "2026-12-09",
+   "url": "https://careers.unitedhealthgroup.com/job/noida/lead-data-scientist-ai-or-ml-python-sql-databricks-spark/34088/104404768976",
+   "jd": {
+    "skills": [
+     "Optimisation",
+     "Generative AI",
+     "Time series",
+     "Python",
+     "SQL",
+     "Spark"
+    ],
+    "needs": [
+     "Bachelor's degree Computer Science, Software engineering, Data engineering, AI/ML experience (in addition to the required experience years listed below)",
+     "8+ years of experience in healthcare analytics, business intelligence, data science, or advanced analytics with demonstrated success delivering data-driven business…",
+     "5+ years of leadership experience managing analytics, data science, or AI/ML teams and leading cross-functional initiatives"
+    ]
+   },
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
    "title": "Software Engineer, ML Infrastructure, PhD, Early Career, 2027",
    "company": "Google",
    "location": "Bengaluru",
    "posted": "2026-12-09",
    "url": "https://www.google.com/about/careers/applications/jobs/results/139786798740972230",
+   "exp_from": "none",
    "jd": {
     "skills": [
      "GCP",
@@ -101,8 +156,7 @@
      "Experience in software development for large-scale distributed systems, machine learning infrastructure, compilers, or performance optimization.",
      "Experience in Machine Learning model development and deployment frameworks (e.g., PyTorch, Tensorflow, Jax, Ray), AI accelerators (e.g., TPUs, GPUs), model architectures…"
     ]
-   },
-   "exp_from": "none"
+   }
   },
   {
    "title": "Senior Software Engineering Manager, Recommendations, Rankings, Predictions",
@@ -132,33 +186,6 @@
    }
   },
   {
-   "title": "Data Scientist II, Artificial Intelligence",
-   "company": "Expedia",
-   "location": "Bengaluru",
-   "posted": "2026-12-09",
-   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Artificial-Intelligence_R-111736",
-   "exp": [
-    2,
-    5
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "A/B testing",
-     "Python",
-     "SQL",
-     "LLMs",
-     "Generative AI",
-     "Prompt engineering"
-    ],
-    "needs": [
-     "2–5 years of experience in Data Science, Applied AI, or a related role",
-     "Proven experience building and deploying AI or data-driven solutions that delivered measurable business impact",
-     "Bachelor’s or Master’s degree in Computer Science, Data Science, Statistics, Mathematics, Engineering, or a related quantitative field"
-    ]
-   }
-  },
-  {
    "title": "Data Scientist",
    "company": "Bolna",
    "location": "Bengaluru",
@@ -182,8 +209,8 @@
    "location": "Hyderabad",
    "posted": "2026-12-09",
    "url": "https://jobs.apple.com/en-in/details/200698736/machine-learning-engineer-apple-ads",
-   "jd": {},
-   "exp_from": "none"
+   "exp_from": "none",
+   "jd": {}
   },
   {
    "title": "Senior Applied Scientist, AB Data Analytics and Insights",
@@ -191,12 +218,12 @@
    "location": "Hyderabad",
    "posted": "2026-12-09",
    "url": "https://www.amazon.jobs/en/jobs/10624851/senior-applied-scientist-ab-data-analytics-and-insights",
-   "jd": {},
    "exp": [
     5,
     null
    ],
-   "exp_from": "title"
+   "exp_from": "title",
+   "jd": {}
   },
   {
    "title": "Data Science Manager, Amazon Payment Products",
@@ -301,6 +328,33 @@
     "needs": [
      "Role Overview We are looking for a skilled DataOps / MLOps Engineer with 4–5 years of experience in building, deploying, and managing end-to-end Machine Learning and…",
      "Hands-on experience with Git, GitHub/GitLab, branching strategies, and CI/CD pipelines."
+    ]
+   }
+  },
+  {
+   "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
+   "company": "Salesforce",
+   "location": "2 locations in India",
+   "posted": "2026-12-08",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "Fine-tuning",
+     "LLMs",
+     "Optimisation",
+     "Agents",
+     "Python",
+     "PyTorch"
+    ],
+    "needs": [
+     "10+ years of software engineering experience, including technical leadership on production systems.",
+     "Strong Python engineering experience building and maintaining reliable production systems.",
+     "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
     ]
    }
   },
@@ -511,33 +565,6 @@
    "jd": {}
   },
   {
-   "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
-   "company": "Salesforce",
-   "location": "2 locations in India",
-   "posted": "2026-12-07",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
-   "exp": [
-    10,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Fine-tuning",
-     "LLMs",
-     "Optimisation",
-     "Agents",
-     "Python",
-     "PyTorch"
-    ],
-    "needs": [
-     "10+ years of software engineering experience, including technical leadership on production systems.",
-     "Strong Python engineering experience building and maintaining reliable production systems.",
-     "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
-    ]
-   }
-  },
-  {
    "title": "Lead AI/ ML Engineer",
    "company": "Optum (UnitedHealth Group)",
    "location": "Hyderabad",
@@ -660,7 +687,7 @@
    "title": "Data Scientist III - Product Analytics: Payments, Orders & Reservations",
    "company": "Expedia",
    "location": "Gurugram",
-   "posted": "2026-12-05",
+   "posted": "2026-12-06",
    "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Data-Scientist-III---Product-Analytics--Payments--Orders---Reservations_R-111402-1",
    "exp": [
     5,
@@ -837,31 +864,6 @@
      "Are highly proficient in Python and comfortable working across an AI application stack; experience with JavaScript, TypeScript, or another relevant language is valuable."
     ]
    }
-  },
-  {
-   "title": "Senior AI Silicon Infrastructure Engineer",
-   "company": "Microsoft",
-   "location": "Bengaluru, Hyderabad, Noida",
-   "posted": "2026-12-03",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978169",
-   "jd": {
-    "skills": [
-     "Azure",
-     "Python",
-     "Kubernetes",
-     "Docker",
-     "Optimisation"
-    ],
-    "needs": [
-     "Bachelor's degree in Electrical Engineering, Computer Engineering, Computer Science, or equivalent work experience.",
-     "6+ years of experience in CAD/EDA infrastructure, software development or DevOps engineering."
-    ]
-   },
-   "exp": [
-    6,
-    null
-   ],
-   "exp_from": "jd"
   },
   {
    "title": "Manager - AI Engineer",
@@ -1086,33 +1088,6 @@
    }
   },
   {
-   "title": "Associate Architect - Machine Learning (AWS Connect)",
-   "company": "Quantiphi",
-   "location": "Mumbai",
-   "posted": "2026-12-02",
-   "url": "https://quantiphi.wd1.myworkdayjobs.com/Careers_at_Quantiphi/job/IN-MH-Mumbai-Eureka/Associate-Architect---Machine-Learning--AWS-Connect-_RM30112026001",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "AWS",
-     "Python",
-     "Generative AI",
-     "RAG",
-     "NLP",
-     "Prompt engineering"
-    ],
-    "needs": [
-     "5+ years of experience with Amazon Connect implementation and administration",
-     "Hands-on experience with Contact Lens, Amazon Q in Connect, Customer Profiles, and Cases",
-     "Proven experience integrating Amazon Bedrock agents with Amazon Connect via AgentCore"
-    ]
-   }
-  },
-  {
    "title": "Manager, Applied AI Architects (India)",
    "company": "OpenAI",
    "location": "Bengaluru, Mumbai, Delhi · Remote",
@@ -1157,67 +1132,6 @@
    }
   },
   {
-   "title": "Associate Director - Forward Deployed Engineer/AI Engineer",
-   "company": "KPMG",
-   "location": "Bengaluru",
-   "posted": "2026-12-02",
-   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30046196",
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "title",
-   "jd": {
-    "skills": [
-     "Azure",
-     "Generative AI",
-     "Python",
-     "LLMs",
-     "AWS",
-     "RAG"
-    ],
-    "needs": [
-     "Bachelor's / Master’s degree in Computer Science, Data Science, AI/ML, or equivalent. 12&#43; years in enterprise IT/solution architecture, including 4&#43; years in…",
-     "Hands-on knowledge of LLMs, vector databases, RAG, and multi-agent systems.",
-     "Strong familiarity with regulatory frameworks and AI governance."
-    ]
-   }
-  },
-  {
-   "title": "Manager - AI/ML Engineer",
-   "company": "KPMG",
-   "location": "Bengaluru",
-   "posted": "2026-12-02",
-   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052441",
-   "exp": [
-    7,
-    null
-   ],
-   "exp_from": "title",
-   "jd": {
-    "skills": [
-     "MLOps"
-    ]
-   }
-  },
-  {
-   "title": "Manager - AI/ML Engineer",
-   "company": "KPMG",
-   "location": "Bengaluru",
-   "posted": "2026-12-02",
-   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052440",
-   "exp": [
-    7,
-    null
-   ],
-   "exp_from": "title",
-   "jd": {
-    "skills": [
-     "MLOps"
-    ]
-   }
-  },
-  {
    "title": "Software Engineering - Data, Lakehouse and AI Data Platform Engineer-Bangalore-Associate",
    "company": "Goldman Sachs",
    "location": "Bengaluru",
@@ -1229,58 +1143,6 @@
    ],
    "exp_from": "jd",
    "jd": {}
-  },
-  {
-   "title": "Senior Data Scientist",
-   "company": "Fractal Analytics",
-   "location": "3 locations in India",
-   "posted": "2026-12-02",
-   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Senior-Data-Scientist_SR-48745",
-   "jd": {
-    "skills": [
-     "Agents",
-     "LLMs",
-     "Generative AI",
-     "LangChain",
-     "Python",
-     "AWS"
-    ],
-    "needs": [
-     "8–12 years of experience in Data Science, AI, and Machine Learning.",
-     "Hands-on expertise in Agentic AI, LLMs, and Generative AI solution development.",
-     "Experience building single-agent and multi-agent systems using LangGraph, Semantic Kernel"
-    ]
-   },
-   "exp": [
-    8,
-    12
-   ],
-   "exp_from": "jd"
-  },
-  {
-   "title": "Manager, RAG/LLM Specialist",
-   "company": "EXL",
-   "location": "Gurugram",
-   "posted": "2026-12-02",
-   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/17756",
-   "exp": [
-    4,
-    7
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "RAG",
-     "Optimisation",
-     "Fine-tuning",
-     "Vector databases",
-     "Python"
-    ],
-    "needs": [
-     "GenAI Skills: Deep expertise in advanced RAG (HyDE, parent-document retrieval), prompt optimization, and parameter-efficient fine-tuning."
-    ]
-   }
   }
  ]
 }
