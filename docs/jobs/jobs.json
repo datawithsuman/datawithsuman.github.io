@@ -1,31 +1,85 @@
 {
  "updated": "2026-12-11",
  "days": 7,
- "count": 46,
+ "count": 49,
  "jobs": [
   {
-   "title": "Evergreen - AI Engineer, AI FDE",
-   "company": "Databricks",
+   "title": "PRINCIPAL, DATA SCIENTIST",
+   "company": "Walmart Global Tech",
    "location": "Bengaluru",
    "posted": "2026-12-11",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/PRINCIPAL--DATA-SCIENTIST_R-2725702",
    "jd": {
     "skills": [
-     "Databricks",
-     "LLMs",
-     "MLOps",
-     "RAG",
-     "TensorFlow",
-     "scikit-learn"
+     "Statistics",
+     "Optimisation",
+     "Deep learning",
+     "Python",
+     "PyTorch",
+     "JAX"
     ],
     "needs": [
-     "Experience building Generative AI applications, including RAG, agents, text2sql, fine-tuning, and deploying LLMs, with tools such as HuggingFace, Langchain, and OpenAI",
-     "6+ years of hands-on industry data science experience, leveraging typical machine learning and data science tools including pandas, scikit-learn, and TensorFlow/PyTorch",
-     "Experience building production-grade machine learning deployments on AWS, Azure, or GCP"
+     "10+ years of experience applying cutting-edge deep learning, with deep expertise in at least two of: Recommender Systems, Language Models, Multimodal Models, Deep…",
+     "Experience building large-scale GPU training and/or inference systems",
+     "Hands-on experience with distributed GPU training, including data, tensor, and pipeline parallelism, FSDP/DeepSpeed/Megatron-style frameworks, and mixed precision."
     ]
    },
    "exp": [
-    6,
+    10,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Staff, Machine Learning Engineer",
+   "company": "Walmart Global Tech",
+   "location": "Bengaluru",
+   "posted": "2026-12-11",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Staff--Machine-Learning-Engineer_R-2727716",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "PyTorch",
+     "Agents",
+     "Fine-tuning",
+     "Computer vision",
+     "Python"
+    ],
+    "needs": [
+     "Strong software engineering experience building and operating distributed, scalable production systems, with proficiency in Python and experience in a systems or backend…",
+     "Hands-on experience with deep learning and model development or integration using PyTorch or a comparable framework; understanding of model training, fine-tuning…",
+     "Experience with distributed ML workloads and serving frameworks such as Ray Train and Ray Serve, PyTorch Distributed, vLLM, NVIDIA Triton Inference Server, or equivalent…"
+    ]
+   },
+   "exp": [
+    4,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "AI or ML Engineer - RAG, Databricks",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Noida",
+   "posted": "2026-12-11",
+   "url": "https://careers.unitedhealthgroup.com/job/noida/ai-or-ml-engineer-rag-databricks/34088/103752535424",
+   "jd": {
+    "skills": [
+     "Azure",
+     "LLMs",
+     "RAG",
+     "Agents",
+     "Deep learning",
+     "A/B testing"
+    ],
+    "needs": [
+     "Graduate degree or equivalent experience",
+     "5+ years of experience in software development",
+     "4+ years of hands on experience delivering AI/ML solutions in production environments"
+    ]
+   },
+   "exp": [
+    5,
     null
    ],
    "exp_from": "jd"
@@ -36,6 +90,7 @@
    "location": "Mumbai",
    "posted": "2026-12-11",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
+   "exp_from": "none",
    "jd": {
     "skills": [
      "Databricks",
@@ -50,8 +105,52 @@
      "Expertise in deploying production-grade GenAI applications, including evaluation and optimizations",
      "Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc."
     ]
+   }
+  },
+  {
+   "title": "Evergreen - AI Engineer, AI FDE",
+   "company": "Databricks",
+   "location": "Bengaluru",
+   "posted": "2026-12-11",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
+   "exp": [
+    6,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "Databricks",
+     "LLMs",
+     "MLOps",
+     "RAG",
+     "TensorFlow",
+     "scikit-learn"
+    ],
+    "needs": [
+     "Experience building Generative AI applications, including RAG, agents, text2sql, fine-tuning, and deploying LLMs, with tools such as HuggingFace, Langchain, and OpenAI",
+     "6+ years of hands-on industry data science experience, leveraging typical machine learning and data science tools including pandas, scikit-learn, and TensorFlow/PyTorch",
+     "Experience building production-grade machine learning deployments on AWS, Azure, or GCP"
+    ]
+   }
+  },
+  {
+   "title": "Applied AI Architect, Cybersecurity",
+   "company": "Anthropic",
+   "location": "Bengaluru",
+   "posted": "2026-12-11",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507935008",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "Python"
+    ]
    },
-   "exp_from": "none"
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd"
   },
   {
    "title": "SENIOR, DATA SCIENTIST",
@@ -59,6 +158,11 @@
    "location": "Bengaluru",
    "posted": "2026-12-10",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--DATA-SCIENTIST_R-2727691",
+   "exp": [
+    4,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "LLMs",
@@ -73,12 +177,7 @@
      "Experience with distributed training and inference, large-scale model serving, and massively parallel GPU systems; ability to use AI coding assistants effectively and…",
      "4+ years of experience building machine learning models or developing algorithms for business applications."
     ]
-   },
-   "exp": [
-    4,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "AI/ML Engineer, Cloud Experience - Multiple Locations",
@@ -140,6 +239,7 @@
    "location": "Hyderabad",
    "posted": "2026-12-10",
    "url": "https://careers.unitedhealthgroup.com/job/hyderabad/ai-or-ml-engineer/34088/104451018768",
+   "exp_from": "none",
    "jd": {
     "skills": [
      "Fine-tuning",
@@ -154,8 +254,7 @@
      "Knowledge of Agentic AI, Gen AI & LLMs: GPT based solutions, prompt engineering, agentic AI, AI Agents, Multi agent frameworks",
      "Knowledge of Programming: Python (primary); (Preferred : React Based UI developer)"
     ]
-   },
-   "exp_from": "none"
+   }
   },
   {
    "title": "AI or ML Engineer",
@@ -207,33 +306,6 @@
     "needs": [
      "Doctorate in Data Science, Mathematics, Statistics, Econometrics, Economics, Operations Research, Computer Science, or related field AND 3+ years data-science experience…",
      "OR Master's Degree in Data Science, Mathematics, Statistics, Econometrics, Economics, Operations Research, Computer Science, or related field AND 5+ years data-science…"
-    ]
-   }
-  },
-  {
-   "title": "Data Scientist II, Artificial Intelligence",
-   "company": "Expedia",
-   "location": "Bengaluru",
-   "posted": "2026-12-10",
-   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Artificial-Intelligence_R-111736",
-   "exp": [
-    2,
-    5
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "A/B testing",
-     "Python",
-     "SQL",
-     "LLMs",
-     "Generative AI",
-     "Prompt engineering"
-    ],
-    "needs": [
-     "2–5 years of experience in Data Science, Applied AI, or a related role",
-     "Proven experience building and deploying AI or data-driven solutions that delivered measurable business impact",
-     "Bachelor’s or Master’s degree in Computer Science, Data Science, Statistics, Mathematics, Engineering, or a related quantitative field"
     ]
    }
   },
@@ -404,6 +476,33 @@
    }
   },
   {
+   "title": "Data Scientist II, Artificial Intelligence",
+   "company": "Expedia",
+   "location": "Bengaluru",
+   "posted": "2026-12-09",
+   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Artificial-Intelligence_R-111736",
+   "exp": [
+    2,
+    5
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "A/B testing",
+     "Python",
+     "SQL",
+     "LLMs",
+     "Generative AI",
+     "Prompt engineering"
+    ],
+    "needs": [
+     "2–5 years of experience in Data Science, Applied AI, or a related role",
+     "Proven experience building and deploying AI or data-driven solutions that delivered measurable business impact",
+     "Bachelor’s or Master’s degree in Computer Science, Data Science, Statistics, Mathematics, Engineering, or a related quantitative field"
+    ]
+   }
+  },
+  {
    "title": "Data Scientist",
    "company": "Bolna",
    "location": "Bengaluru",
@@ -546,33 +645,6 @@
     "needs": [
      "Role Overview We are looking for a skilled DataOps / MLOps Engineer with 4–5 years of experience in building, deploying, and managing end-to-end Machine Learning and…",
      "Hands-on experience with Git, GitHub/GitLab, branching strategies, and CI/CD pipelines."
-    ]
-   }
-  },
-  {
-   "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
-   "company": "Salesforce",
-   "location": "2 locations in India",
-   "posted": "2026-12-08",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
-   "exp": [
-    10,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Fine-tuning",
-     "LLMs",
-     "Optimisation",
-     "Agents",
-     "Python",
-     "PyTorch"
-    ],
-    "needs": [
-     "10+ years of software engineering experience, including technical leadership on production systems.",
-     "Strong Python engineering experience building and maintaining reliable production systems.",
-     "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
     ]
    }
   },
@@ -760,6 +832,33 @@
    "jd": {}
   },
   {
+   "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
+   "company": "Salesforce",
+   "location": "2 locations in India",
+   "posted": "2026-12-07",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "Fine-tuning",
+     "LLMs",
+     "Optimisation",
+     "Agents",
+     "Python",
+     "PyTorch"
+    ],
+    "needs": [
+     "10+ years of software engineering experience, including technical leadership on production systems.",
+     "Strong Python engineering experience building and maintaining reliable production systems.",
+     "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
+    ]
+   }
+  },
+  {
    "title": "Senior Data Science Engineer",
    "company": "Sabre",
    "location": "Bengaluru",
@@ -908,7 +1007,7 @@
    "title": "Data Scientist III - Product Analytics: Payments, Orders & Reservations",
    "company": "Expedia",
    "location": "Gurugram",
-   "posted": "2026-12-06",
+   "posted": "2026-12-05",
    "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Data-Scientist-III---Product-Analytics--Payments--Orders---Reservations_R-111402-1",
    "exp": [
     5,
@@ -939,6 +1038,33 @@
    "url": "https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/PUN-MIC-T-4/SW-AI-Engineer_R-31941",
    "jd": {},
    "exp_from": "none"
+  },
+  {
+   "title": "AI Model Optimization Engineer",
+   "company": "Intel",
+   "location": "Bengaluru",
+   "posted": "2026-12-04",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0288104-1",
+   "jd": {
+    "skills": [
+     "Optimisation",
+     "Generative AI",
+     "Python",
+     "PyTorch",
+     "TensorFlow",
+     "LLMs"
+    ],
+    "needs": [
+     "Experience with machine learning or deep learning frameworks such as PyTorch or TensorFlow.",
+     "Experience with GenAI models (LLM, VLM, VLA) or OpenVINO.",
+     "Understanding of parallel programming, preferably with experience in SYCL or OpenCL."
+    ]
+   },
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd"
   },
   {
    "title": "MLOps Engineer 9Core ML + MLOps",
@@ -991,53 +1117,6 @@
      "PhD, or Master's degree and 6+ years of applied research experience",
      "Experience with modeling tools such as R, scikit-learn, Spark MLLib, MxNet, Tensorflow, numpy, scipy etc.",
      "Experience with large scale distributed systems such as Hadoop, Spark etc."
-    ]
-   }
-  },
-  {
-   "title": "Associate Lead Data Scientist - AI Engineer",
-   "company": "Sigmoid",
-   "location": "Bengaluru",
-   "posted": "2026-12-03",
-   "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8970313002",
-   "exp": [
-    3,
-    5
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Generative AI",
-     "Vector databases",
-     "LLMs",
-     "RAG",
-     "Agents",
-     "LangChain"
-    ],
-    "needs": [
-     "Required Skills & Qualifications The candidate should have 3–5 years of professional engineering experience building and deploying production software systems across…",
-     "For GenAI and agentic frameworks, the candidate should have hands-on experience with LLM APIs (OpenAI, Anthropic Claude, Gemini, and open-source models)."
-    ]
-   }
-  },
-  {
-   "title": "AI Data Engineer - BPM products (Celonis, Signavio, Soroco)",
-   "company": "Bosch",
-   "location": "Bengaluru",
-   "posted": "2026-12-03",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164960269",
-   "exp": [
-    2,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Python",
-     "Java"
-    ],
-    "needs": [
-     "Educational qualification: B.Tech/MCA Experience : 2+ Years Mandatory/requires Skills : Java Script, Python, Basic Understanding of BPM Preferred Skills"
     ]
    }
   }
