@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-11",
  "days": 7,
- "count": 49,
+ "count": 50,
  "jobs": [
   {
    "title": "PRINCIPAL, DATA SCIENTIST",
@@ -63,6 +63,11 @@
    "location": "Noida",
    "posted": "2026-12-11",
    "url": "https://careers.unitedhealthgroup.com/job/noida/ai-or-ml-engineer-rag-databricks/34088/103752535424",
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Azure",
@@ -77,35 +82,20 @@
      "5+ years of experience in software development",
      "4+ years of hands on experience delivering AI/ML solutions in production environments"
     ]
-   },
+   }
+  },
+  {
+   "title": "Senior AI Architect",
+   "company": "EXL",
+   "location": "India",
+   "posted": "2026-12-11",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23630",
+   "jd": {},
    "exp": [
-    5,
+    8,
     null
    ],
    "exp_from": "jd"
-  },
-  {
-   "title": "Evergreen - AI Engineer, AI FDE",
-   "company": "Databricks",
-   "location": "Mumbai",
-   "posted": "2026-12-11",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
-   "exp_from": "none",
-   "jd": {
-    "skills": [
-     "Databricks",
-     "Generative AI",
-     "PyTorch",
-     "scikit-learn",
-     "Spark",
-     "AWS"
-    ],
-    "needs": [
-     "Experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy",
-     "Expertise in deploying production-grade GenAI applications, including evaluation and optimizations",
-     "Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc."
-    ]
-   }
   },
   {
    "title": "Evergreen - AI Engineer, AI FDE",
@@ -135,22 +125,45 @@
    }
   },
   {
+   "title": "Evergreen - AI Engineer, AI FDE",
+   "company": "Databricks",
+   "location": "Mumbai",
+   "posted": "2026-12-11",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
+   "exp_from": "none",
+   "jd": {
+    "skills": [
+     "Databricks",
+     "Generative AI",
+     "PyTorch",
+     "scikit-learn",
+     "Spark",
+     "AWS"
+    ],
+    "needs": [
+     "Experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy",
+     "Expertise in deploying production-grade GenAI applications, including evaluation and optimizations",
+     "Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc."
+    ]
+   }
+  },
+  {
    "title": "Applied AI Architect, Cybersecurity",
    "company": "Anthropic",
    "location": "Bengaluru",
    "posted": "2026-12-11",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507935008",
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "LLMs",
      "Python"
     ]
-   },
-   "exp": [
-    10,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "SENIOR, DATA SCIENTIST",
