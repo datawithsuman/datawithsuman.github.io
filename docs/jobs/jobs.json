@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "days": 7,
- "count": 50,
+ "count": 46,
  "jobs": [
   {
    "title": "PRINCIPAL, DATA SCIENTIST",
@@ -90,12 +90,35 @@
    "location": "India",
    "posted": "2026-12-11",
    "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23630",
-   "jd": {},
    "exp": [
     8,
     null
    ],
-   "exp_from": "jd"
+   "exp_from": "jd",
+   "jd": {}
+  },
+  {
+   "title": "Evergreen - AI Engineer, AI FDE",
+   "company": "Databricks",
+   "location": "Mumbai",
+   "posted": "2026-12-11",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
+   "exp_from": "none",
+   "jd": {
+    "skills": [
+     "Databricks",
+     "Generative AI",
+     "PyTorch",
+     "scikit-learn",
+     "Spark",
+     "AWS"
+    ],
+    "needs": [
+     "Experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy",
+     "Expertise in deploying production-grade GenAI applications, including evaluation and optimizations",
+     "Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc."
+    ]
+   }
   },
   {
    "title": "Evergreen - AI Engineer, AI FDE",
@@ -121,29 +144,6 @@
      "Experience building Generative AI applications, including RAG, agents, text2sql, fine-tuning, and deploying LLMs, with tools such as HuggingFace, Langchain, and OpenAI",
      "6+ years of hands-on industry data science experience, leveraging typical machine learning and data science tools including pandas, scikit-learn, and TensorFlow/PyTorch",
      "Experience building production-grade machine learning deployments on AWS, Azure, or GCP"
-    ]
-   }
-  },
-  {
-   "title": "Evergreen - AI Engineer, AI FDE",
-   "company": "Databricks",
-   "location": "Mumbai",
-   "posted": "2026-12-11",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
-   "exp_from": "none",
-   "jd": {
-    "skills": [
-     "Databricks",
-     "Generative AI",
-     "PyTorch",
-     "scikit-learn",
-     "Spark",
-     "AWS"
-    ],
-    "needs": [
-     "Experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy",
-     "Expertise in deploying production-grade GenAI applications, including evaluation and optimizations",
-     "Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc."
     ]
    }
   },
@@ -323,6 +323,33 @@
    }
   },
   {
+   "title": "Data Scientist II, Artificial Intelligence",
+   "company": "Expedia",
+   "location": "Bengaluru",
+   "posted": "2026-12-10",
+   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Artificial-Intelligence_R-111736",
+   "exp": [
+    2,
+    5
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "A/B testing",
+     "Python",
+     "SQL",
+     "LLMs",
+     "Generative AI",
+     "Prompt engineering"
+    ],
+    "needs": [
+     "2–5 years of experience in Data Science, Applied AI, or a related role",
+     "Proven experience building and deploying AI or data-driven solutions that delivered measurable business impact",
+     "Bachelor’s or Master’s degree in Computer Science, Data Science, Statistics, Mathematics, Engineering, or a related quantitative field"
+    ]
+   }
+  },
+  {
    "title": "GenAI/Agentic AI specialists",
    "company": "Bosch",
    "location": "Bengaluru",
@@ -489,33 +516,6 @@
    }
   },
   {
-   "title": "Data Scientist II, Artificial Intelligence",
-   "company": "Expedia",
-   "location": "Bengaluru",
-   "posted": "2026-12-09",
-   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Artificial-Intelligence_R-111736",
-   "exp": [
-    2,
-    5
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "A/B testing",
-     "Python",
-     "SQL",
-     "LLMs",
-     "Generative AI",
-     "Prompt engineering"
-    ],
-    "needs": [
-     "2–5 years of experience in Data Science, Applied AI, or a related role",
-     "Proven experience building and deploying AI or data-driven solutions that delivered measurable business impact",
-     "Bachelor’s or Master’s degree in Computer Science, Data Science, Statistics, Mathematics, Engineering, or a related quantitative field"
-    ]
-   }
-  },
-  {
    "title": "Data Scientist",
    "company": "Bolna",
    "location": "Bengaluru",
@@ -658,6 +658,33 @@
     "needs": [
      "Role Overview We are looking for a skilled DataOps / MLOps Engineer with 4–5 years of experience in building, deploying, and managing end-to-end Machine Learning and…",
      "Hands-on experience with Git, GitHub/GitLab, branching strategies, and CI/CD pipelines."
+    ]
+   }
+  },
+  {
+   "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
+   "company": "Salesforce",
+   "location": "2 locations in India",
+   "posted": "2026-12-08",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "Fine-tuning",
+     "LLMs",
+     "Optimisation",
+     "Agents",
+     "Python",
+     "PyTorch"
+    ],
+    "needs": [
+     "10+ years of software engineering experience, including technical leadership on production systems.",
+     "Strong Python engineering experience building and maintaining reliable production systems.",
+     "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
     ]
    }
   },
@@ -845,33 +872,6 @@
    "jd": {}
   },
   {
-   "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
-   "company": "Salesforce",
-   "location": "2 locations in India",
-   "posted": "2026-12-07",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
-   "exp": [
-    10,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Fine-tuning",
-     "LLMs",
-     "Optimisation",
-     "Agents",
-     "Python",
-     "PyTorch"
-    ],
-    "needs": [
-     "10+ years of software engineering experience, including technical leadership on production systems.",
-     "Strong Python engineering experience building and maintaining reliable production systems.",
-     "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
-    ]
-   }
-  },
-  {
    "title": "Senior Data Science Engineer",
    "company": "Sabre",
    "location": "Bengaluru",
@@ -1020,7 +1020,7 @@
    "title": "Data Scientist III - Product Analytics: Payments, Orders & Reservations",
    "company": "Expedia",
    "location": "Gurugram",
-   "posted": "2026-12-05",
+   "posted": "2026-12-06",
    "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Data-Scientist-III---Product-Analytics--Payments--Orders---Reservations_R-111402-1",
    "exp": [
     5,
@@ -1040,96 +1040,6 @@
      "Bachelor’s degree in Mathematics, Statistics, Data Science, Economics, Computer Science, Engineering, Finance, or a related quantitative discipline; or equivalent…",
      "5+ years of relevant professional experience in data science, analytics, decision science, experimentation, or a related quantitative role.",
      "Strong proficiency in SQL and Python, including experience with data extraction, transformation, statistical analysis, modeling, automation, and large, multisource…"
-    ]
-   }
-  },
-  {
-   "title": "Gen AI Engineer",
-   "company": "Siemens Healthineers",
-   "location": "India",
-   "posted": "2026-12-04",
-   "url": "https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/PUN-MIC-T-4/SW-AI-Engineer_R-31941",
-   "jd": {},
-   "exp_from": "none"
-  },
-  {
-   "title": "AI Model Optimization Engineer",
-   "company": "Intel",
-   "location": "Bengaluru",
-   "posted": "2026-12-04",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0288104-1",
-   "jd": {
-    "skills": [
-     "Optimisation",
-     "Generative AI",
-     "Python",
-     "PyTorch",
-     "TensorFlow",
-     "LLMs"
-    ],
-    "needs": [
-     "Experience with machine learning or deep learning frameworks such as PyTorch or TensorFlow.",
-     "Experience with GenAI models (LLM, VLM, VLA) or OpenVINO.",
-     "Understanding of parallel programming, preferably with experience in SYCL or OpenCL."
-    ]
-   },
-   "exp": [
-    3,
-    null
-   ],
-   "exp_from": "jd"
-  },
-  {
-   "title": "MLOps Engineer 9Core ML + MLOps",
-   "company": "Fractal Analytics",
-   "location": "6 locations in India",
-   "posted": "2026-12-04",
-   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/Mumbai/MLOps-Engineer_SR-42584",
-   "jd": {
-    "skills": [
-     "Databricks",
-     "Azure",
-     "LLMs",
-     "Agents",
-     "LangChain",
-     "MLOps"
-    ],
-    "needs": [
-     "Bachelor’s/Master’s degree in Computer Science, Engineering, or related field",
-     "6–9 years of relevant experience in ML Engineering, MLOps, or platform engineering",
-     "Strong hands-on experience with Databricks , Spark (batch/streaming), Python, Scala"
-    ]
-   },
-   "exp": [
-    6,
-    9
-   ],
-   "exp_from": "jd"
-  },
-  {
-   "title": "Senior Applied Scientist, Amazon Supply Chain Services",
-   "company": "Amazon",
-   "location": "Gurugram",
-   "posted": "2026-12-04",
-   "url": "https://www.amazon.jobs/en/jobs/10619795/senior-applied-scientist-amazon-supply-chain-services",
-   "exp": [
-    6,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Spark",
-     "Deep learning",
-     "Time series",
-     "Python",
-     "TensorFlow",
-     "scikit-learn"
-    ],
-    "needs": [
-     "PhD, or Master's degree and 6+ years of applied research experience",
-     "Experience with modeling tools such as R, scikit-learn, Spark MLLib, MxNet, Tensorflow, numpy, scipy etc.",
-     "Experience with large scale distributed systems such as Hadoop, Spark etc."
     ]
    }
   }
