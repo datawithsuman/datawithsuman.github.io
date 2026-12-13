@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "days": 7,
  "count": 46,
  "jobs": [
@@ -7,7 +7,7 @@
    "title": "PRINCIPAL, DATA SCIENTIST",
    "company": "Walmart Global Tech",
    "location": "Bengaluru",
-   "posted": "2026-12-11",
+   "posted": "2026-12-12",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/PRINCIPAL--DATA-SCIENTIST_R-2725702",
    "exp": [
     10,
@@ -34,7 +34,7 @@
    "title": "Staff, Machine Learning Engineer",
    "company": "Walmart Global Tech",
    "location": "Bengaluru",
-   "posted": "2026-12-11",
+   "posted": "2026-12-12",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Staff--Machine-Learning-Engineer_R-2727716",
    "exp": [
     4,
@@ -54,6 +54,33 @@
      "Strong software engineering experience building and operating distributed, scalable production systems, with proficiency in Python and experience in a systems or backend…",
      "Hands-on experience with deep learning and model development or integration using PyTorch or a comparable framework; understanding of model training, fine-tuning…",
      "Experience with distributed ML workloads and serving frameworks such as Ray Train and Ray Serve, PyTorch Distributed, vLLM, NVIDIA Triton Inference Server, or equivalent…"
+    ]
+   }
+  },
+  {
+   "title": "SENIOR, DATA SCIENTIST",
+   "company": "Walmart Global Tech",
+   "location": "Bengaluru",
+   "posted": "2026-12-11",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--DATA-SCIENTIST_R-2727691",
+   "exp": [
+    4,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "Fine-tuning",
+     "Statistics",
+     "A/B testing",
+     "Optimisation",
+     "Generative AI"
+    ],
+    "needs": [
+     "Strong hands-on expertise in Python, machine learning, deep learning, NLP, information retrieval, computer vision, multimodal AI, and model evaluation.",
+     "Experience with distributed training and inference, large-scale model serving, and massively parallel GPU systems; ability to use AI coding assistants effectively and…",
+     "4+ years of experience building machine learning models or developing algorithms for business applications."
     ]
    }
   },
@@ -162,33 +189,6 @@
     "skills": [
      "LLMs",
      "Python"
-    ]
-   }
-  },
-  {
-   "title": "SENIOR, DATA SCIENTIST",
-   "company": "Walmart Global Tech",
-   "location": "Bengaluru",
-   "posted": "2026-12-10",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--DATA-SCIENTIST_R-2727691",
-   "exp": [
-    4,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "Fine-tuning",
-     "Statistics",
-     "A/B testing",
-     "Optimisation",
-     "Generative AI"
-    ],
-    "needs": [
-     "Strong hands-on expertise in Python, machine learning, deep learning, NLP, information retrieval, computer vision, multimodal AI, and model evaluation.",
-     "Experience with distributed training and inference, large-scale model serving, and massively parallel GPU systems; ability to use AI coding assistants effectively and…",
-     "4+ years of experience building machine learning models or developing algorithms for business applications."
     ]
    }
   },
@@ -323,6 +323,33 @@
    }
   },
   {
+   "title": "Data Scientist II, Artificial Intelligence",
+   "company": "Expedia",
+   "location": "Bengaluru",
+   "posted": "2026-12-10",
+   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Artificial-Intelligence_R-111736",
+   "exp": [
+    2,
+    5
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "A/B testing",
+     "Python",
+     "SQL",
+     "LLMs",
+     "Generative AI",
+     "Prompt engineering"
+    ],
+    "needs": [
+     "2–5 years of experience in Data Science, Applied AI, or a related role",
+     "Proven experience building and deploying AI or data-driven solutions that delivered measurable business impact",
+     "Bachelor’s or Master’s degree in Computer Science, Data Science, Statistics, Mathematics, Engineering, or a related quantitative field"
+    ]
+   }
+  },
+  {
    "title": "GenAI/Agentic AI specialists",
    "company": "Bosch",
    "location": "Bengaluru",
@@ -356,6 +383,60 @@
    ],
    "exp_from": "title",
    "jd": {}
+  },
+  {
+   "title": "Senior Manager, Data Science — Compass (Payments Intelligence)",
+   "company": "Walmart Global Tech",
+   "location": "2 locations in India",
+   "posted": "2026-12-09",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/Senior-Manager--Data-Science---Compass--Payments-Intelligence-_R-2721784",
+   "exp": [
+    6,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "MLOps",
+     "A/B testing",
+     "Optimisation",
+     "LLMs",
+     "Agents"
+    ],
+    "needs": [
+     "Extensive, hands-on experience in data science, applied statistics, and machine learning — including supervised, unsupervised, and deep learning techniques — with a…",
+     "Bachelor's degree in Computer Science, Statistics, Mathematics, Data Science, Engineering, or related quantitative field and 6 years' experience in data science, machine…",
+     "8 years' experience in data science, machine learning, or a related area, including 2 years' people management or technical leadership experience."
+    ]
+   }
+  },
+  {
+   "title": "STAFF, DATA SCIENTIST",
+   "company": "Walmart Global Tech",
+   "location": "Bengaluru",
+   "posted": "2026-12-09",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--DATA-SCIENTIST_R-2697734",
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "Generative AI",
+     "Statistics",
+     "Optimisation",
+     "LLMs",
+     "NLP",
+     "Computer vision"
+    ],
+    "needs": [
+     "PhD with >5 years of relevant experience / 4-year bachelor’s degree with > 10 years of experience / Master’s degree with > 8 years of experience. Educational…",
+     "Demonstrated history of strong hands-on experience in AI/ML modeling",
+     "Past experience in building Vision based models"
+    ]
+   }
   },
   {
    "title": "Senior AI ML Engineer with Databricks Experience",
@@ -489,33 +570,6 @@
    }
   },
   {
-   "title": "Data Scientist II, Artificial Intelligence",
-   "company": "Expedia",
-   "location": "Bengaluru",
-   "posted": "2026-12-09",
-   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Artificial-Intelligence_R-111736",
-   "exp": [
-    2,
-    5
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "A/B testing",
-     "Python",
-     "SQL",
-     "LLMs",
-     "Generative AI",
-     "Prompt engineering"
-    ],
-    "needs": [
-     "2–5 years of experience in Data Science, Applied AI, or a related role",
-     "Proven experience building and deploying AI or data-driven solutions that delivered measurable business impact",
-     "Bachelor’s or Master’s degree in Computer Science, Data Science, Statistics, Mathematics, Engineering, or a related quantitative field"
-    ]
-   }
-  },
-  {
    "title": "Data Scientist",
    "company": "Bolna",
    "location": "Bengaluru",
@@ -569,60 +623,6 @@
    "jd": {}
   },
   {
-   "title": "Senior Manager, Data Science — Compass (Payments Intelligence)",
-   "company": "Walmart Global Tech",
-   "location": "2 locations in India",
-   "posted": "2026-12-08",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/Senior-Manager--Data-Science---Compass--Payments-Intelligence-_R-2721784",
-   "exp": [
-    6,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "MLOps",
-     "A/B testing",
-     "Optimisation",
-     "LLMs",
-     "Agents"
-    ],
-    "needs": [
-     "Extensive, hands-on experience in data science, applied statistics, and machine learning — including supervised, unsupervised, and deep learning techniques — with a…",
-     "Bachelor's degree in Computer Science, Statistics, Mathematics, Data Science, Engineering, or related quantitative field and 6 years' experience in data science, machine…",
-     "8 years' experience in data science, machine learning, or a related area, including 2 years' people management or technical leadership experience."
-    ]
-   }
-  },
-  {
-   "title": "STAFF, DATA SCIENTIST",
-   "company": "Walmart Global Tech",
-   "location": "Bengaluru",
-   "posted": "2026-12-08",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--DATA-SCIENTIST_R-2697734",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Generative AI",
-     "Statistics",
-     "Optimisation",
-     "LLMs",
-     "NLP",
-     "Computer vision"
-    ],
-    "needs": [
-     "PhD with >5 years of relevant experience / 4-year bachelor’s degree with > 10 years of experience / Master’s degree with > 8 years of experience. Educational…",
-     "Demonstrated history of strong hands-on experience in AI/ML modeling",
-     "Past experience in building Vision based models"
-    ]
-   }
-  },
-  {
    "title": "Director - Data Science",
    "company": "Tredence",
    "location": "Bengaluru",
@@ -658,6 +658,33 @@
     "needs": [
      "Role Overview We are looking for a skilled DataOps / MLOps Engineer with 4–5 years of experience in building, deploying, and managing end-to-end Machine Learning and…",
      "Hands-on experience with Git, GitHub/GitLab, branching strategies, and CI/CD pipelines."
+    ]
+   }
+  },
+  {
+   "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
+   "company": "Salesforce",
+   "location": "2 locations in India",
+   "posted": "2026-12-08",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "Fine-tuning",
+     "LLMs",
+     "Optimisation",
+     "Agents",
+     "Python",
+     "PyTorch"
+    ],
+    "needs": [
+     "10+ years of software engineering experience, including technical leadership on production systems.",
+     "Strong Python engineering experience building and maintaining reliable production systems.",
+     "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
     ]
    }
   },
@@ -845,33 +872,6 @@
    "jd": {}
   },
   {
-   "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
-   "company": "Salesforce",
-   "location": "2 locations in India",
-   "posted": "2026-12-07",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
-   "exp": [
-    10,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Fine-tuning",
-     "LLMs",
-     "Optimisation",
-     "Agents",
-     "Python",
-     "PyTorch"
-    ],
-    "needs": [
-     "10+ years of software engineering experience, including technical leadership on production systems.",
-     "Strong Python engineering experience building and maintaining reliable production systems.",
-     "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
-    ]
-   }
-  },
-  {
    "title": "Senior Data Science Engineer",
    "company": "Sabre",
    "location": "Bengaluru",
@@ -1020,7 +1020,7 @@
    "title": "Data Scientist III - Product Analytics: Payments, Orders & Reservations",
    "company": "Expedia",
    "location": "Gurugram",
-   "posted": "2026-12-05",
+   "posted": "2026-12-06",
    "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Data-Scientist-III---Product-Analytics--Payments--Orders---Reservations_R-111402-1",
    "exp": [
     5,
