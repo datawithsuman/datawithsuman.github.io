@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:25+00:00",
+ "updated": "2026-12-13T21:34+00:00",
  "days": 7,
  "count": 119,
  "sources": 23,
@@ -164,7 +164,7 @@
    "topic": "infer",
    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
    "url": "https://huggingface.co/blog/hf-s3ream",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets Published December 11, 2026 Update on GitHub Upvote 26 +20 Mathieu Morlon glutamatt Follow huggin…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets Published December 11, 2026 Update on GitHub Upvote 33 +27 Mathieu Morlon glutamatt Follow huggin…"
   },
   {
    "src": "Vercel",
@@ -210,7 +210,7 @@
    "topic": "infer",
    "title": "The Open Data Behind Nemotron Models",
    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The Open Data Behind Nemotron Models Enterprise + Article Published December 10, 2026 Upvote 30 +24 Will Jennings WillJenningsDC Follow nvidia Michael Boone RestingCo…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The Open Data Behind Nemotron Models Enterprise + Article Published December 10, 2026 Upvote 40 +34 Will Jennings WillJenningsDC Follow nvidia Michael Boone RestingCo…"
   },
   {
    "src": "AWS",
@@ -303,7 +303,7 @@
    "topic": "infer",
    "title": "Training the next Olmo with Google Cloud TPUs",
    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Training the next Olmo with Google Cloud TPUs Enterprise Article Published December 10, 2026 Upvote 14 +8 Kyle Wiggers Ai2Comms Follow allenai :last-child]:mb-0\"> Tak…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Training the next Olmo with Google Cloud TPUs Enterprise Article Published December 10, 2026 Upvote 21 +15 Kyle Wiggers Ai2Comms Follow allenai :last-child]:mb-0\"> Ta…"
   },
   {
    "src": "OpenAI",
@@ -429,7 +429,7 @@
    "topic": "infer",
    "title": "Phonon TTS now speaks 15 languages",
    "url": "https://huggingface.co/blog/phonon-15-languages",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Phonon TTS now speaks 15 languages Published December 10, 2026 Update on GitHub Upvote 33 +27 Olesia Krizhevich olesiagradium Follow gradium david blum davencyw Follo…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Phonon TTS now speaks 15 languages Published December 10, 2026 Update on GitHub Upvote 35 +29 Olesia Krizhevich olesiagradium Follow gradium david blum davencyw Follo…"
   },
   {
    "src": "Hugging Face",
@@ -438,7 +438,7 @@
    "topic": "infer",
    "title": "Accelerating Color’s beta development with open models",
    "url": "https://huggingface.co/blog/color-speech",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Accelerating Color’s beta development with open models Published December 10, 2026 Update on GitHub Upvote 1 Nico Perony nperony Follow withcolor-ai Andres Marafioti…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Accelerating Color’s beta development with open models Published December 10, 2026 Update on GitHub Upvote 2 Nico Perony nperony Follow withcolor-ai Andres Marafioti…"
   },
   {
    "src": "Hugging Face",
@@ -510,7 +510,7 @@
    "topic": "infer",
    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10) Team Article Published December 9, 2026 Upvote 15 +9 Bruno Duarte…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10) Team Article Published December 9, 2026 Upvote 16 +10 Bruno Duart…"
   },
   {
    "src": "Meta Engineering",
