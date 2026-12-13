@@ -4,6 +4,27 @@
  "count": 44,
  "jobs": [
   {
+   "title": "Machine Learning Engineer",
+   "company": "Bosch",
+   "location": "Bengaluru",
+   "posted": "2026-12-13",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828438",
+   "jd": {
+    "skills": [
+     "Computer vision",
+     "MLOps",
+     "Optimisation",
+     "Python",
+     "Deep learning"
+    ]
+   },
+   "exp": [
+    3,
+    4
+   ],
+   "exp_from": "jd"
+  },
+  {
    "title": "PRINCIPAL, DATA SCIENTIST",
    "company": "Walmart Global Tech",
    "location": "Bengaluru",
@@ -100,29 +121,6 @@
   {
    "title": "Evergreen - AI Engineer, AI FDE",
    "company": "Databricks",
-   "location": "Mumbai",
-   "posted": "2026-12-11",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
-   "exp_from": "none",
-   "jd": {
-    "skills": [
-     "Databricks",
-     "Generative AI",
-     "PyTorch",
-     "scikit-learn",
-     "Spark",
-     "AWS"
-    ],
-    "needs": [
-     "Experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy",
-     "Expertise in deploying production-grade GenAI applications, including evaluation and optimizations",
-     "Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc."
-    ]
-   }
-  },
-  {
-   "title": "Evergreen - AI Engineer, AI FDE",
-   "company": "Databricks",
    "location": "Bengaluru",
    "posted": "2026-12-11",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
@@ -144,6 +142,29 @@
      "Experience building Generative AI applications, including RAG, agents, text2sql, fine-tuning, and deploying LLMs, with tools such as HuggingFace, Langchain, and OpenAI",
      "6+ years of hands-on industry data science experience, leveraging typical machine learning and data science tools including pandas, scikit-learn, and TensorFlow/PyTorch",
      "Experience building production-grade machine learning deployments on AWS, Azure, or GCP"
+    ]
+   }
+  },
+  {
+   "title": "Evergreen - AI Engineer, AI FDE",
+   "company": "Databricks",
+   "location": "Mumbai",
+   "posted": "2026-12-11",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
+   "exp_from": "none",
+   "jd": {
+    "skills": [
+     "Databricks",
+     "Generative AI",
+     "PyTorch",
+     "scikit-learn",
+     "Spark",
+     "AWS"
+    ],
+    "needs": [
+     "Experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy",
+     "Expertise in deploying production-grade GenAI applications, including evaluation and optimizations",
+     "Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc."
     ]
    }
   },
@@ -843,33 +864,6 @@
    ],
    "exp_from": "title",
    "jd": {}
-  },
-  {
-   "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
-   "company": "Salesforce",
-   "location": "2 locations in India",
-   "posted": "2026-12-07",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
-   "exp": [
-    10,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Fine-tuning",
-     "LLMs",
-     "Optimisation",
-     "Agents",
-     "Python",
-     "PyTorch"
-    ],
-    "needs": [
-     "10+ years of software engineering experience, including technical leadership on production systems.",
-     "Strong Python engineering experience building and maintaining reliable production systems.",
-     "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
-    ]
-   }
   },
   {
    "title": "Senior Data Science Engineer",
