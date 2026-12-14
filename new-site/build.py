@@ -947,7 +947,7 @@ def roadmaps_page():
 def roadmap_page():
     """One roadmap with role-specific priorities and shared progress."""
     root = "../"
-    desc = "Explore eight stages in order. Choose a specialisation to highlight core topics. Your completed lessons count across every focus."
+    desc = "Choose a specialisation to see its branches. Open any topic for lessons, prerequisites and quizzes. Your progress carries over."
     html = head_html("AI & ML Engineering roadmap · AIML Rounds", desc, root, page="roadmap", path="roadmap/")
     tabs = "".join(f'<button type="button" role="tab" id="tab-{r["id"]}" aria-controls="rmGraph" data-role="{r["id"]}">{esc(r["name"])}</button>' for r in RM["roles"])
     fallback = "".join(f'<section><h2>{esc(name)}</h2><ol>' + "".join(f'<li>{esc(RM["topics"][t]["name"])}</li>' for t in keys.split()) + "</ol></section>" for name,keys in roadmap.STAGES)

@@ -38,26 +38,48 @@
 
   var role, lastNode;
 
+  let includeOptional = false;
   function drawGraph() {
     const cur = here(role);
-    graph.innerHTML = role.rows.map((row,i)=>{
-      const topics = row.map(tid=>{
-        const topic=D.topics[tid], c=count(tid), optional=isUseful(role,tid);
-        const status=c.done===c.total?"Done":cur===tid?"Next":optional?"Optional":"Core";
-        return '<button type="button" data-topic="'+tid+'" class="focus-topic t-'+topic.track+
-          (cur===tid?' current':'')+(optional?' extra':'')+'"><span>'+esc(topic.name)+'</span>'+
-          '<span class="priority">'+status+'</span><span class="rm-bar"><i style="width:'+100*c.done/c.total+'%"></i></span>'+
-          '<span class="amount">'+c.done+' / '+c.total+'</span><span aria-hidden="true">›</span></button>';
-      }).join("");
-      const core=row.filter(t=>!isUseful(role,t));
-      const n=core.reduce((n,t)=>n+count(t).total,0);
-      const complete=core.reduce((n,t)=>n+count(t).done,0);
-      const info=n ? complete+" / "+n+(role.id==="all"?" lessons":" core") : "Optional";
-      const practice=i===0 ? '<a class="sql-path" href="'+root+'sql/">Practise SQL →</a>' : '';
-      return '<details class="panel focus-stage" '+(row.includes(cur)||(!cur&&!i)?'open':'')+'>'+
-        '<summary><span class="focus-no">0'+(i+1)+'</span><b>'+esc(D.stages[i])+'</b>'+
-        '<small>'+info+'</small></summary><div class="focus-list">'+topics+practice+'</div></details>';
+    const visible = tid => includeOptional || !isUseful(role,tid);
+    const stages = role.rows.map((row,i)=>{
+      const ids = row.filter(visible);
+      if(!ids.length) return "";
+      // Draw one main branch per topic. The drawer still lists all prerequisites.
+      const children=new Map([[null,[]]]);
+      for(const id of ids){
+        const parent=ids.filter(p=>parents(role,id).includes(p)).pop() || null;
+        children.get(parent).push(id);
+        children.set(id,[]);
+      }
+      function branches(id){
+        const nodes=children.get(id);
+        if(!nodes.length) return {html:"",width:1};
+        let width=0;
+        const html=nodes.map(tid=>{
+          const t=D.topics[tid], c=count(tid), optional=isUseful(role,tid);
+          const sub=branches(tid);
+          width+=sub.width;
+          const status=c.done===c.total?"Done":cur===tid?"Next":optional?"Optional":"";
+          return '<li style="--leaves:'+sub.width+'"><button type="button" data-topic="'+tid+'" class="tree-topic t-'+t.track+
+            (cur===tid?' current':'')+(optional?' extra':'')+'"><b>'+esc(t.name)+'</b>'+
+            '<span class="rm-bar"><i style="width:'+100*c.done/c.total+'%"></i></span>'+
+            '<span class="tree-count">'+c.done+' / '+c.total+'<strong>'+status+'</strong></span></button>'+sub.html+'</li>';
+        }).join("");
+        return {html:'<ul class="tree-branches">'+html+'</ul>',width};
+      }
+      return '<section class="tree-stage"><h2><span>0'+(i+1)+'</span>'+esc(D.stages[i])+'</h2>'+
+        branches(null).html+'</section>';
     }).join("");
+    const toggle = role.useful.length ? '<label><input id="optionalBranches" type="checkbox" '+(includeOptional?'checked':'')+'> Show optional topics</label>':'';
+    graph.innerHTML='<div class="tree-tools"><b>'+topicIds(role).filter(visible).length+' topics</b>'+toggle+
+      '<a class="tree-jump" href="#rmSummary">My progress ↓</a><a href="'+root+'sql/">SQL practice ↗</a></div><div class="tree-map">'+stages+'</div>';
+    const control=document.getElementById("optionalBranches");
+    if(control)control.onchange=()=>{
+      includeOptional=control.checked;
+      drawGraph();
+      document.getElementById("optionalBranches").focus({preventScroll:true});
+    };
     graph.querySelectorAll("[data-topic]").forEach(function(b) {
       b.addEventListener("click", function(){lastNode=b;openTopic(b.dataset.topic);});
     });
@@ -83,10 +105,10 @@
       '<div><b>' + n + " / " + total + '</b><span>core lessons done</span></div></div>' +
       '<ul class="rm-types">' + types + "</ul>" +
       (L ? '<a class="btn btn-primary rm-continue" href="' + root + L[1] + '"><span class="pn-label">' + (n ? "Continue" : "Start here") + "</span>" + esc(L[0]) + "</a>"
-         : '<p class="note">All core lessons done. Try the useful topics next.</p>') +
+         : '<p class="note">Core lessons complete. Explore a topic or try a mock interview.</p>') +
       '<a class="btn btn-secondary rm-continue" href="' + root + (role.mock || "mock/") + '">' +
       (role.mock ? "Practise a mock interview" : "Browse mock interviews") + '</a>' +
-      (usefulCount ? '<p class="note">'+usefulCount+' optional lessons remain available.</p>' : '') +
+      (usefulCount ? '<p class="note">'+usefulCount+' optional lessons available in the tree.</p>' : '') +
       '<p class="note">Progress is saved in this browser.</p>';
   }
 
@@ -123,6 +145,7 @@
 
   function setRole(id, push) {
     if(!drawer.hidden) closeTopic();
+    includeOptional=false;
     role = roleById(id) || D.roles[0];
     tabs.forEach(function (t) {
       var on = t.dataset.role === role.id;
@@ -141,6 +164,9 @@
       var n = tabs[(i + k + tabs.length) % tabs.length]; n.focus(); setRole(n.dataset.role, true);
     });
   });
-  window.addEventListener("hashchange", function () { setRole(location.hash.slice(1), false); });
-  setRole(location.hash.slice(1) || read("dws.role", D.roles[0].id), false);
+  window.addEventListener("hashchange", function () {
+    const id=location.hash.slice(1);
+    if (roleById(id)) setRole(id,false);
+  });
+  setRole(roleById(location.hash.slice(1)) ? location.hash.slice(1) : read("dws.role", D.roles[0].id), false);
 })();

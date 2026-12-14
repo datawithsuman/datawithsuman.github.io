@@ -147,28 +147,10 @@
 .path-intro .btn-row{margin:20px 0 16px}
 .path-intro ol{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .path-intro li{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600;background:var(--bg);padding:14px;border-radius:10px}
-.path-intro li span,.focus-no{font:500 13px var(--mono);color:var(--action)}
+.path-intro li span{font:500 13px var(--mono);color:var(--action)}
 .path-progress{display:grid;gap:8px}
 .path-progress i{background:var(--action)}
-.rm-graph.unified{display:grid;gap:12px;padding:0;align-content:start;overflow:visible;background:none}
 .rm-page .lead{max-width:74ch}
-.focus-stage summary{display:flex;align-items:center;gap:14px;list-style:none;padding:18px;cursor:pointer}
-.focus-stage summary::-webkit-details-marker{display:none}
-.focus-stage summary b{font-size:19px;letter-spacing:-.025em}
-.focus-stage summary small{margin-left:auto;color:var(--muted);white-space:nowrap}
-.focus-stage summary:after{content:"";width:7px;height:7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);margin-right:6px}
-.focus-stage[open] summary:after{transform:rotate(225deg)}
-.focus-no{border-radius:8px;padding:8px;background:var(--bluewash)}
-.focus-list{padding:0 12px 12px}
-.focus-topic{display:grid;grid-template-columns:1fr 80px minmax(40px,17%) 65px 12px;align-items:center;text-align:left;gap:12px;min-height:54px;padding:8px 14px;width:100%;background:white;border:1px solid transparent;border-top-color:var(--line-soft);font-weight:550}
-.focus-topic .priority,.amount{font-weight:500;color:var(--muted);font-size:14px}
-.focus-topic .amount{text-align:right}
-.focus-topic .rm-bar{height:6px;background:var(--line);border-radius:4px}
-.focus-topic .rm-bar i{background:var(--c)}
-.focus-topic.current,.focus-topic:hover{border-radius:10px;background:var(--bluewash)}
-.current .priority{color:var(--action);font-weight:700}
-.focus-topic.extra{color:var(--muted)}
-.sql-path{display:inline-flex;align-items:center;min-height:44px;color:var(--action);margin:5px 14px 0;font-weight:600}
 @media(max-width:980px){
 .path-intro{grid-template-columns:1fr}
 .rm-layout .rm-summary{grid-template-columns:1fr 1fr;align-items:center;gap:10px}
@@ -186,15 +168,57 @@
 .rm-page .rm-tabs button{padding-inline:11px;font-size:14px}
 .path-intro ol{gap:6px}
 .path-intro li{display:grid;gap:4px;padding:9px;font-size:14px}
-.focus-stage summary{gap:9px;padding:12px;display:grid;grid-template-columns:auto 1fr auto;row-gap:2px}
-.focus-stage summary b{font-size:17px}
-.focus-stage summary small{grid-column:2;margin-left:0}
-.focus-stage summary:after{grid-area:1/3/3/4}
-.focus-stage .focus-no{grid-row:1/3}
-.focus-topic{grid-template-columns:1fr auto 10px;gap:4px 10px;padding:10px;font-size:15px}
-.focus-topic .priority{grid-column:1;font-size:12px}
-.focus-topic .rm-bar{display:none}
-.focus-topic .amount{grid-area:1/2/3/3}
-.focus-topic span:last-child{grid-area:1/3/3/4}
-.focus-list{padding:0 7px 7px}
+}
+
+/* A stage heading is the root. Each topic has one primary parent on the map. */
+.rm-graph.unified{--branch:#a8bedf;container-type:inline-size;overflow:visible;padding:0;background-image:radial-gradient(#dbe5f5 .8px,transparent 1px);background-size:16px 16px}
+.tree-tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;padding:10px 18px;border-bottom:1px solid var(--line);background:white;border-radius:14px 14px 0 0;font-size:14px}
+.tree-tools label,.tree-tools a{display:flex;align-items:center;gap:7px;min-height:36px;cursor:pointer}
+.tree-tools input{accent-color:var(--action);height:17px;width:17px;margin:0}
+.tree-tools a{margin-left:auto;color:var(--action);font-weight:600}
+.tree-map{padding:24px 12px 32px}
+.tree-stage{display:flex;flex-direction:column;align-items:center}
+.tree-stage+.tree-stage{margin-top:32px;padding-top:32px;border-top:1px dashed var(--branch)}
+.tree-stage h2{display:flex;align-items:center;padding:10px 16px 10px 10px;gap:10px;background:var(--ink);color:white;border-radius:12px;font-size:18px}
+.tree-stage h2 span{font:500 13px var(--mono);padding:6px;background:#ffffff21;border-radius:6px}
+.tree-branches{display:flex;position:relative;width:100%;max-width:100%}
+.tree-branches li{display:flex;align-items:center;flex-direction:column;flex:var(--leaves) 1 0;min-width:0;position:relative;padding-top:36px}
+.tree-branches:before,.tree-branches li:before,.tree-branches li:after{content:"";position:absolute;top:0;pointer-events:none}
+.tree-branches:before{height:18px;left:50%;border-left:2px solid var(--branch)}
+.tree-branches li:before{left:50%;height:18px;top:18px;border-left:2px solid var(--branch)}
+.tree-branches li:after{left:0;right:0;top:17px;border-top:2px solid var(--branch)}
+.tree-branches li:first-child:after{left:50%}
+.tree-branches li:last-child:after{right:50%}
+.tree-topic{width:min(188px,calc(100% - 12px));position:relative;display:grid;gap:9px;text-align:left;padding:13px;border:1.5px solid var(--c);background:white;border-radius:12px;box-shadow:0 3px 5px #142c5409}
+.tree-topic b{font-size:15px;line-height:1.25;overflow-wrap:anywhere}
+.tree-topic.extra{border:1.5px dashed #9aabc1;color:var(--muted)}
+.tree-topic.current{background:var(--tint);box-shadow:0 0 0 3px white,0 0 0 5px var(--c)}
+.tree-topic:hover,.tree-topic:focus-visible{background:var(--tint)}
+.tree-topic .rm-bar{height:5px;background:#e0e7f2}
+.tree-topic .rm-bar i{background:var(--c)}
+.tree-count{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px;font-size:13px;color:var(--muted)}
+.tree-count strong{color:var(--chip)}
+@container (max-width:690px){
+.tree-map{padding:18px 14px}
+.tree-stage{align-items:stretch}
+.tree-stage h2{font-size:17px;align-self:start}
+.tree-branches{flex-direction:column;padding-left:18px}
+.tree-branches:before{display:none}
+.tree-branches li{align-items:stretch;padding:14px 0 0 15px;flex:auto}
+.tree-branches li:before{top:0;left:0;height:100%}
+.tree-branches li:last-child:before{height:42px}
+.tree-branches li:after,.tree-branches li:first-child:after,.tree-branches li:last-child:after{left:0;right:auto;width:15px;top:41px}
+.tree-topic{width:100%;padding:10px 12px;gap:6px}
+.tree-stage+.tree-stage{padding-top:20px;margin-top:22px}
+.tree-tools{padding:8px 12px;gap:3px 12px}
+.tree-tools a{margin-left:0}
+}
+@media(max-width:640px){
+.rm-layout .rm-summary{order:1}
+.rm-page{padding-top:22px;gap:12px}
+}
+.tree-tools .tree-jump{display:none}
+@media(max-width:640px){
+.tree-tools .tree-jump{display:flex;margin-right:auto}
+.tree-tools label{margin-right:10%}
 }
