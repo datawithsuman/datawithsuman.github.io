@@ -103,7 +103,7 @@ for _m in mocks.MOCKS:
 
 import hashlib  # noqa: E402
 # Changes with every edit to the shared files or lessons, so browsers fetch the new copy at once.
-ASSET_V = hashlib.md5(b"".join((HERE / "assets" / n).read_bytes() for n in ("site.css", "site.js", "interface.css", "interface.js", "python-worker.js", "roadmap.js", "experiences.js", "sql.js", "sql-worker.js", "sql-core.js", "sql-editor.js"))
+ASSET_V = hashlib.md5(b"".join((HERE / "assets" / n).read_bytes() for n in ("site.css", "site.js", "interface.css", "interface.js", "roadmap.js", "experiences.js", "sql.js", "sql-worker.js", "sql-core.js", "sql-editor.js"))
                       + json.dumps(RM).encode() + json.dumps([l["key"] for l in ORDERED]).encode()).hexdigest()[:8]
 
 
@@ -233,7 +233,7 @@ def home():
     root = ""
     starts = [
         ("Interview in 2 weeks", "Interview sprint", "Go straight to timed mock interviews for your role, then fill the gaps they show.", "mock/", " dark"),
-        ("Python", "Code a forest helper", "Find out-of-bag rows and check your implementation against five tests.", "coding/", ""),
+        ("SQL", "Practise SQL", "Write PostgreSQL queries in your browser and check your answers against test cases.", "sql/", ""),
         ("Classical ML", "Explore tree models", "Compare decision trees, random forests and boosting, then test your understanding with a quiz.", interface.PILOT, ""),
     ]
     start_html = "".join(f'<a class="panel start{d}" href="{u}"><span class="eyebrow">{e}</span><h3>{t}</h3><p>{p}</p></a>' for e, t, p, u, d in starts)
@@ -922,7 +922,6 @@ def search_index():
     mock_pages()
     import sys
     sql_pages.build(sys.modules[__name__])
-    interface.pages(sys.modules[__name__])
     jobs_page()
     news_page()
     if EXPERIENCES_PUBLIC:
@@ -1218,8 +1217,8 @@ def privacy_page():
     html = head_html("Privacy · AIML Rounds", desc, root, path="privacy/")
     html += f"""<main id="main"><div class="page about">
 <section class="hero-roadmaps"><p class="eyebrow">PRIVACY</p><h1 class="h1-home">Privacy, in plain words.</h1><p class="lead">{desc}</p></section>
-<section class="panel block"><h2>What the site itself keeps</h2><ul class="about-list"><li>There are no accounts or ads. {SIGNUP_NOTE}</li><li>We count visits with <b>Cloudflare Web Analytics</b>: anonymous page views, which pages are popular and which sites send visitors. It sets no cookies and doesn't track you across other sites.</li>{EXP_PRIV1}<li>Your lesson progress, the days you studied, your quiz results, Python draft, Python test status, the mock answers you’ve opened, your SQL practice queries and solved questions, and which sections you've opened are saved in your own browser, using local storage. They aren't sent to the site. Clearing your browser data removes them.</li></ul></section>
-<section class="panel block"><h2>Outside services</h2><p>Like most websites, pages load through other services, and these can see basic request details such as your IP address:</p><ul class="about-list"><li><b>GitHub Pages</b> hosts the site.</li><li><b>Google Fonts</b> provides the fonts.</li><li><b>cdnjs</b>, from Cloudflare, provides the maths display on lesson pages.</li><li><b>jsDelivr</b> provides PostgreSQL (PGlite) for SQL practice and Python (Pyodide) for the coding challenge. Both exercises run in your browser.</li><li><b>Cloudflare Web Analytics</b> counts page visits, as described above.</li>{EXP_PRIV2}<li><b>Links to other sites</b> follow those sites' own policies once you click them.</li></ul></section>
+<section class="panel block"><h2>What the site itself keeps</h2><ul class="about-list"><li>There are no accounts or ads. {SIGNUP_NOTE}</li><li>We count visits with <b>Cloudflare Web Analytics</b>: anonymous page views, which pages are popular and which sites send visitors. It sets no cookies and doesn't track you across other sites.</li>{EXP_PRIV1}<li>Your lesson progress, the days you studied, your quiz results, the mock answers you’ve opened, your SQL practice queries and solved questions, and which sections you've opened are saved in your own browser, using local storage. They aren't sent to the site. Clearing your browser data removes them.</li></ul></section>
+<section class="panel block"><h2>Outside services</h2><p>Like most websites, pages load through other services, and these can see basic request details such as your IP address:</p><ul class="about-list"><li><b>GitHub Pages</b> hosts the site.</li><li><b>Google Fonts</b> provides the fonts.</li><li><b>cdnjs</b>, from Cloudflare, provides the maths display on lesson pages.</li><li><b>jsDelivr</b> provides PostgreSQL (PGlite) for SQL practice. Your queries run in your browser.</li><li><b>Cloudflare Web Analytics</b> counts page visits, as described above.</li>{EXP_PRIV2}<li><b>Links to other sites</b> follow those sites' own policies once you click them.</li></ul></section>
 <section class="panel block"><h2>Questions</h2><p>Email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p></section>
 </div></main>
 """
@@ -1376,14 +1375,14 @@ def site_files():
     write(".well-known/mcptry-verify.txt", "mcptry-verify=vAJPsebNMK1sdfr33vxeyEUH9qZ_kYgx\n")
     write(".well-known/mcp-registry-auth", (Path(__file__).parent / "mcp" / "mcp-registry-auth").read_text(encoding="utf-8"))
     base = BASE
-    urls = ["", "coding/", "about/", "new/", "progress/", "roadmap/", "jobs/", "news/"] + (["experiences/"] if EXPERIENCES_PUBLIC else []) + ["mock/"] + [f'mock/{m["id"]}/' for m in mocks.MOCKS] + [f'mock/{m["id"]}/{r["id"]}/' for m in mocks.MOCKS for r in m["rounds"]] + sql_pages.urls() + [f"quiz/{s}/" for s in QUIZ_SLUG.values()] + (["mcp/"] if MCP_PUBLIC else []) + ["privacy/"] + [f'tracks/{t["id"]}/' for t in TRACKS] + [l["url"] for l in ORDERED]
+    urls = ["", "about/", "new/", "progress/", "roadmap/", "jobs/", "news/"] + (["experiences/"] if EXPERIENCES_PUBLIC else []) + ["mock/"] + [f'mock/{m["id"]}/' for m in mocks.MOCKS] + [f'mock/{m["id"]}/{r["id"]}/' for m in mocks.MOCKS for r in m["rounds"]] + sql_pages.urls() + [f"quiz/{s}/" for s in QUIZ_SLUG.values()] + (["mcp/"] if MCP_PUBLIC else []) + ["privacy/"] + [f'tracks/{t["id"]}/' for t in TRACKS] + [l["url"] for l in ORDERED]
     rows = "".join(f"<url><loc>{base}{u}</loc></url>" for u in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{rows}</urlset>\n')
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n")
 
 
 # Old lesson addresses that moved, mapped to their new pages.
-REDIRECTS = {"tracks/ai-engineering/agent-scenarios-set-1/": "/tracks/ai-engineering/agent-scenarios-context-and-memory/"}
+REDIRECTS = {"coding/": "/sql/", "tracks/ai-engineering/agent-scenarios-set-1/": "/tracks/ai-engineering/agent-scenarios-context-and-memory/"}
 # The 12-part paper series became AI Engineering › AI Interpretability on 13 Nov 2026.
 REDIRECTS["tracks/ai-engineering/evaluating-llm-apps/"] = "/tracks/ai-engineering/rag-evals/"
 REDIRECTS["tracks/ai-engineering/agent-scenarios-evaluation/"] = "/tracks/ai-engineering/evaluation-incidents/"
@@ -1417,7 +1416,7 @@ def write(rel, text):
 
 if __name__ == "__main__":
     shutil.rmtree(DIST, ignore_errors=True)
-    shutil.copytree(HERE / "assets", DIST / "assets")
+    shutil.copytree(HERE / "assets", DIST / "assets", ignore=shutil.ignore_patterns("python-worker.js"))
     write("assets/roadmap-data.js", "window.ROADMAP=" + json.dumps(RM, ensure_ascii=False, separators=(",", ":")) + ";\n")
     home()
     for idx, t in enumerate(TRACKS):

@@ -681,7 +681,7 @@
       if (!set[fmt(d)]) d.setDate(d.getDate() - 1);
       while (set[fmt(d)]) { streak++; d.setDate(d.getDate() - 1); }
       document.getElementById("pStreak").textContent = streak;
-      document.getElementById("pEmpty").hidden = keys.length > 0 || Object.keys(practice).length > 0 || Object.keys(read("checks",{}) || {}).length > 0 || read("oobPassed",false);
+      document.getElementById("pEmpty").hidden = keys.length > 0 || Object.keys(practice).length > 0 || Object.keys(read("checks",{}) || {}).length > 0;
 
       var recent = document.getElementById("pRecentList"); recent.innerHTML = "";
       D.tracks.forEach(function (t) {

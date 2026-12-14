@@ -48,7 +48,7 @@ def build(b):
     qs = load()
     if not qs:
         return
-    desc = "Practise SQL interview questions in real PostgreSQL, right in your browser. Write a query, run it, and submit it against hidden test cases."
+    desc = f"Solve {len(qs)} free SQL interview questions. Run PostgreSQL queries in your browser and check your answers against hidden test cases."
     counts = {d: sum(q["difficulty"] == d for q in qs) for d in DIFF_ORDER}
     rows = "".join(
         f'<li><a class="sql-row" href="{q["slug"]}/" data-sql-id="{q["id"]}"><span class="sql-status" aria-hidden="true"></span>'
@@ -60,6 +60,7 @@ def build(b):
     root = "../"
     html = b.head_html("SQL practice · AIML Rounds", desc, root, page="sql", path="sql/")
     html += f"""<main id="main"><section class="page sql-hub"><p class="eyebrow">SQL PRACTICE</p><h1 class="h1-track">SQL practice</h1><p class="lead">{desc}</p>
+<p class="note"><strong>Coming soon</strong> · More SQL challenges and practice in other programming languages.</p>
 <div class="sql-hub-tools"><div class="depth" role="group" aria-label="Filter by difficulty">{filters}</div><p class="note" id="sqlSolvedNote" aria-live="polite"></p></div>
 <ul class="panel sql-list" id="sqlList">{rows}</ul>
 <section class="panel block sql-how"><h2>How it works</h2><ol class="mock-how"><li>Read the problem and look at the sample tables.</li><li><b>Run</b> checks your query against the sample data and shows your output next to the expected output.</li><li><b>Submit</b> also runs hidden test cases: empty tables, NULLs, ties and date edges. Pass them all to solve the question.</li><li>Stuck? Open the hint first, then the solution and the common mistake.</li></ol>

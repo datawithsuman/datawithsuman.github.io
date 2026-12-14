@@ -198,38 +198,11 @@
         a.href=retry.quiz+'#'+retry.question;
         a.textContent='Retry a missed question →';links.prepend(a);
       }
-      const code=read('oobPassed',false);
-      if(code)links.append('Python · Out-of-bag rows ✓ 5 tests passed');
       if(!scores.length){
         const a=document.createElement('a');a.href='../roadmap/';a.textContent='Find a topic quiz →';links.append(a);
       }
       box.append(links);
     };
     window.reviewResults();
-  }
-
-  if($('codeArea')) {
-    const editor=$('codeArea'), result=$('codeResult');
-    editor.value=read('oobDraft',editor.value);
-    editor.oninput=()=>save('oobDraft',editor.value);
-    function run(full) {
-      const worker=new Worker('../assets/python-worker.js');
-      $('runCode').disabled=$('gradeCode').disabled=true;
-      result.textContent='Loading Python…';
-      function finish(msg) {
-        worker.terminate(); clearTimeout(timer);
-        result.textContent=msg;
-        $('runCode').disabled=$('gradeCode').disabled=false;
-      }
-      const timer=setTimeout(()=>finish('Time limit reached. Check the connection or look for a loop that never ends.'),25000);
-      worker.onmessage=e=>{
-        if(e.data.passed && full) save('oobPassed',true);
-        finish(e.data.text);
-      };
-      worker.onerror=()=>finish('Python could not start. Check the connection and retry.');
-      worker.postMessage({code:editor.value,full});
-    }
-    $('runCode').onclick=()=>run(false);
-    $('gradeCode').onclick=()=>run(true);
   }
 })();
