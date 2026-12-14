@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Builds the static site into dist/. Run: python3 build.py"""
+import os
 import base64
 import datetime as dt
 import json
@@ -9,6 +10,7 @@ import shutil
 from html import escape as esc
 from pathlib import Path
 
+import interface
 import classical_ml
 import deep_learning
 import nlp_fundamentals
@@ -101,7 +103,7 @@ for _m in mocks.MOCKS:
 
 import hashlib  # noqa: E402
 # Changes with every edit to the shared files or lessons, so browsers fetch the new copy at once.
-ASSET_V = hashlib.md5(b"".join((HERE / "assets" / n).read_bytes() for n in ("site.css", "site.js", "roadmap.js", "experiences.js", "sql.js", "sql-worker.js", "sql-core.js", "sql-editor.js"))
+ASSET_V = hashlib.md5(b"".join((HERE / "assets" / n).read_bytes() for n in ("site.css", "site.js", "interface.css", "interface.js", "python-worker.js", "roadmap.js", "experiences.js", "sql.js", "sql-worker.js", "sql-core.js", "sql-editor.js"))
                       + json.dumps(RM).encode() + json.dumps([l["key"] for l in ORDERED]).encode()).hexdigest()[:8]
 
 
@@ -168,15 +170,7 @@ def preview_tags(title, desc, path):
 
 
 def head_html(title, desc, root, active=None, page="home", extra_head="", path=None):
-    if page in ("home", "jobs", "roadmap", "quiz", "mock", "experiences", "news", "sql"):
-        nav = (f'<nav class="links" aria-label="Main"><a href="{root}#tracks">Tracks</a>'
-               f'<a href="{root}roadmap/"{' aria-current="page"' if page == "roadmap" else ""}>Roadmap</a><a href="{root}mock/"{' aria-current="page"' if page == "mock" else ""}>Mock interviews</a><a href="{root}sql/"{' aria-current="page"' if page == "sql" else ""}>SQL practice</a>{EXP_NAV(root, page)}<a href="{root}jobs/"{' aria-current="page"' if page == "jobs" else ""}>Jobs</a></nav>')
-    else:
-        tabs = "".join(
-            f'<a class="t-{t["id"]}{" active" if t is active else ""}" href="{root}tracks/{t["id"]}/"'
-            + (' aria-current="page"' if t is active and page == "track" else ' aria-current="true"' if t is active else "")
-            + f'>{t["name"]}</a>' for t in TRACKS)
-        nav = f'<nav class="tabs" aria-label="Tracks">{tabs}</nav>'
+    nav = interface.navigation(root,path,TRACKS)
     width = "page-wide" if page == "lesson" else "page"
     return f"""<!doctype html>
 <html lang="en">
@@ -194,6 +188,7 @@ def head_html(title, desc, root, active=None, page="home", extra_head="", path=N
 <link rel="stylesheet" href="{FONTS}">
 <link rel="stylesheet" href="{root}assets/site.css?v={ASSET_V}">
 {extra_head}
+<link rel="stylesheet" href="{root}assets/interface.css?v={ASSET_V}">
 <!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "99b9fb2040864298af15ad158d509e17"}}'></script>
 </head>
@@ -202,8 +197,7 @@ def head_html(title, desc, root, active=None, page="home", extra_head="", path=N
 <header class="site-head"><div class="{width} head-inner">
 <a class="brand" href="{root}">{LOGO}<span>AIML Rounds</span></a>
 {nav}
-{"" if page in ("home", "jobs", "roadmap", "quiz", "mock", "experiences", "news", "sql") else f'<a class="head-link" href="{root}roadmap/">Roadmap</a><a class="head-link" href="{root}mock/">Mocks</a><a class="head-link" href="{root}sql/">SQL</a>{EXP_HEAD(root)}<a class="head-link" href="{root}jobs/">Jobs</a>'}
-<button type="button" class="search-btn" id="searchOpen" aria-haspopup="dialog">{SEARCH_ICON}<span class="search-label">Search lessons</span><kbd>Ctrl K</kbd></button>
+<button type="button" class="search-btn" id="searchOpen" aria-label="Search lessons" aria-haspopup="dialog">{SEARCH_ICON}<span class="search-label">Search lessons</span><kbd>Ctrl K</kbd></button>
 </div></header>
 """
 
@@ -229,6 +223,7 @@ def foot_html(root, width="page", scripts=""):
 </dialog>
 <script src="{root}assets/search-index.js?v={ASSET_V}"></script>
 <script src="{root}assets/site.js?v={ASSET_V}"></script>
+<script src="{root}assets/interface.js?v={ASSET_V}"></script>
 </body>
 </html>
 """
@@ -236,12 +231,10 @@ def foot_html(root, width="page", scripts=""):
 
 def home():
     root = ""
-    first = LESSONS["fundamentals/vectors-and-cosine-similarity"]
-    pills = "".join(f'<span class="tag">{p}</span>' for p in ["Intuition", "Play", "Maths", "Say it"])
     starts = [
         ("Interview in 2 weeks", "Interview sprint", "Go straight to timed mock interviews for your role, then fill the gaps they show.", "mock/", " dark"),
-        ("Starting from zero", "Fundamentals path", "Begin with the maths, then regression, and build up to neural nets one idea at a time.", "tracks/fundamentals/", ""),
-        ("I build production systems", "System design path", f"{sum(1 for l in ORDERED if l['track']['id'] == 'system-design' and l['type'] == 'design')} real-world AI and ML system designs, from requirements to rollout.", "tracks/system-design/", ""),
+        ("Python", "Code a forest helper", "Find out-of-bag rows and check your implementation against five tests.", "coding/", ""),
+        ("Classical ML", "Explore tree models", "Compare decision trees, random forests and boosting, then test your understanding with a quiz.", interface.PILOT, ""),
     ]
     start_html = "".join(f'<a class="panel start{d}" href="{u}"><span class="eyebrow">{e}</span><h3>{t}</h3><p>{p}</p></a>' for e, t, p, u, d in starts)
     tracks = ""
@@ -253,40 +246,20 @@ def home():
         tracks += (f'<a class="panel track-card t-{t["id"]}" href="tracks/{t["id"]}/"><span class="track-top"><span class="chip track-num">{t["n"]}</span>'
                    f'<span class="status-note">{t["status"]}</span></span><h3>{t["name"]}</h3><p>{t["desc"]}</p><span class="track-tags">{topics}</span>'
                    f'<span class="track-foot"><span>{n} {unit}{extra}</span><span class="track-go">Explore →</span></span></a>')
-    path = [("Maths for ML", "fundamentals/vectors-and-cosine-similarity"), ("Regression", "fundamentals/linear-regression"), ("Neural nets", "fundamentals/perceptron-to-mlp"),
-            ("Attention", "fundamentals/self-attention"), ("Embeddings and RAG", "fundamentals/embeddings"),
-            ("Serving LLMs", "ai-engineering/prefill-vs-decode"), ("Agent design", "system-design/design-refund-agent")]
     role_cards = "".join(
-        f'<a class="panel role-card" href="roadmap/#{r["id"]}" data-role-card="{r["id"]}"><span class="eyebrow">Roadmap</span><h3>{r["name"]}</h3><p>{r["blurb"]}</p>'
+        f'<a class="panel role-card" href="roadmap/#{r["id"]}" data-role-card="{r["id"]}"><span class="u-roleicon">{interface.role_icon(r["id"])}<span aria-hidden="true">↗</span></span><h3>{r["name"]}</h3><p>{r["blurb"]}</p>'
         f'<span class="role-meter"><i></i></span><span class="note role-note">{sum(len(RM["topics"][t]["lessons"]) for row in r["rows"] for t in row)} lessons</span></a>'
         for r in RM["roles"])
-    road = "".join(f'<li><a class="chip chip-road t-{LESSONS[k]["track"]["id"]}" href="{LESSONS[k]["url"]}">{n}</a></li>' for n, k in path)
     html = head_html("AIML Rounds: learn AI until you can explain it",
                      "Short, visual lessons on machine learning, LLMs and system design. Concept lessons end with you saying the answer out loud. Paper lessons end with what changed.", root, path="")
     html += f"""<main id="main">
-<section class="page hero">
-  <div class="hero-copy">
-    <p class="eyebrow">AI · ML · SYSTEM DESIGN</p>
-    <h1 class="h1-home">Learn AI until you can explain it.</h1>
-    <p class="lead">Short, visual lessons on machine learning, LLMs and system design. Concept lessons end with you saying the answer out loud. Paper lessons end with what changed.</p>
-    <div class="btn-row"><a class="btn btn-primary" href="{first['url']}">Start with Maths for ML</a><a class="btn btn-secondary" href="#roadmap">See the roadmap</a></div>
-  </div>
-  <div class="panel preview t-fundamentals">
-    <span class="chip type-track">Fundamentals</span>
-    <h2>Self-attention</h2>
-    <p>Click a word. See what it looks at.</p>
-    <div class="tokens" aria-label="Example sentence: The cat chased its tail, with its selected">{tokens_html(3)}</div>
-    <div class="pills">{pills}</div>
-  </div>
-</section>
-<section class="page jobs-strip-wrap" data-jobs-strip hidden><a class="panel jobs-strip" href="jobs/"><span class="chip">Jobs</span><span><b data-jobs-count></b> new AI/ML job postings this week</span><span class="jobs-strip-go">See jobs →</span></a></section>
-<section class="page section"><h2>Where are you starting from?</h2><div class="card-grid">{start_html}</div></section>
-<section class="page section" id="tracks"><h2>Four tracks, one colour each</h2>
-<p class="section-lead">The colour follows you into every lesson, so you always know which track you are in.</p>
-<div class="card-grid">{tracks}</div></section>
-<section class="page section" id="roadmap"><h2>Pick a role. Follow its roadmap.</h2>
-<p class="section-lead">Each role has its own map of topics, in the order that makes the next one easy. Your progress is saved in this browser. <a href="progress/">See all your progress</a>.</p>
+{interface.feature(TOKENS,WEIGHTS,len(ORDERED))}
+<section class="page section" id="roadmap"><div class="u-between"><h2>Choose your learning path</h2><a href="progress/">My progress →</a></div>
 <div class="card-grid role-cards">{role_cards}</div></section>
+<section class="page section" id="tracks"><h2>Explore all tracks</h2>
+<div class="card-grid">{tracks}</div></section>
+<section class="page section"><h2>Practise for your next interview</h2><div class="card-grid">{start_html}</div></section>
+<section class="page jobs-strip-wrap" data-jobs-strip hidden><a class="panel jobs-strip" href="jobs/"><span class="chip">Jobs</span><span><b data-jobs-count></b> new AI/ML job postings this week</span><span class="jobs-strip-go">See jobs →</span></a></section>
 <div class="page section">{notify_html(root)}</div>
 </main>
 """
@@ -317,7 +290,7 @@ def quiz_page(tid):
     root = "../../"
     t, qs = RM["topics"][tid], quizzes.QUIZZES[tid]
     name = t["name"]
-    desc = f"{len(qs)} questions on {name}, from {len(t['lessons'])} lessons. Pick an answer in your head, then open it."
+    desc = f"{len(qs)} questions on {name}, from {len(t['lessons'])} lessons. Select an answer to check it. You can retry any question."
     items = ""
     for i, (q, opts, ans, why, slug) in enumerate(qs, 1):
         key = next(k for k in t["lessons"] if k.endswith("/" + slug))
@@ -329,8 +302,8 @@ def quiz_page(tid):
         random.Random(hashlib.md5(q.encode()).hexdigest()).shuffle(order)
         ans = order.index(ans)
         opts = [opts[k] for k in order]
-        options = "".join(f'<li><b>{letters[j]}.</b> {esc(o)}</li>' for j, o in enumerate(opts))
-        items += (f'<li class="panel quiz-q" id="q{i}"><p class="quiz-num">Question {i} of {len(qs)}</p><h2>{esc(q)}</h2><ol class="quiz-opts">{options}</ol>'
+        options = "".join(f'<li><button class="u-choice" data-correct="{int(j==ans)}" aria-pressed="false"><b>{letters[j]}.</b> {esc(o)}</button></li>' for j, o in enumerate(opts))
+        items += (f'<li class="panel quiz-q" id="q{i}" data-score-key="{hashlib.sha256((key+q).encode()).hexdigest()[:16]}" data-review="{key}"><p class="quiz-num">Question {i} of {len(qs)}</p><h2>{esc(q)}</h2><ol class="quiz-opts">{options}</ol>'
                   f'<details class="quiz-ans"><summary>View answer</summary><p class="quiz-right">✓ {letters[ans]}. {esc(opts[ans])}</p><p>{esc(why)}</p>'
                   f'<p class="quiz-lesson">Lesson: <a href="{root}{les["url"]}">{esc(les["title"])}</a></p></details></li>')
     roles = [r["name"] for r in RM["roles"] if tid in [x for row in r["rows"] for x in row]]
@@ -367,7 +340,7 @@ def track_page(t, idx):
             mods += (f'<div class="panel module soon" id="module-{mi}"><div class="module-head"><span class="module-text"><span class="eyebrow">Module {mi}</span>'
                      f'<{heading}>{m["name"]}</{heading}><span class="module-desc">{m["desc"]}</span></span><span class="chip soon-chip">Coming soon</span></div></div>')
             continue
-        mods += (f'<details class="panel module" id="module-{mi}"{" open" if mi == 1 else ""}><summary><span class="module-text"><span class="eyebrow">Module {mi} · {count} lesson{"" if count == 1 else "s"}</span>'
+        mods += (f'<details class="panel module" data-area="{esc(m.get('part') or m['name'])}" id="module-{mi}"{" open" if mi == 1 else ""}><summary><span class="module-text"><span class="eyebrow">Module {mi} · {count} lesson{"" if count == 1 else "s"}</span>'
                  + ("" if m.get("hide_name") else f'<{heading}>{m["name"]}</{heading}>') + f'<span class="module-desc">{m["desc"]}</span></span></summary>'
                  f'<ol class="rows">{rows}</ol></details>')
     nxt = TRACKS[idx + 1] if idx + 1 < len(TRACKS) else None
@@ -393,7 +366,8 @@ def track_page(t, idx):
     <a class="btn btn-primary" id="continueLink" href="#">Resume lesson</a>
   </section>
 </div></section>
-<div class="page modules">{mods}{foot}</div>
+<div class="page modules">{interface.classical_banner() if idx==0 else ""}{interface.course_tools(t,lessons)}
+<div class="u-library"><nav id="topicRail" aria-label="Jump to a module" hidden></nav><div id="freeModules">{mods}</div></div>{foot}</div>
 </main>
 """
     write(f'tracks/{t["id"]}/index.html', html + foot_html(root))
@@ -924,9 +898,9 @@ def lesson_page(l):
 </aside>
 <article class="lesson">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span aria-hidden="true">/</span><a href="{root}tracks/{t['id']}/">{t['name']}</a><span aria-hidden="true">/</span><a href="{root}tracks/{t['id']}/#module-{l['module_n']}">{crumb_name(l)}</a><span aria-hidden="true">/</span><b aria-current="page">{esc(l['title'])}</b></nav>
-  <div class="lesson-meta">{meta}</div>
   <h1 class="h1-lesson">{esc(l['title'])}</h1>
   <p class="lead">{esc(l['lead'])}</p>
+  <div class="lesson-meta">{meta}</div>
   {center}
   {quiz_cta(l, root)}
   <nav class="prev-next" aria-label="Previous and next lesson">{prev_html}{next_html}</nav>
@@ -948,6 +922,7 @@ def search_index():
     mock_pages()
     import sys
     sql_pages.build(sys.modules[__name__])
+    interface.pages(sys.modules[__name__])
     jobs_page()
     news_page()
     if EXPERIENCES_PUBLIC:
@@ -1243,8 +1218,8 @@ def privacy_page():
     html = head_html("Privacy · AIML Rounds", desc, root, path="privacy/")
     html += f"""<main id="main"><div class="page about">
 <section class="hero-roadmaps"><p class="eyebrow">PRIVACY</p><h1 class="h1-home">Privacy, in plain words.</h1><p class="lead">{desc}</p></section>
-<section class="panel block"><h2>What the site itself keeps</h2><ul class="about-list"><li>There are no accounts or ads. {SIGNUP_NOTE}</li><li>We count visits with <b>Cloudflare Web Analytics</b>: anonymous page views, which pages are popular and which sites send visitors. It sets no cookies and doesn't track you across other sites.</li>{EXP_PRIV1}<li>Your lesson progress, the days you studied, the quiz and mock answers you've opened, your SQL practice queries and solved questions, and which sections you've opened are saved in your own browser, using local storage. They aren't sent to the site. Clearing your browser data removes them.</li></ul></section>
-<section class="panel block"><h2>Outside services</h2><p>Like most websites, pages load through other services, and these can see basic request details such as your IP address:</p><ul class="about-list"><li><b>GitHub Pages</b> hosts the site.</li><li><b>Google Fonts</b> provides the fonts.</li><li><b>cdnjs</b>, from Cloudflare, provides the maths display on lesson pages.</li><li><b>jsDelivr</b> provides PostgreSQL (PGlite) on the SQL practice pages. Your queries run in your own browser and are never sent anywhere.</li><li><b>Cloudflare Web Analytics</b> counts page visits, as described above.</li>{EXP_PRIV2}<li><b>Links to other sites</b> follow those sites' own policies once you click them.</li></ul></section>
+<section class="panel block"><h2>What the site itself keeps</h2><ul class="about-list"><li>There are no accounts or ads. {SIGNUP_NOTE}</li><li>We count visits with <b>Cloudflare Web Analytics</b>: anonymous page views, which pages are popular and which sites send visitors. It sets no cookies and doesn't track you across other sites.</li>{EXP_PRIV1}<li>Your lesson progress, the days you studied, your quiz results, Python draft, Python test status, the mock answers you’ve opened, your SQL practice queries and solved questions, and which sections you've opened are saved in your own browser, using local storage. They aren't sent to the site. Clearing your browser data removes them.</li></ul></section>
+<section class="panel block"><h2>Outside services</h2><p>Like most websites, pages load through other services, and these can see basic request details such as your IP address:</p><ul class="about-list"><li><b>GitHub Pages</b> hosts the site.</li><li><b>Google Fonts</b> provides the fonts.</li><li><b>cdnjs</b>, from Cloudflare, provides the maths display on lesson pages.</li><li><b>jsDelivr</b> provides PostgreSQL (PGlite) for SQL practice and Python (Pyodide) for the coding challenge. Both exercises run in your browser.</li><li><b>Cloudflare Web Analytics</b> counts page visits, as described above.</li>{EXP_PRIV2}<li><b>Links to other sites</b> follow those sites' own policies once you click them.</li></ul></section>
 <section class="panel block"><h2>Questions</h2><p>Email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p></section>
 </div></main>
 """
@@ -1369,6 +1344,7 @@ def progress_page():
 <div class="btn-row"><label class="btn btn-secondary" for="pImport">Load progress file</label></div></section>
 <section class="panel block p-next" id="pNext" hidden><p class="eyebrow">YOUR NEXT LESSON</p><div class="p-next-row"><div><h2 id="pNextTitle"></h2><p class="note" id="pNextWhere"></p></div><a class="btn btn-primary" id="pNextGo" href="#">Start lesson</a></div>
 <label class="p-role-pick note">Roadmap: <select id="pRole"></select></label></section>
+<section class="panel block" id="reviewQueue"><h2>Practice results</h2><div id="studyStats"></div></section>
 <section class="panel block" id="pRecent" hidden><h2>Pick up where you left off</h2><ul class="p-list" id="pRecentList"></ul></section>
 <section class="panel block"><h2>Roadmaps</h2><p class="note">Open a roadmap to see each topic and the lessons left.</p><div class="p-rows" id="pRoles"></div></section>
 <section class="panel block"><h2>Tracks</h2><p class="note">Open a track to see each module.</p><div class="p-rows" id="pTracks"></div></section>
@@ -1400,7 +1376,7 @@ def site_files():
     write(".well-known/mcptry-verify.txt", "mcptry-verify=vAJPsebNMK1sdfr33vxeyEUH9qZ_kYgx\n")
     write(".well-known/mcp-registry-auth", (Path(__file__).parent / "mcp" / "mcp-registry-auth").read_text(encoding="utf-8"))
     base = BASE
-    urls = ["", "about/", "new/", "progress/", "roadmap/", "jobs/", "news/"] + (["experiences/"] if EXPERIENCES_PUBLIC else []) + ["mock/"] + [f'mock/{m["id"]}/' for m in mocks.MOCKS] + [f'mock/{m["id"]}/{r["id"]}/' for m in mocks.MOCKS for r in m["rounds"]] + sql_pages.urls() + [f"quiz/{s}/" for s in QUIZ_SLUG.values()] + (["mcp/"] if MCP_PUBLIC else []) + ["privacy/"] + [f'tracks/{t["id"]}/' for t in TRACKS] + [l["url"] for l in ORDERED]
+    urls = ["", "coding/", "about/", "new/", "progress/", "roadmap/", "jobs/", "news/"] + (["experiences/"] if EXPERIENCES_PUBLIC else []) + ["mock/"] + [f'mock/{m["id"]}/' for m in mocks.MOCKS] + [f'mock/{m["id"]}/{r["id"]}/' for m in mocks.MOCKS for r in m["rounds"]] + sql_pages.urls() + [f"quiz/{s}/" for s in QUIZ_SLUG.values()] + (["mcp/"] if MCP_PUBLIC else []) + ["privacy/"] + [f'tracks/{t["id"]}/' for t in TRACKS] + [l["url"] for l in ORDERED]
     rows = "".join(f"<url><loc>{base}{u}</loc></url>" for u in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{rows}</urlset>\n')
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n")
@@ -1434,6 +1410,8 @@ def redirects():
 def write(rel, text):
     p = DIST / rel
     p.parent.mkdir(parents=True, exist_ok=True)
+    if rel.endswith(".html") and os.environ.get("AIML_LOCAL_PREVIEW"):
+        text = re.sub(r'<script defer src="https://static.cloudflareinsights.com/[^>]*></script>', '', text)
     p.write_text(text, encoding="utf-8")
 
 

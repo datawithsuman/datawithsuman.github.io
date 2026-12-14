@@ -409,18 +409,10 @@
       results.innerHTML = '<p class="search-empty">Type to search ' + index.length + " lessons.</p>";
       return;
     }
-    var hits = index.filter(function (r) {
-      var hay = (r.title + " " + r.module + " " + r.trackName + " " + r.text + " " + r.type).toLowerCase();
-      return words.every(function (w) { return hay.indexOf(w) > -1; });
-    });
-    if (!hits.length) { results.innerHTML = '<p class="search-empty">No lessons match that.</p>'; return; }
-    var groups = {}, order = [];
-    hits.forEach(function (r) { if (!groups[r.track]) { groups[r.track] = []; order.push(r.track); } groups[r.track].push(r); });
-    results.innerHTML = order.map(function (t) {
-      var g = groups[t];
-      return '<div class="search-group t-' + t + '"><span class="chip type-track">' + esc(g[0].trackName) + "</span>" + g.map(function (r) {
-        return '<a class="search-hit" href="' + root + r.url + '"><b>' + esc(r.title) + "</b><span>" + esc(r.module) + " · " + esc(r.type) + "</span></a>";
-      }).join("") + "</div>";
+    var hits = window.rankLessons(index, input.value);
+    if (!hits.length) { results.innerHTML = '<p class="search-empty">No lessons found. Try fewer words or a broader topic.</p>'; return; }
+    results.innerHTML = hits.map(function (r) {
+      return '<a class="search-hit t-' + r.track + '" href="' + root + r.url + '"><b>' + esc(r.title) + '</b><span>' + esc(r.trackName) + ' · ' + esc(r.module) + '</span></a>';
     }).join("");
   }
   function openSearch() { if (!dialog.open) { dialog.showModal(); input.select(); render(); } }
@@ -448,6 +440,7 @@
     if (!modules.length) return;
     var key = "aimlrounds:open-modules:" + location.pathname;
     function save() {
+      if (document.getElementById("areaPick")?.value || document.getElementById("courseQuery")?.value) return;
       var open = [];
       modules.forEach(function (m) { if (m.open) open.push(m.id); });
       try { localStorage.setItem(key, JSON.stringify(open)); } catch (e) {}
@@ -675,6 +668,7 @@
       return r;
     }
     function render() {
+      if (window.reviewResults) window.reviewResults();
       progress = read(PROGRESS, {}) || {};
       var practice = read("dws.practice", {}) || {}, days = read("dws.days", []) || [];
       var keys = Object.keys(progress), done = keys.filter(function (k) { return progress[k] === "done"; }).length;
@@ -687,7 +681,7 @@
       if (!set[fmt(d)]) d.setDate(d.getDate() - 1);
       while (set[fmt(d)]) { streak++; d.setDate(d.getDate() - 1); }
       document.getElementById("pStreak").textContent = streak;
-      document.getElementById("pEmpty").hidden = keys.length > 0 || Object.keys(practice).length > 0;
+      document.getElementById("pEmpty").hidden = keys.length > 0 || Object.keys(practice).length > 0 || Object.keys(read("checks",{}) || {}).length > 0 || read("oobPassed",false);
 
       var recent = document.getElementById("pRecentList"); recent.innerHTML = "";
       D.tracks.forEach(function (t) {
@@ -736,15 +730,17 @@
         return det;
       }
       var lessonInfo = function (k) { var x = R && R.lessons[k]; return x ? [k, x[0], x[1]] : null; };
-      function roleGroups(r) {
+      function roleGroups(r, optional = false) {
         var gs = [];
         r.rows.forEach(function (rw) { rw.forEach(function (tid) {
+          if (r.useful.includes(tid) !== optional) return;
           gs.push({ name: R.topics[tid].name, lessons: R.topics[tid].lessons.map(lessonInfo).filter(Boolean) });
         }); });
         return gs;
       }
       var roles = document.getElementById("pRoles"); roles.innerHTML = "";
-      if (R) R.roles.forEach(function (r) { roles.appendChild(group(r.name, root + "roadmap/#" + r.id, roleGroups(r))); });
+      if (R) R.roles.forEach(function (r) { roles.appendChild(group(r.name + " · Core", root + "roadmap/#" + r.id, roleGroups(r)));
+        roles.appendChild(group(r.name + " · Useful", root + "roadmap/#" + r.id, roleGroups(r,true))); });
       var tracks = document.getElementById("pTracks"); tracks.innerHTML = "";
       D.tracks.forEach(function (t) {
         var mods = [], by = {};
@@ -763,7 +759,7 @@
         pick.value = role.id;
         var next = null, where = "", gs = roleGroups(role);
         for (var gi = 0; gi < gs.length && !next; gi++) {
-          var cand = gs[gi].lessons.filter(function (l) { return progress[l[0]] === "in-progress"; })[0] || gs[gi].lessons.filter(function (l) { return !isDone(l[0]); })[0];
+          var cand = gs[gi].lessons.filter(function (l) { return !isDone(l[0]); })[0];
           if (cand) { next = cand; where = gs[gi].name; }
         }
         document.getElementById("pNext").hidden = false;

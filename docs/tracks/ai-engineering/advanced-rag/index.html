@@ -21,10 +21,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="../../../assets/site.css?v=d574c7fd">
+<link rel="stylesheet" href="../../../assets/site.css?v=9d5c89e7">
 <link rel="stylesheet" href="../../../assets/lx-bba09c9d.css">
 <script>window.MathJax={tex:{packages:{'[+]':['html']}},svg:{fontCache:'local'},startup:{typeset:false}};</script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg-full.js"></script>
+<link rel="stylesheet" href="../../../assets/interface.css?v=9d5c89e7">
 <!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
 </head>
@@ -32,9 +33,8 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head"><div class="page-wide head-inner">
 <a class="brand" href="../../../"><svg class="logo" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#11141B"/><circle cx="8" cy="14" r="2.4" fill="#fff"/><circle cx="14" cy="14" r="2.4" fill="#fff"/><circle cx="20" cy="14" r="2.4" fill="#fff"/></svg><span>AIML Rounds</span></a>
-<nav class="tabs" aria-label="Tracks"><a class="t-fundamentals" href="../../../tracks/fundamentals/">Fundamentals</a><a class="t-ai-engineering active" href="../../../tracks/ai-engineering/" aria-current="true">AI Engineering</a><a class="t-system-design" href="../../../tracks/system-design/">System Design</a><a class="t-papers" href="../../../tracks/papers/">Papers Explained</a></nav>
-<a class="head-link" href="../../../roadmap/">Roadmap</a><a class="head-link" href="../../../mock/">Mocks</a><a class="head-link" href="../../../sql/">SQL</a><a class="head-link" href="../../../jobs/">Jobs</a>
-<button type="button" class="search-btn" id="searchOpen" aria-haspopup="dialog"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="m11 11 3.5 3.5"/></svg><span class="search-label">Search lessons</span><kbd>Ctrl K</kbd></button>
+<button type="button" class="u-toggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 22 22" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 5H20M2 11H20M2 17H20"/></svg></button><nav id="primaryNav" aria-label="Main"><details class="u-menu"><summary>Learn</summary><div><a href="../../../tracks/fundamentals/">Fundamentals</a><a href="../../../tracks/ai-engineering/">AI Engineering</a><a href="../../../tracks/system-design/">System Design</a><a href="../../../tracks/papers/">Papers Explained</a><a href="../../../tracks/fundamentals/#classical-ml">Classical ML</a></div></details><a href="../../../roadmap/">Roadmap</a><details class="u-menu"><summary>Practice</summary><div><a href="../../../coding/">Python challenge</a><a href="../../../sql/">SQL practice</a><a href="../../../mock/">Mock interviews</a></div></details><a href="../../../jobs/">Jobs</a><a href="../../../progress/">My progress</a></nav>
+<button type="button" class="search-btn" id="searchOpen" aria-label="Search lessons" aria-haspopup="dialog"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="m11 11 3.5 3.5"/></svg><span class="search-label">Search lessons</span><kbd>Ctrl K</kbd></button>
 </div></header>
 <main id="main" class="page-wide lesson-grid" data-lesson="ai-engineering/advanced-rag">
 <aside class="contents" id="sideLeft" aria-label="AI Engineering contents">
@@ -44,9 +44,9 @@
 </aside>
 <article class="lesson">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a><span aria-hidden="true">/</span><a href="../../../tracks/ai-engineering/">AI Engineering</a><span aria-hidden="true">/</span><a href="../../../tracks/ai-engineering/#module-5">RAG</a><span aria-hidden="true">/</span><b aria-current="page">Advanced RAG: Hybrid Search, Re-ranking, Query Rewriting and GraphRAG</b></nav>
-  <div class="lesson-meta"><span class="chip type-concept">Concept</span><span class="mins">25 min</span><span class="before">Before this:</span><a class="chip chip-link t-ai-engineering" href="../../../tracks/ai-engineering/rag-end-to-end/">RAG End to End</a></div>
   <h1 class="h1-lesson">Advanced RAG: Hybrid Search, Re-ranking, Query Rewriting and GraphRAG</h1>
   <p class="lead">Which upgrade cut retrieval failures by 67%?</p>
+  <div class="lesson-meta"><span class="chip type-concept">Concept</span><span class="mins">25 min</span><span class="before">Before this:</span><a class="chip chip-link t-ai-engineering" href="../../../tracks/ai-engineering/rag-end-to-end/">RAG End to End</a></div>
   <div class="lesson-tabs" role="tablist" aria-label="Lesson sections"><button type="button" role="tab" id="tab-intuition" aria-controls="panel-intuition" data-tab="intuition" aria-selected="true">Intuition</button><button type="button" role="tab" id="tab-how" aria-controls="panel-how" data-tab="how" aria-selected="false">How it works</button><button type="button" role="tab" id="tab-practice" aria-controls="panel-practice" data-tab="practice" aria-selected="false">In practice</button><button type="button" role="tab" id="tab-say" aria-controls="panel-say" data-tab="say" aria-selected="false">Say it</button></div><div class="lx"><div class="tab-panel" id="panel-intuition" role="tabpanel" aria-labelledby="tab-intuition" tabindex="-1"><section class="panel block sit" id="situation"><h2 class="eyebrow">The situation</h2>
 <p class="sit-lead">The assistant&#x27;s RAG works for most questions, but misses order IDs like ORD-48213, vague ones like &quot;that thing with my money back&quot; and two-part ones. A colleague wants to jump straight to GraphRAG and agents. The interviewer asks:</p>
 <blockquote class="sit-q">How do you improve retrieval, and which upgrades cut failures by 67%?</blockquote><div class="sit-more"><p class="small" style="margin-top:22px"><b>Running example:</b> the support assistant's RAG works for most questions but misses ones with order IDs ("ORD-48213"), vague ones ("that thing with my money back"), and two-part ones ("refund for late and cold food?").</p><section class="ch" id="c1" data-toc="1 · The problem">
@@ -523,7 +523,8 @@ const counts = toks => toks.reduce((m, t) => (m[t] = (m[t] || 0) + 1, m), {});
 <div class="search-top"><label class="sr" for="searchInput">Search lessons</label><input id="searchInput" type="search" placeholder="Search lessons" autocomplete="off"><button type="button" class="btn-close" id="searchClose">Close</button></div>
 <div id="searchResults" class="search-results" aria-live="polite"></div>
 </dialog>
-<script src="../../../assets/search-index.js?v=d574c7fd"></script>
-<script src="../../../assets/site.js?v=d574c7fd"></script>
+<script src="../../../assets/search-index.js?v=9d5c89e7"></script>
+<script src="../../../assets/site.js?v=9d5c89e7"></script>
+<script src="../../../assets/interface.js?v=9d5c89e7"></script>
 </body>
 </html>

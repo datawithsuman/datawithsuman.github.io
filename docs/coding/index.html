@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find the out-of-bag rows · AIML Rounds</title>
+<meta name="description" content="Python · Classical ML · Random forests">
+<link rel="canonical" href="https://aimlrounds.com/coding/">
+<meta property="og:url" content="https://aimlrounds.com/coding/">
+<meta property="og:site_name" content="AIML Rounds">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Find the out-of-bag rows · AIML Rounds">
+<meta property="og:description" content="Python · Classical ML · Random forests">
+<meta property="og:image" content="https://aimlrounds.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add('has-js')</script>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AIML Rounds: what's new" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../assets/site.css?v=9d5c89e7">
+
+<link rel="stylesheet" href="../assets/interface.css?v=9d5c89e7">
+<!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="page head-inner">
+<a class="brand" href="../"><svg class="logo" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#11141B"/><circle cx="8" cy="14" r="2.4" fill="#fff"/><circle cx="14" cy="14" r="2.4" fill="#fff"/><circle cx="20" cy="14" r="2.4" fill="#fff"/></svg><span>AIML Rounds</span></a>
+<button type="button" class="u-toggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 22 22" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 5H20M2 11H20M2 17H20"/></svg></button><nav id="primaryNav" aria-label="Main"><details class="u-menu"><summary>Learn</summary><div><a href="../tracks/fundamentals/">Fundamentals</a><a href="../tracks/ai-engineering/">AI Engineering</a><a href="../tracks/system-design/">System Design</a><a href="../tracks/papers/">Papers Explained</a><a href="../tracks/fundamentals/#classical-ml">Classical ML</a></div></details><a href="../roadmap/">Roadmap</a><details class="u-menu"><summary>Practice</summary><div><a href="../coding/" aria-current="page">Python challenge</a><a href="../sql/">SQL practice</a><a href="../mock/">Mock interviews</a></div></details><a href="../jobs/">Jobs</a><a href="../progress/">My progress</a></nav>
+<button type="button" class="search-btn" id="searchOpen" aria-label="Search lessons" aria-haspopup="dialog"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="m11 11 3.5 3.5"/></svg><span class="search-label">Search lessons</span><kbd>Ctrl K</kbd></button>
+</div></header>
+<main id="main" class="page u-extra"><p class="u-label">AIML Rounds / coding</p><h1 class="h1-track">Find the out-of-bag rows</h1><p class="lead">Python · Classical ML · Random forests</p>
+<div class="u-run"><section class="panel"><h2>Which rows did the tree miss?</h2>
+<p>A bootstrap sample draws row indices with replacement. Return the indices that never appeared, in ascending order.</p>
+<p>Rows are numbered from <code>0</code> through <code>n - 1</code>. All draws are valid. Return a Python list. Aim for linear time.</p>
+<pre>n = 6
+draws = [2, 2, 0, 5, 0, 2]
+expected = [1, 3, 4]</pre>
+<details><summary>Hint</summary><p>Store the sampled indices in a set. Loop over every original index and check membership.</p></details>
+<p><a href="../tracks/fundamentals/random-forest/">Review Random Forest →</a></p></section>
+<section class="panel"><label for="codeArea"><b>Python editor</b></label>
+<textarea id="codeArea" spellcheck="false" autocorrect="off" autocapitalize="off" aria-describedby="codeHelp">def out_of_bag(n, draws):
+    # Return the missing indices
+    return []</textarea>
+<div class="btn-row"><button id="runCode" class="btn btn-secondary">Run sample</button><button id="gradeCode" class="btn btn-primary">Submit · 5 tests</button></div>
+<pre id="codeResult" role="status">Ready for your first run.</pre><p class="note" id="codeHelp">Python runs in your browser. The first run loads the runtime. Your draft is saved on this device. Run only code you trust.</p></section></div></main><footer class="site-foot"><div class="page foot-inner"><span class="foot-tag">AI &amp; ML, explained simply.</span><nav class="foot-links" aria-label="Site"><a href="../about/">About</a><a href="../new/">What's new</a><a href="../news/">AI news</a><a href="../progress/">My progress</a><a href="../mcp/">MCP server</a><a href="../privacy/">Privacy</a></nav><nav class="foot-social" aria-label="Find us elsewhere"><a href="https://www.linkedin.com/in/sumandey02/" aria-label="LinkedIn" title="LinkedIn" rel=me><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.54h.05c.53-1 1.82-2.05 3.75-2.05 4 0 4.75 2.63 4.75 6.06V21h-4v-5c0-1.2-.02-2.73-1.66-2.73-1.67 0-1.92 1.3-1.92 2.65V21h-4z"/></svg></a><a href="https://x.com/datawithsuman" aria-label="X" title="X" rel=me><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M17.53 3h3.06l-6.69 7.65L21.77 21h-6.16l-4.83-6.31L5.26 21H2.2l7.16-8.18L1.8 3h6.32l4.36 5.77zm-1.07 16.17h1.7L7.2 4.73H5.38z"/></svg></a><a href="mailto:datawithsuman@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 8.2L4.4 7.5v9.5h15.2V7.5zM5.8 7l6.2 4.6L18.2 7z"/></svg></a></nav></div></footer>
+<dialog class="search" id="searchDialog" aria-label="Search lessons">
+<div class="search-top"><label class="sr" for="searchInput">Search lessons</label><input id="searchInput" type="search" placeholder="Search lessons" autocomplete="off"><button type="button" class="btn-close" id="searchClose">Close</button></div>
+<div id="searchResults" class="search-results" aria-live="polite"></div>
+</dialog>
+<script src="../assets/search-index.js?v=9d5c89e7"></script>
+<script src="../assets/site.js?v=9d5c89e7"></script>
+<script src="../assets/interface.js?v=9d5c89e7"></script>
+</body>
+</html>
