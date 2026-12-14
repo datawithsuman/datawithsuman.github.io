@@ -1,14 +1,46 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "days": 7,
  "count": 44,
  "jobs": [
+  {
+   "title": "Lead AI/ML Engineer",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Bengaluru",
+   "posted": "2026-12-13",
+   "url": "https://careers.unitedhealthgroup.com/job/bengaluru/lead-ai-ml-engineer/34088/104576273664",
+   "jd": {
+    "skills": [
+     "Generative AI",
+     "Agents",
+     "Deep learning",
+     "RAG",
+     "LangChain",
+     "MLOps"
+    ],
+    "needs": [
+     "Bachelor's degree in Computer Science, Engineering, Data Science, Artificial Intelligence, Mathematics or a related field; master's degree preferred",
+     "12+ years of experience in AI/ML engineering, software engineering or data engineering, with a track record of delivering enterprise AI solutions to production",
+     "Hands-on deep learning experience using PyTorch and/or TensorFlow, including neural networks, transformers, transfer learning and fine-tuning"
+    ]
+   },
+   "exp": [
+    12,
+    null
+   ],
+   "exp_from": "jd"
+  },
   {
    "title": "Machine Learning Engineer",
    "company": "Bosch",
    "location": "Bengaluru",
    "posted": "2026-12-13",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828438",
+   "exp": [
+    3,
+    4
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Computer vision",
@@ -17,12 +49,7 @@
      "Python",
      "Deep learning"
     ]
-   },
-   "exp": [
-    3,
-    4
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "PRINCIPAL, DATA SCIENTIST",
@@ -121,6 +148,29 @@
   {
    "title": "Evergreen - AI Engineer, AI FDE",
    "company": "Databricks",
+   "location": "Mumbai",
+   "posted": "2026-12-11",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
+   "exp_from": "none",
+   "jd": {
+    "skills": [
+     "Databricks",
+     "Generative AI",
+     "PyTorch",
+     "scikit-learn",
+     "Spark",
+     "AWS"
+    ],
+    "needs": [
+     "Experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy",
+     "Expertise in deploying production-grade GenAI applications, including evaluation and optimizations",
+     "Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc."
+    ]
+   }
+  },
+  {
+   "title": "Evergreen - AI Engineer, AI FDE",
+   "company": "Databricks",
    "location": "Bengaluru",
    "posted": "2026-12-11",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
@@ -142,29 +192,6 @@
      "Experience building Generative AI applications, including RAG, agents, text2sql, fine-tuning, and deploying LLMs, with tools such as HuggingFace, Langchain, and OpenAI",
      "6+ years of hands-on industry data science experience, leveraging typical machine learning and data science tools including pandas, scikit-learn, and TensorFlow/PyTorch",
      "Experience building production-grade machine learning deployments on AWS, Azure, or GCP"
-    ]
-   }
-  },
-  {
-   "title": "Evergreen - AI Engineer, AI FDE",
-   "company": "Databricks",
-   "location": "Mumbai",
-   "posted": "2026-12-11",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
-   "exp_from": "none",
-   "jd": {
-    "skills": [
-     "Databricks",
-     "Generative AI",
-     "PyTorch",
-     "scikit-learn",
-     "Spark",
-     "AWS"
-    ],
-    "needs": [
-     "Experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy",
-     "Expertise in deploying production-grade GenAI applications, including evaluation and optimizations",
-     "Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc."
     ]
    }
   },
@@ -318,28 +345,29 @@
    }
   },
   {
-   "title": "Principal Data Science Manager",
-   "company": "Microsoft",
-   "location": "Hyderabad",
+   "title": "Data Scientist II, Artificial Intelligence",
+   "company": "Expedia",
+   "location": "Bengaluru",
    "posted": "2026-12-10",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557131055",
+   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Artificial-Intelligence_R-111736",
    "exp": [
-    3,
-    null
+    2,
+    5
    ],
    "exp_from": "jd",
    "jd": {
     "skills": [
-     "Statistics",
-     "Optimisation",
      "A/B testing",
-     "Causal inference",
      "Python",
-     "SQL"
+     "SQL",
+     "LLMs",
+     "Generative AI",
+     "Prompt engineering"
     ],
     "needs": [
-     "Doctorate in Data Science, Mathematics, Statistics, Econometrics, Economics, Operations Research, Computer Science, or related field AND 3+ years data-science experience…",
-     "OR Master's Degree in Data Science, Mathematics, Statistics, Econometrics, Economics, Operations Research, Computer Science, or related field AND 5+ years data-science…"
+     "2–5 years of experience in Data Science, Applied AI, or a related role",
+     "Proven experience building and deploying AI or data-driven solutions that delivered measurable business impact",
+     "Bachelor’s or Master’s degree in Computer Science, Data Science, Statistics, Mathematics, Engineering, or a related quantitative field"
     ]
    }
   },
@@ -506,33 +534,6 @@
      "8 years of experience in software development.",
      "5 years of experience in a people management, supervision/team leadership role.",
      "5 years of experience in a technical leadership role; overseeing projects."
-    ]
-   }
-  },
-  {
-   "title": "Data Scientist II, Artificial Intelligence",
-   "company": "Expedia",
-   "location": "Bengaluru",
-   "posted": "2026-12-09",
-   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Artificial-Intelligence_R-111736",
-   "exp": [
-    2,
-    5
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "A/B testing",
-     "Python",
-     "SQL",
-     "LLMs",
-     "Generative AI",
-     "Prompt engineering"
-    ],
-    "needs": [
-     "2–5 years of experience in Data Science, Applied AI, or a related role",
-     "Proven experience building and deploying AI or data-driven solutions that delivered measurable business impact",
-     "Bachelor’s or Master’s degree in Computer Science, Data Science, Statistics, Mathematics, Engineering, or a related quantitative field"
     ]
    }
   },
