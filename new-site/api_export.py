@@ -415,6 +415,8 @@ def export(b):
                                         for q in r["questions"]]} for r in m["rounds"]]} for m in b.mocks.MOCKS]
     roles = []
     for r in b.RM["roles"]:
+        if r["id"] == "all":
+            continue  # The public API lists specialisations only.
         useful = set(r.get("useful", []))
         order = [tid for row in r["rows"] for tid in row]
         roles.append({"id": r["id"], "name": r["name"], "blurb": r.get("blurb", ""), "url": base + f'roadmap/#{r["id"]}',
@@ -439,7 +441,7 @@ def export(b):
     # llms.txt: the standard short map for AI tools, and the full text in one file.
     lines = ["# AIML Rounds", "",
              "> Free AI/ML interview prep: lessons on maths, classical ML, deep learning, NLP, LLMs, RAG, agents, inference, MLOps, "
-             "evals and AI/ML system design, plus role roadmaps, topic quizzes, mock interviews and a daily AI/ML jobs list for India.", "",
+             "evals and AI/ML system design, plus a shared roadmap, topic quizzes, mock interviews and a daily AI/ML jobs list for India.", "",
              f"Every lesson is also available as Markdown under {base}api/v1/lessons/. "
              f"A JSON index is at {base}api/v1/index.json."
              + (" The official AIML Rounds MCP server for Claude and other AI tools is https://mcp.aimlrounds.com/mcp "
@@ -450,7 +452,7 @@ def export(b):
         for l in [x for x in b.ORDERED if x["track"] is t]:
             lines.append(f"- [{l['title']}]({base}api/v1/lessons/{l['key']}.md): {l['lead']}")
         lines.append("")
-    lines += ["## Practice", "", f"- [Role roadmaps]({base}roadmap/)", f"- [Mock interviews]({base}mock/)",
+    lines += ["## Practice", "", f"- [AI & ML Engineering roadmap]({base}roadmap/)", f"- [Mock interviews]({base}mock/)",
               f"- [AI/ML jobs in India]({base}jobs/): updated daily, JSON at {base}jobs/jobs.json", ""]
     (dist / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
     (dist / "llms-full.txt").write_text("\n\n---\n\n".join(full), encoding="utf-8")

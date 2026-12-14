@@ -614,17 +614,13 @@
     });
   }
 
-  // Home page role cards: how much of each role's core path is done.
-  if (window.ROADMAP) {
-    document.querySelectorAll("[data-role-card]").forEach(function (card) {
-      var R = window.ROADMAP, role = R.roles.filter(function (r) { return r.id === card.dataset.roleCard; })[0];
-      if (!role) return;
-      var keys = [].concat.apply([], role.rows).filter(function (t) { return role.useful.indexOf(t) < 0; })
-        .reduce(function (a, t) { return a.concat(R.topics[t].lessons); }, []);
-      var n = keys.filter(function (k) { return progress[k] === "done"; }).length;
-      card.querySelector(".role-meter i").style.width = (100 * n / keys.length) + "%";
-      card.querySelector(".role-note").textContent = n ? n + " of " + keys.length + " core lessons done" : keys.length + " core lessons";
-    });
+  // Count each unique lesson once on the shared roadmap.
+  const overview = document.querySelector(".path-progress");
+  if (overview && window.ROADMAP) {
+    const keys = Object.keys(window.ROADMAP.lessons);
+    const n = keys.filter(k=>progress[k]==="done").length;
+    overview.querySelector("i").style.width = (100*n/keys.length)+"%";
+    overview.querySelector(".role-note").textContent = n+" of "+keys.length+" lessons completed";
   }
 
   // Mock interview timer: optional countdown for a round.
@@ -739,8 +735,6 @@
         return gs;
       }
       var roles = document.getElementById("pRoles"); roles.innerHTML = "";
-      if (R) R.roles.forEach(function (r) { roles.appendChild(group(r.name + " · Core", root + "roadmap/#" + r.id, roleGroups(r)));
-        roles.appendChild(group(r.name + " · Useful", root + "roadmap/#" + r.id, roleGroups(r,true))); });
       var tracks = document.getElementById("pTracks"); tracks.innerHTML = "";
       D.tracks.forEach(function (t) {
         var mods = [], by = {};
@@ -757,6 +751,9 @@
         }
         var role = R.roles.filter(function (r) { return r.id === roleId; })[0] || R.roles[0];
         pick.value = role.id;
+        const link=root+"roadmap/#"+role.id;
+        roles.appendChild(group(role.name+" · Core",link,roleGroups(role)));
+        if(role.useful.length) roles.appendChild(group("Optional topics",link,roleGroups(role,true)));
         var next = null, where = "", gs = roleGroups(role);
         for (var gi = 0; gi < gs.length && !next; gi++) {
           var cand = gs[gi].lessons.filter(function (l) { return !isDone(l[0]); })[0];
@@ -765,11 +762,11 @@
         document.getElementById("pNext").hidden = false;
         if (next) {
           document.getElementById("pNextTitle").textContent = next[1];
-          document.getElementById("pNextWhere").textContent = role.name + " roadmap · " + where;
+          document.getElementById("pNextWhere").textContent = role.name + " · " + where;
           var go = document.getElementById("pNextGo"); go.hidden = false; go.href = root + next[2];
           go.textContent = progress[next[0]] ? "Continue lesson" : "Start lesson";
         } else {
-          document.getElementById("pNextTitle").textContent = "You've finished the " + role.name + " roadmap.";
+          document.getElementById("pNextTitle").textContent = "Completed · " + role.name;
           document.getElementById("pNextWhere").textContent = "Try a mock interview to test it.";
           document.getElementById("pNextGo").hidden = true;
         }

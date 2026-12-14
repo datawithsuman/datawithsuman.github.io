@@ -21,20 +21,13 @@ def feature(tokens,weights,total):
 <div><p class="u-label"><i></i> AI &amp; machine learning</p>
 <h1>Learn AI until you<br>can <em>explain it.</em></h1>
 <p class="u-blurb">Explore {total} visual lessons, solve SQL problems and practise answering real interview questions out loud.</p>
-<div class="btn-row"><a class="btn btn-primary" href="#roadmap">Choose your path &nbsp; ↓</a><a class="btn btn-secondary" href="#tracks">Browse lessons</a></div></div>
+<div class="btn-row"><a class="btn btn-primary" href="#roadmap">See the roadmap &nbsp; ↓</a><a class="btn btn-secondary" href="#tracks">Browse lessons</a></div></div>
 <div class="u-demo" data-weights="{esc(json.dumps(weights))}">
 <div><span class="u-label">Interactive lesson</span><a href="tracks/fundamentals/self-attention/">Self-attention ↗</a></div>
 <svg viewBox="0 0 500 158" aria-hidden="true"></svg>
 <div class="u-words">{buttons}</div>
 <p aria-live="polite">Select a word to see its attention weights.</p>
 <small>Illustrative weights · Select any word</small></div></section>'''
-
-def role_icon(rid):
-    paths = {
-    'ai-engineering':'M4 5h6v6H4zM18 5h6v6h-6zM11 19h6v6h-6zM7 11v4h14v-4M14 15v4',
-    'ml-engineering':'M4 23V5m0 18h21M7 18l5-6 4 3 8-10M19 5h5v5',
-    'data-science':'M4 23h20M7 19v-6h3v6zM14 19V5h3v14zM21 19v-9h3v9z'}
-    return f'<svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" fill="none"><path d="{paths[rid]}"/></svg>'
 
 def course_tools(t, lessons):
     counts = {}

@@ -21,9 +21,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="../../assets/site.css?v=511a961f">
+<link rel="stylesheet" href="../../assets/site.css?v=ef8bbd17">
 
-<link rel="stylesheet" href="../../assets/interface.css?v=511a961f">
+<link rel="stylesheet" href="../../assets/interface.css?v=ef8bbd17">
 <!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
 </head>
@@ -36,7 +36,7 @@
 </div></header>
 <main id="main"><section class="page quiz-page t-fundamentals"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a><span aria-hidden="true">/</span><a href="../../roadmap/">Roadmap</a><span aria-hidden="true">/</span><b aria-current="page">Sequence models quiz</b></nav>
 <p class="eyebrow">QUIZ</p><h1 class="h1-track">Sequence models</h1><p class="lead">3 questions on Sequence models, from 3 lessons. Select an answer to check it. You can retry any question.</p>
-<p class="note">On the roadmap for: ML Engineering.</p>
+<p class="note">AI &amp; ML Engineering roadmap · Deep learning</p>
 <ol class="quiz-list" data-practice="quiz/sequence-models/"><li class="panel quiz-q" id="q1" data-score-key="eb2de614148580cf" data-review="fundamentals/rnns-and-backprop-through-time"><p class="quiz-num">Question 1 of 3</p><h2>Why can&#x27;t a plain RNN remember a word from 50 steps ago?</h2><ol class="quiz-opts"><li><button class="u-choice" data-correct="0" aria-pressed="false"><b>A.</b> It reads every sentence backwards by default</button></li><li><button class="u-choice" data-correct="1" aria-pressed="false"><b>B.</b> Gradients shrink as they pass back through each step</button></li><li><button class="u-choice" data-correct="0" aria-pressed="false"><b>C.</b> Its vocabulary is too small to cover long, varied passages of text</button></li><li><button class="u-choice" data-correct="0" aria-pressed="false"><b>D.</b> It has no memory of earlier steps at all</button></li></ol><details class="quiz-ans"><summary>View answer</summary><p class="quiz-right">✓ B. Gradients shrink as they pass back through each step</p><p>Backprop through time repeatedly multiplies by the same weights, so signals fade or explode.</p><p class="quiz-lesson">Lesson: <a href="../../tracks/fundamentals/rnns-and-backprop-through-time/">RNNs and Backprop Through Time</a></p></details></li><li class="panel quiz-q" id="q2" data-score-key="f8ec37a1845f6d15" data-review="fundamentals/lstm-and-gru"><p class="quiz-num">Question 2 of 3</p><h2>How does an LSTM keep information for hundreds of steps?</h2><ol class="quiz-opts"><li><button class="u-choice" data-correct="1" aria-pressed="false"><b>A.</b> Gates add to a cell state, so memory fades less</button></li><li><button class="u-choice" data-correct="0" aria-pressed="false"><b>B.</b> It uses attention over all the earlier steps</button></li><li><button class="u-choice" data-correct="0" aria-pressed="false"><b>C.</b> It never forgets anything it has ever seen</button></li><li><button class="u-choice" data-correct="0" aria-pressed="false"><b>D.</b> It has many more parameters than a plain RNN</button></li></ol><details class="quiz-ans"><summary>View answer</summary><p class="quiz-right">✓ A. Gates add to a cell state, so memory fades less</p><p>The forget, input and output gates decide what to keep, add and expose; GRUs simplify this.</p><p class="quiz-lesson">Lesson: <a href="../../tracks/fundamentals/lstm-and-gru/">LSTM and GRU</a></p></details></li><li class="panel quiz-q" id="q3" data-score-key="494be3052f5fc859" data-review="fundamentals/seq2seq-and-attention"><p class="quiz-num">Question 3 of 3</p><h2>What problem did attention (Bahdanau) fix in seq2seq translation?</h2><ol class="quiz-opts"><li><button class="u-choice" data-correct="0" aria-pressed="false"><b>A.</b> Slow tokenisation of long input sentences</button></li><li><button class="u-choice" data-correct="1" aria-pressed="false"><b>B.</b> A single fixed vector for the whole source sentence</button></li><li><button class="u-choice" data-correct="0" aria-pressed="false"><b>C.</b> Sentences that were too short to translate well</button></li><li><button class="u-choice" data-correct="0" aria-pressed="false"><b>D.</b> Translating between too many languages at once</button></li></ol><details class="quiz-ans"><summary>View answer</summary><p class="quiz-right">✓ B. A single fixed vector for the whole source sentence</p><p>Long sentences lost detail through the bottleneck; attention removed it, and later led to the Transformer.</p><p class="quiz-lesson">Lesson: <a href="../../tracks/fundamentals/seq2seq-and-attention/">Seq2seq and Bahdanau Attention</a></p></details></li></ol>
 <div class="btn-row"><a class="btn btn-secondary" href="../../roadmap/">Back to the roadmap</a></div>
 </section></main>
@@ -45,8 +45,8 @@
 <div class="search-top"><label class="sr" for="searchInput">Search lessons</label><input id="searchInput" type="search" placeholder="Search lessons" autocomplete="off"><button type="button" class="btn-close" id="searchClose">Close</button></div>
 <div id="searchResults" class="search-results" aria-live="polite"></div>
 </dialog>
-<script src="../../assets/search-index.js?v=511a961f"></script>
-<script src="../../assets/site.js?v=511a961f"></script>
-<script src="../../assets/interface.js?v=511a961f"></script>
+<script src="../../assets/search-index.js?v=ef8bbd17"></script>
+<script src="../../assets/site.js?v=ef8bbd17"></script>
+<script src="../../assets/interface.js?v=ef8bbd17"></script>
 </body>
 </html>

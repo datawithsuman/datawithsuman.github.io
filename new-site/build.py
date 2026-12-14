@@ -246,16 +246,17 @@ def home():
         tracks += (f'<a class="panel track-card t-{t["id"]}" href="tracks/{t["id"]}/"><span class="track-top"><span class="chip track-num">{t["n"]}</span>'
                    f'<span class="status-note">{t["status"]}</span></span><h3>{t["name"]}</h3><p>{t["desc"]}</p><span class="track-tags">{topics}</span>'
                    f'<span class="track-foot"><span>{n} {unit}{extra}</span><span class="track-go">Explore →</span></span></a>')
-    role_cards = "".join(
-        f'<a class="panel role-card" href="roadmap/#{r["id"]}" data-role-card="{r["id"]}"><span class="u-roleicon">{interface.role_icon(r["id"])}<span aria-hidden="true">↗</span></span><h3>{r["name"]}</h3><p>{r["blurb"]}</p>'
-        f'<span class="role-meter"><i></i></span><span class="note role-note">{sum(len(RM["topics"][t]["lessons"]) for row in r["rows"] for t in row)} lessons</span></a>'
-        for r in RM["roles"])
+    stages = "".join(f'<li><span>{i:02}</span>{esc(name)}</li>' for i,name in enumerate(RM["stages"],1))
     html = head_html("AIML Rounds: learn AI until you can explain it",
                      "Short, visual lessons on machine learning, LLMs and system design. Concept lessons end with you saying the answer out loud. Paper lessons end with what changed.", root, path="")
     html += f"""<main id="main">
 {interface.feature(TOKENS,WEIGHTS,len(ORDERED))}
-<section class="page section" id="roadmap"><div class="u-between"><h2>Choose your learning path</h2><a href="progress/">My progress →</a></div>
-<div class="card-grid role-cards">{role_cards}</div></section>
+<section class="page section" id="roadmap"><div class="panel path-intro">
+<div><p class="u-label">Learning roadmap</p><h2>AI &amp; ML Engineering</h2>
+<p>Start with shared foundations. Choose a focus in machine learning, applied AI, generative AI or data science as you progress.</p>
+<div class="btn-row"><a class="btn btn-primary" href="roadmap/">Open roadmap →</a><a class="btn btn-secondary" href="progress/">My progress</a></div>
+<div class="path-progress"><span class="role-meter"><i></i></span><span class="note role-note">{len(ORDERED)} lessons</span></div></div>
+<ol>{stages}</ol></div></section>
 <section class="page section" id="tracks"><h2>Explore all tracks</h2>
 <div class="card-grid">{tracks}</div></section>
 <section class="page section"><h2>Practise for your next interview</h2><div class="card-grid">{start_html}</div></section>
@@ -306,11 +307,11 @@ def quiz_page(tid):
         items += (f'<li class="panel quiz-q" id="q{i}" data-score-key="{hashlib.sha256((key+q).encode()).hexdigest()[:16]}" data-review="{key}"><p class="quiz-num">Question {i} of {len(qs)}</p><h2>{esc(q)}</h2><ol class="quiz-opts">{options}</ol>'
                   f'<details class="quiz-ans"><summary>View answer</summary><p class="quiz-right">✓ {letters[ans]}. {esc(opts[ans])}</p><p>{esc(why)}</p>'
                   f'<p class="quiz-lesson">Lesson: <a href="{root}{les["url"]}">{esc(les["title"])}</a></p></details></li>')
-    roles = [r["name"] for r in RM["roles"] if tid in [x for row in r["rows"] for x in row]]
+    stage = next(name for name,keys in roadmap.STAGES if tid in keys.split())
     html = head_html(f"{name} quiz · AIML Rounds", desc, root, page="quiz", path=f"quiz/{QUIZ_SLUG[tid]}/")
     html += f"""<main id="main"><section class="page quiz-page t-{t['track']}"><nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span aria-hidden="true">/</span><a href="{root}roadmap/">Roadmap</a><span aria-hidden="true">/</span><b aria-current="page">{esc(name)} quiz</b></nav>
 <p class="eyebrow">QUIZ</p><h1 class="h1-track">{esc(name)}</h1><p class="lead">{esc(desc)}</p>
-<p class="note">On the roadmap for: {", ".join(roles)}.</p>
+<p class="note">AI &amp; ML Engineering roadmap · {esc(stage)}</p>
 <ol class="quiz-list" data-practice="quiz/{QUIZ_SLUG[tid]}/">{items}</ol>
 <div class="btn-row"><a class="btn btn-secondary" href="{root}roadmap/">Back to the roadmap</a></div>
 </section></main>
@@ -944,16 +945,16 @@ def roadmaps_page():
 
 
 def roadmap_page():
-    """Role roadmaps: a topic graph per role, a side panel per topic. assets/roadmap.js draws it from roadmap-data.js."""
+    """One roadmap with role-specific priorities and shared progress."""
     root = "../"
-    desc = "A map of topics for each AI role, in the order that makes the next one easy. Click a topic to see its lessons."
-    html = head_html("Roadmaps by role · AIML Rounds", desc, root, page="roadmap", path="roadmap/")
-    tabs = "".join(f'<button type="button" role="tab" id="tab-{r["id"]}" aria-controls="rmGraph" data-role="{r["id"]}">{r["name"]}</button>' for r in RM["roles"])
-    fallback = "".join(f'<section><h2>{r["name"]}</h2><ol>' + "".join(f'<li>{esc(RM["topics"][t]["name"])}</li>' for row in r["rows"] for t in row) + "</ol></section>" for r in RM["roles"])
-    html += f"""<main id="main"><section class="page-wide rm-page"><p class="eyebrow">ROADMAP</p><h1 class="h1-track">Roadmaps by role</h1><p class="lead">{desc}</p>
-<div class="rm-tabs" role="tablist" aria-label="Role">{tabs}</div>
+    desc = "Explore eight stages in order. Choose a specialisation to highlight core topics. Your completed lessons count across every focus."
+    html = head_html("AI & ML Engineering roadmap · AIML Rounds", desc, root, page="roadmap", path="roadmap/")
+    tabs = "".join(f'<button type="button" role="tab" id="tab-{r["id"]}" aria-controls="rmGraph" data-role="{r["id"]}">{esc(r["name"])}</button>' for r in RM["roles"])
+    fallback = "".join(f'<section><h2>{esc(name)}</h2><ol>' + "".join(f'<li>{esc(RM["topics"][t]["name"])}</li>' for t in keys.split()) + "</ol></section>" for name,keys in roadmap.STAGES)
+    html += f"""<main id="main"><section class="page-wide rm-page"><p class="u-label">Learning roadmap</p><h1 class="h1-track">AI &amp; ML Engineering</h1><p class="lead">{desc}</p>
+<div class="rm-tabs" role="tablist" aria-label="Specialisation">{tabs}</div>
 <div class="rm-layout">
-<div class="panel rm-graph" id="rmGraph" role="tabpanel"><noscript>{fallback}</noscript></div>
+<div class="rm-graph unified" id="rmGraph" role="tabpanel"><noscript>{fallback}</noscript></div>
 <aside class="panel rm-summary" id="rmSummary" aria-live="polite"></aside>
 </div>
 </section></main>
@@ -969,11 +970,9 @@ def mock_pages():
     cards = "".join(
         f'<a class="panel role-card" href="{m["id"]}/"><span class="eyebrow">{len(m["rounds"])} rounds</span><h3>{m["name"]}</h3><p>{esc(m["blurb"])}</p></a>'
         for m in mocks.MOCKS)
-    soon = [r["name"] for r in RM["roles"] if r["id"] not in {m["id"] for m in mocks.MOCKS}]
-    soon_html = f'<p class="note">Coming soon: {", ".join(soon)}.</p>' if soon else ""
     html = head_html("Mock interviews · AIML Rounds", desc, "../", page="mock", path="mock/")
     html += f"""<main id="main"><section class="page mock-page"><p class="eyebrow">MOCK INTERVIEWS</p><h1 class="h1-track">Mock interviews</h1><p class="lead">{desc}</p>
-<div class="card-grid role-cards">{cards}</div>{soon_html}
+<div class="card-grid role-cards">{cards}</div>
 <section class="panel block"><h2>How to use a mock</h2><ol class="mock-how"><li>Set the timer, or just note the time.</li><li>Read a question and answer it out loud, as you would to an interviewer.</li><li>Open the model answer and tick off what the interviewer listens for.</li><li>Revisit the linked lessons for anything you missed.</li></ol></section>
 {EXP_STRIP_MOCK}</section></main>
 """
@@ -987,7 +986,7 @@ def mock_pages():
         html += f"""<main id="main"><section class="page mock-page"><nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span aria-hidden="true">/</span><a href="{root}mock/">Mock interviews</a><span aria-hidden="true">/</span><b aria-current="page">{m['name']}</b></nav>
 <p class="eyebrow">MOCK INTERVIEWS</p><h1 class="h1-track">{m['name']}</h1><p class="lead">{esc(m['blurb'])}</p>
 <div class="card-grid role-cards">{rounds}</div>
-<div class="btn-row"><a class="btn btn-secondary" href="{root}roadmap/#{m['id']}">See the {m['name']} roadmap</a></div>
+<div class="btn-row"><a class="btn btn-secondary" href="{root}roadmap/#{m['id']}">Open this specialisation</a></div>
 </section></main>
 """
         write(f'mock/{m["id"]}/index.html', html + foot_html(root))
@@ -1323,7 +1322,7 @@ def feed_xml(items):
 def progress_page():
     """Everything the learner has done, read from this browser's storage by site.js. Nothing is sent anywhere."""
     root = "../"
-    desc = "Your lessons, roadmaps and practice in one place. Saved only in this browser."
+    desc = "Your lessons, roadmap and practice in one place. Saved only in this browser."
     data = {
         "tracks": [{"id": t["id"], "name": t["name"], "lessons": [[l["key"], l["title"], l["url"], l["module"]["name"]] for l in ORDERED if l["track"]["id"] == t["id"]]} for t in TRACKS],
         "practice": [[f"quiz/{QUIZ_SLUG[tid]}/", f'{RM["topics"][tid]["name"]} quiz', len(quizzes.QUIZZES[tid])] for tid in quizzes.READY]
@@ -1338,14 +1337,14 @@ def progress_page():
   <div class="panel stat"><span class="stat-num" id="pStreak">0</span><span class="note">day streak</span></div>
   <div class="panel stat"><span class="stat-num" id="pDays">0</span><span class="note">days studied</span></div>
 </section>
-<section class="panel block" id="pEmpty" hidden><h2>Nothing yet</h2><p>Open any lesson and it shows up here. Not sure where to begin? Pick a <a href="{root}roadmap/">roadmap</a> for your role.</p>
+<section class="panel block" id="pEmpty" hidden><h2>Nothing yet</h2><p>Open any lesson and it shows up here. Not sure where to begin? Choose your focus on the <a href="{root}roadmap/">roadmap</a>.</p>
 <p><b>Started on another browser or device?</b> Progress is saved per browser. Download it from My progress there, then load the file here.</p>
 <div class="btn-row"><label class="btn btn-secondary" for="pImport">Load progress file</label></div></section>
 <section class="panel block p-next" id="pNext" hidden><p class="eyebrow">YOUR NEXT LESSON</p><div class="p-next-row"><div><h2 id="pNextTitle"></h2><p class="note" id="pNextWhere"></p></div><a class="btn btn-primary" id="pNextGo" href="#">Start lesson</a></div>
-<label class="p-role-pick note">Roadmap: <select id="pRole"></select></label></section>
+<label class="p-role-pick note">Specialisation <select id="pRole"></select></label></section>
 <section class="panel block" id="reviewQueue"><h2>Practice results</h2><div id="studyStats"></div></section>
 <section class="panel block" id="pRecent" hidden><h2>Pick up where you left off</h2><ul class="p-list" id="pRecentList"></ul></section>
-<section class="panel block"><h2>Roadmaps</h2><p class="note">Open a roadmap to see each topic and the lessons left.</p><div class="p-rows" id="pRoles"></div></section>
+<section class="panel block"><h2>AI &amp; ML Engineering</h2><p class="note">Your selected focus sets the order of practice. Changing it keeps your completed lessons.</p><div class="p-rows" id="pRoles"></div></section>
 <section class="panel block"><h2>Tracks</h2><p class="note">Open a track to see each module.</p><div class="p-rows" id="pTracks"></div></section>
 <section class="panel block"><h2>Quizzes and mock rounds</h2><p class="note">Counts the answers you have opened.</p><div class="p-rows" id="pPractice"></div></section>
 <section class="panel block" id="pBackup"><h2>Move or back up your progress</h2>

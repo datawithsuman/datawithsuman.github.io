@@ -39,42 +39,28 @@
   var role, lastNode;
 
   function drawGraph() {
-    var cur = here(role);
-    var rows = role.rows.map(function (row, ri) {
-      return '<div class="rm-row">' + row.map(function (tid) {
-        var t = D.topics[tid], c = count(tid), pct = Math.round(100 * c.done / c.total), after = parents(role, tid);
-        var cls = "rm-node t-" + t.track + (isUseful(role, tid) ? " is-useful" : "") + (tid === cur ? " is-here" : "") + (c.done === c.total ? " is-done" : "");
-        return '<button type="button" class="' + cls + '" data-topic="' + tid + '">' +
-          (tid === cur ? '<span class="rm-here">You are here</span>' : "") +
-          '<span class="rm-name">' + esc(t.name) + '</span>' +
-          '<span class="rm-bar" aria-hidden="true"><i style="width:' + pct + '%"></i></span>' +
-          '<span class="rm-count">' + c.done + " / " + c.total + (isUseful(role, tid) ? " · Useful" : "") + '</span>' +
-          (after.length ? '<span class="rm-after">After: ' + after.map(function (p) { return esc(D.topics[p].name); }).join(", ") + '</span>' : "") +
-          '</button>';
-      }).join("") + "</div>";
+    const cur = here(role);
+    graph.innerHTML = role.rows.map((row,i)=>{
+      const topics = row.map(tid=>{
+        const topic=D.topics[tid], c=count(tid), optional=isUseful(role,tid);
+        const status=c.done===c.total?"Done":cur===tid?"Next":optional?"Optional":"Core";
+        return '<button type="button" data-topic="'+tid+'" class="focus-topic t-'+topic.track+
+          (cur===tid?' current':'')+(optional?' extra':'')+'"><span>'+esc(topic.name)+'</span>'+
+          '<span class="priority">'+status+'</span><span class="rm-bar"><i style="width:'+100*c.done/c.total+'%"></i></span>'+
+          '<span class="amount">'+c.done+' / '+c.total+'</span><span aria-hidden="true">›</span></button>';
+      }).join("");
+      const core=row.filter(t=>!isUseful(role,t));
+      const n=core.reduce((n,t)=>n+count(t).total,0);
+      const complete=core.reduce((n,t)=>n+count(t).done,0);
+      const info=n ? complete+" / "+n+(role.id==="all"?" lessons":" core") : "Optional";
+      const practice=i===0 ? '<a class="sql-path" href="'+root+'sql/">Practise SQL →</a>' : '';
+      return '<details class="panel focus-stage" '+(row.includes(cur)||(!cur&&!i)?'open':'')+'>'+
+        '<summary><span class="focus-no">0'+(i+1)+'</span><b>'+esc(D.stages[i])+'</b>'+
+        '<small>'+info+'</small></summary><div class="focus-list">'+topics+practice+'</div></details>';
     }).join("");
-    graph.innerHTML = '<div class="rm-canvas"><svg class="rm-edges" aria-hidden="true"></svg><div class="rm-rows">' + rows + "</div></div>" +
-      '<p class="rm-legend"><span class="rm-key"></span> Core <span class="rm-key is-useful"></span> Useful, if you have time</p>';
-    graph.querySelectorAll(".rm-node").forEach(function (b) {
-      b.addEventListener("click", function () { lastNode = b; openTopic(b.dataset.topic); });
+    graph.querySelectorAll("[data-topic]").forEach(function(b) {
+      b.addEventListener("click", function(){lastNode=b;openTopic(b.dataset.topic);});
     });
-    drawEdges();
-  }
-
-  function drawEdges() {
-    var canvas = graph.querySelector(".rm-canvas"), svg = graph.querySelector(".rm-edges");
-    if (!canvas || getComputedStyle(svg).display === "none") return;
-    var box = canvas.getBoundingClientRect(), paths = "";
-    svg.setAttribute("width", box.width); svg.setAttribute("height", box.height);
-    role.edges.forEach(function (e) {
-      var a = canvas.querySelector('[data-topic="' + e[0] + '"]'), b = canvas.querySelector('[data-topic="' + e[1] + '"]');
-      if (!a || !b) return;
-      var A = a.getBoundingClientRect(), B = b.getBoundingClientRect();
-      var x1 = A.left + A.width / 2 - box.left, y1 = A.bottom - box.top, x2 = B.left + B.width / 2 - box.left, y2 = B.top - box.top;
-      var dy = Math.max(24, (y2 - y1) / 2), faded = isUseful(role, e[0]) || isUseful(role, e[1]);
-      paths += '<path class="' + (faded ? "is-useful" : "") + '" d="M' + x1 + " " + y1 + " C" + x1 + " " + (y1 + dy) + " " + x2 + " " + (y2 - dy) + " " + x2 + " " + y2 + '"/>';
-    });
-    svg.innerHTML = paths;
   }
 
   function drawSummary() {
@@ -98,8 +84,10 @@
       '<ul class="rm-types">' + types + "</ul>" +
       (L ? '<a class="btn btn-primary rm-continue" href="' + root + L[1] + '"><span class="pn-label">' + (n ? "Continue" : "Start here") + "</span>" + esc(L[0]) + "</a>"
          : '<p class="note">All core lessons done. Try the useful topics next.</p>') +
-      (role.mock ? '<a class="btn btn-secondary rm-continue" href="' + root + role.mock + '">Mock interviews for ' + esc(role.name) + '</a>' : "") +
-      '<p class="note">Plus ' + usefulCount + " lessons in useful topics. Progress is saved in this browser only.</p>";
+      '<a class="btn btn-secondary rm-continue" href="' + root + (role.mock || "mock/") + '">' +
+      (role.mock ? "Practise a mock interview" : "Browse mock interviews") + '</a>' +
+      (usefulCount ? '<p class="note">'+usefulCount+' optional lessons remain available.</p>' : '') +
+      '<p class="note">Progress is saved in this browser.</p>';
   }
 
   function openTopic(tid) {
@@ -109,7 +97,7 @@
       return '<tr><td><span class="dot"' + (st ? ' data-state="' + st + '"' : "") + ' role="img" aria-label="' + (st === "done" ? "Done" : st ? "In progress" : "Not started") + '"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 6.2 5.1 8.3 9 4" fill="none" stroke="#fff" stroke-width="1.7"/></svg></span></td>' +
         '<td><a href="' + root + L[1] + '">' + esc(L[0]) + '</a></td><td><span class="chip">' + esc(L[2]) + "</span></td><td class=\"rm-min\">" + (L[3] ? L[3] + " min" : "") + "</td></tr>";
     }).join("");
-    drawer.innerHTML = '<div class="rm-drawer-head"><div><p class="eyebrow">' + (isUseful(role, tid) ? "Useful topic" : "Core topic") + '</p><h2 id="rmDrawerTitle">' + esc(t.name) + '</h2>' +
+    drawer.innerHTML = '<div class="rm-drawer-head"><div><p class="eyebrow">' + (isUseful(role, tid) ? "Optional topic" : "Core topic") + '</p><h2 id="rmDrawerTitle">' + esc(t.name) + '</h2>' +
       '<p class="note">' + c.done + " of " + c.total + ' lessons done</p></div><button type="button" class="btn-close" id="rmClose">Close</button></div>' +
       '<span class="rm-bar rm-bar-big" aria-hidden="true"><i style="width:' + Math.round(100 * c.done / c.total) + '%"></i></span>' +
       (t.quiz ? '<a class="panel rm-quiz" href="' + root + t.quiz + '"><span><b>Take the ' + esc(t.name) + ' quiz</b><span>' + t.quizN + ' questions, each with the answer</span></span><span aria-hidden="true">→</span></a>' : "") +
@@ -134,6 +122,7 @@
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !drawer.hidden) closeTopic(); });
 
   function setRole(id, push) {
+    if(!drawer.hidden) closeTopic();
     role = roleById(id) || D.roles[0];
     tabs.forEach(function (t) {
       var on = t.dataset.role === role.id;
@@ -152,9 +141,6 @@
       var n = tabs[(i + k + tabs.length) % tabs.length]; n.focus(); setRole(n.dataset.role, true);
     });
   });
-  var timer;
-  window.addEventListener("resize", function () { clearTimeout(timer); timer = setTimeout(drawEdges, 120); });
   window.addEventListener("hashchange", function () { setRole(location.hash.slice(1), false); });
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(drawEdges);
   setRole(location.hash.slice(1) || read("dws.role", D.roles[0].id), false);
 })();

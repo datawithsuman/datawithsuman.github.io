@@ -51,39 +51,58 @@ TOPICS = {
     "papers": ("Key papers", ("group", "papers", None)),
 }
 
-ROLES = [
-    {
-        "id": "ai-engineering", "name": "AI Engineering",
-        "blurb": "Build products on LLMs: prompting, RAG, agents, serving and the systems around them.",
-        "rows": [["la", "prob", "mlcore"], ["nn", "nlp"], ["attn"], ["arch", "papers"], ["pre", "infer", "interp"],
-                 ["post", "llmops"], ["prompt", "llmgen"], ["rag"], ["agents", "evals"], ["sdllm"]],
-        "edges": [("la", "nn"), ("prob", "nn"), ("mlcore", "nn"), ("nn", "attn"), ("nlp", "attn"), ("attn", "arch"), ("attn", "papers"),
-                  ("arch", "pre"), ("arch", "infer"), ("pre", "post"), ("infer", "llmops"), ("arch", "interp"), ("post", "prompt"), ("post", "llmgen"),
-                  ("prompt", "rag"), ("rag", "agents"), ("llmops", "agents"), ("llmgen", "agents"), ("agents", "sdllm"), ("rag", "evals"), ("llmgen", "evals"), ("evals", "sdllm")],
-        "useful": ["la", "prob", "mlcore", "interp"],
-    },
-    {
-        "id": "ml-engineering", "name": "ML Engineering",
-        "blurb": "Train, ship and run models: classic ML, deep learning, MLOps, serving and ML system design.",
-        "rows": [["la", "calc", "prob"], ["mlcore", "feat", "stats"], ["lin", "trees", "metrics"], ["nn", "clf", "unsup", "mlops"],
-                 ["train", "ab"], ["cnn", "seq", "genm"], ["attn"], ["arch", "infer", "interp"], ["prompt", "sdrec"], ["rag", "evals"], ["sdllm"]],
-        "edges": [("la", "mlcore"), ("calc", "mlcore"), ("prob", "stats"), ("mlcore", "lin"), ("stats", "lin"), ("mlcore", "trees"), ("feat", "trees"),
-                  ("stats", "metrics"), ("lin", "nn"), ("lin", "clf"), ("trees", "unsup"), ("metrics", "mlops"), ("nn", "train"), ("metrics", "ab"),
-                  ("train", "cnn"), ("train", "seq"), ("train", "genm"), ("seq", "attn"), ("attn", "arch"), ("attn", "infer"), ("attn", "interp"), ("mlops", "infer"),
-                  ("arch", "prompt"), ("infer", "sdrec"), ("prompt", "rag"), ("infer", "sdllm"), ("rag", "sdllm"), ("rag", "evals"), ("evals", "sdllm")],
-        "useful": ["clf", "unsup", "ab", "genm", "arch", "prompt", "rag", "interp", "evals"],
-    },
-    {
-        "id": "data-science", "name": "Data Science",
-        "blurb": "Answer questions with data: statistics, classic ML, experiments and A/B tests.",
-        "rows": [["la", "prob", "calc"], ["mlcore", "stats", "feat"], ["lin", "trees", "metrics", "info"], ["clf", "unsup", "ts", "ab"],
-                 ["nn", "sdexp"], ["nlp", "sdrec"]],
-        "edges": [("la", "mlcore"), ("calc", "mlcore"), ("prob", "stats"), ("stats", "info"), ("mlcore", "lin"), ("stats", "lin"), ("mlcore", "trees"),
-                  ("feat", "trees"), ("stats", "metrics"), ("lin", "clf"), ("trees", "unsup"), ("metrics", "ts"), ("metrics", "ab"),
-                  ("clf", "nn"), ("ab", "sdexp"), ("nn", "nlp"), ("ab", "sdrec")],
-        "useful": ["calc", "info", "nn", "nlp", "sdrec"],
-    },
+# Every lesson has one position. A focus changes priority, never lesson IDs.
+STAGES = [
+    ("Core foundations", "la calc prob stats info"),
+    ("Machine learning", "mlcore feat lin metrics trees clf unsup ts ab"),
+    ("Deep learning", "nn train cnn seq genm nlp attn"),
+    ("LLM engineering", "arch pre post llmgen"),
+    ("Applied AI", "prompt rag agents evals interp"),
+    ("Production engineering", "mlops infer llmops"),
+    ("System design", "sdllm sdrec sdexp"),
+    ("Research papers", "papers"),
 ]
+SHARED = "la prob mlcore lin metrics".split()
+FOCUS = [
+    ("ai-engineering", "AI Engineer", "Build AI products with retrieval, agents, evaluation and reliable serving.",
+     "nn nlp attn arch pre post llmgen prompt rag agents evals infer llmops sdllm papers"),
+    ("ml-engineering", "ML Engineer", "Train, deploy and monitor predictive models and recommendation systems.",
+     "calc stats feat trees nn train cnn seq attn mlops infer sdllm sdrec"),
+    ("genai-engineering", "GenAI Engineer", "Adapt language models, evaluate their outputs and optimise inference.",
+     "info nn train genm nlp attn arch pre post llmgen prompt rag evals interp infer llmops papers"),
+    ("data-science", "Data Scientist", "Analyse data, compare models and design experiments for product decisions.",
+     "stats feat trees clf unsup ts ab sdexp"),
+]
+# Direct topic prerequisites. The existing lesson-level links remain available.
+BEFORE = {
+    "stats":"prob", "info":"prob", "mlcore":"la prob", "feat":"mlcore",
+    "lin":"la mlcore", "metrics":"prob lin", "trees":"feat mlcore", "clf":"lin",
+    "unsup":"la feat", "ts":"metrics", "ab":"stats", "nn":"lin",
+    "train":"nn", "cnn":"train", "seq":"train", "genm":"nn", "attn":"nn nlp",
+    "arch":"attn", "pre":"arch", "post":"pre", "llmgen":"arch", "prompt":"llmgen",
+    "rag":"prompt", "agents":"prompt", "evals":"metrics llmgen", "interp":"arch",
+    "mlops":"metrics", "infer":"arch", "llmops":"infer", "sdrec":"metrics",
+    "sdexp":"ab", "sdllm":"metrics", "papers":"attn",
+}
+ORDER = [t for _,ids in STAGES for t in ids.split()]
+if len(set(ORDER)) != len(ORDER) or set(ORDER) != set(TOPICS):
+    raise ValueError("Each topic must occur exactly once")
+EDGES = [(a,b) for b,deps in BEFORE.items() for a in deps.split()]
+if any(ORDER.index(a)>=ORDER.index(b) for a,b in EDGES):
+    raise ValueError("The roadmap must introduce prerequisites first")
+
+def focus(id, name, blurb, keys):
+    core=set(SHARED + keys.split())
+    if core-set(ORDER):
+        raise ValueError(f"Unknown topics in {id}")
+    for a,b in reversed(sorted(EDGES,key=lambda edge:ORDER.index(edge[1]))):
+        if b in core:
+            core.add(a)
+    return dict(id=id, name=name, blurb=blurb, rows=[v.split() for _,v in STAGES],
+                edges=EDGES, useful=[t for t in ORDER if t not in core])
+
+ROLES = [focus("all", "Full roadmap", "Work through all eight stages or choose a specialisation to prioritise the lessons you need.", " ".join(ORDER))]
+ROLES.extend(focus(*spec) for spec in FOCUS)
 
 
 def build_data(ordered, type_label):
@@ -125,4 +144,6 @@ def build_data(ordered, type_label):
                 raise SystemExit(f'{role["id"]}: unknown topic {t}')
     lessons = {l["key"]: [l["title"], l["url"], type_label[l["type"]], l.get("minutes") or 0] for l in ordered if l["key"] in used}
     roles = [{**r, "edges": [list(e) for e in r["edges"]]} for r in ROLES]
-    return {"topics": topics, "lessons": lessons, "roles": roles}
+    if set(lessons) != {l["key"] for l in ordered}:
+        raise ValueError("At least one lesson is missing from the roadmap")
+    return {"topics": topics, "lessons": lessons, "roles": roles, "stages": [name for name,_ in STAGES]}
