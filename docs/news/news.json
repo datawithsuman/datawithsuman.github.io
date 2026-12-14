@@ -1,9 +1,36 @@
 {
- "updated": "2026-12-13T21:34+00:00",
+ "updated": "2026-12-14T14:02+00:00",
  "days": 7,
  "count": 119,
- "sources": 23,
+ "sources": 24,
  "items": [
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-14T10:42+00:00",
+   "topic": "agents",
+   "title": "South Korea Rolls Out Nationwide Agentic AI Service for Citizens",
+   "url": "https://analyticsindiamag.com/ai-news/south-korea-rolls-out-nationwide-agentic-ai-service-for-citizens",
+   "sum": "The service will become available from December 15, giving around 52 million citizens access to AI agents without having to download any third-party apps."
+  },
+  {
+   "src": "Simon Willison",
+   "ab": "SW",
+   "at": "2026-12-13T23:45+00:00",
+   "topic": "agents",
+   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+   "sum": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal."
+  },
+  {
+   "src": "Simon Willison",
+   "ab": "SW",
+   "at": "2026-12-13T22:16+00:00",
+   "topic": "research",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "sum": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results."
+  },
   {
    "src": "LangChain",
    "ab": "LC",
@@ -30,6 +57,15 @@
    "title": "TCS Unveils Agentic AI Tool for US Health Insurers",
    "url": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers",
    "sum": "The AWS-based demonstrator draws on government health plan data and market signals to help insurers assess rival products and prepare bids."
+  },
+  {
+   "src": "Eugene Yan",
+   "ab": "EY",
+   "at": "2026-12-12T00:00+00:00",
+   "topic": "research",
+   "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+   "url": "https://eugeneyan.com/speaking/neurips-2026",
+   "sum": "The nuance behind an aggregated eval score, and where evals go next."
   },
   {
    "src": "Simon Willison",
@@ -164,7 +200,7 @@
    "topic": "infer",
    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
    "url": "https://huggingface.co/blog/hf-s3ream",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets Published December 11, 2026 Update on GitHub Upvote 33 +27 Mathieu Morlon glutamatt Follow huggin…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets Published December 11, 2026 Update on GitHub Upvote 38 +32 Mathieu Morlon glutamatt Follow huggin…"
   },
   {
    "src": "Vercel",
@@ -210,7 +246,7 @@
    "topic": "infer",
    "title": "The Open Data Behind Nemotron Models",
    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The Open Data Behind Nemotron Models Enterprise + Article Published December 10, 2026 Upvote 40 +34 Will Jennings WillJenningsDC Follow nvidia Michael Boone RestingCo…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The Open Data Behind Nemotron Models Enterprise + Article Published December 10, 2026 Upvote 42 +36 Will Jennings WillJenningsDC Follow nvidia Michael Boone RestingCo…"
   },
   {
    "src": "AWS",
@@ -303,7 +339,7 @@
    "topic": "infer",
    "title": "Training the next Olmo with Google Cloud TPUs",
    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Training the next Olmo with Google Cloud TPUs Enterprise Article Published December 10, 2026 Upvote 21 +15 Kyle Wiggers Ai2Comms Follow allenai :last-child]:mb-0\"> Ta…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Training the next Olmo with Google Cloud TPUs Enterprise Article Published December 10, 2026 Upvote 20 +14 Kyle Wiggers Ai2Comms Follow allenai :last-child]:mb-0\"> Ta…"
   },
   {
    "src": "OpenAI",
@@ -384,7 +420,7 @@
    "topic": "infer",
    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU Team Article Published December 10, 2026 Upvote 20 +14 Tianchi Liu liu-tianchi F…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU Team Article Published December 10, 2026 Upvote 19 +13 Tianchi Liu liu-tianchi F…"
   },
   {
    "src": "OpenAI",
@@ -429,7 +465,7 @@
    "topic": "infer",
    "title": "Phonon TTS now speaks 15 languages",
    "url": "https://huggingface.co/blog/phonon-15-languages",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Phonon TTS now speaks 15 languages Published December 10, 2026 Update on GitHub Upvote 35 +29 Olesia Krizhevich olesiagradium Follow gradium david blum davencyw Follo…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Phonon TTS now speaks 15 languages Published December 10, 2026 Update on GitHub Upvote 38 +32 Olesia Krizhevich olesiagradium Follow gradium david blum davencyw Follo…"
   },
   {
    "src": "Hugging Face",
@@ -555,7 +591,7 @@
    "topic": "agents",
    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Agents That Wake Up: How CUGA Listens, Acts and Reports Back Enterprise Article Published December 9, 2026 Upvote 11 +5 Anupama Murthi anupamamurthi Follow ibm-resear…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Agents That Wake Up: How CUGA Listens, Acts and Reports Back Enterprise Article Published December 9, 2026 Upvote 12 +6 Anupama Murthi anupamamurthi Follow ibm-resear…"
   },
   {
    "src": "OpenAI",
@@ -648,15 +684,6 @@
    "sum": "Now in public beta: a gateway that handles credentials, identity and access for every tool call an agent makes, with policies, approvals and traces."
   },
   {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-09T10:01+00:00",
-   "topic": "tools",
-   "title": "TCS Selected to Build BIS' AI-Powered Digital Portal",
-   "url": "https://analyticsindiamag.com/ai-news/tcs-selected-to-build-ai-powered-digital-platform-for-bis",
-   "sum": "The project will consolidate certification, hallmarking, and laboratory services onto a common system expected to serve nearly 7.5 lakh users."
-  },
-  {
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-09T09:00+00:00",
@@ -673,15 +700,6 @@
    "title": "The State of Production AI in 2026",
    "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
    "sum": "A year in production AI: what Vercel AI Gateway data reveals about the models, agents and economics that shaped 2026."
-  },
-  {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-09T04:14+00:00",
-   "topic": "agents",
-   "title": "Canva Launches AI Agent Cora to Create Editable Designs Across Visual Suite",
-   "url": "https://analyticsindiamag.com/ai-news/canva-launches-cora-ai-agent-to-create-editable-designs-across-visual-suite",
-   "sum": "Cora can handle entire creative projects, from interpreting an initial brief to producing editable designs that users can refine and collaborate on."
   },
   {
    "src": "Hugging Face",
@@ -916,7 +934,7 @@
    "topic": "infer",
    "title": "Post-quantum SSH on the Hub",
    "url": "https://huggingface.co/blog/ssh-post-quantum",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Post-quantum SSH on the Hub Published December 8, 2026 Update on GitHub Upvote 57 +51 Adrien XciD Follow :last-child]:mb-0\"> Who is affected What changes What you nee…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Post-quantum SSH on the Hub Published December 8, 2026 Update on GitHub Upvote 58 +52 Adrien XciD Follow :last-child]:mb-0\"> Who is affected What changes What you nee…"
   },
   {
    "src": "Vercel",
@@ -1061,24 +1079,6 @@
    "title": "Harness Adapters for All, Now!",
    "url": "https://huggingface.co/blog/harness-adapters-for-all",
    "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Harness Adapters for All, Now!"
-  },
-  {
-   "src": "Latent Space",
-   "ab": "LS",
-   "at": "2026-12-06T21:52+00:00",
-   "topic": "tools",
-   "title": "The Case for AI Systems Engineering",
-   "url": "https://latent.space/p/aisys/",
-   "sum": "Search ⌘ K Appearance Light Dark System Subscribe Welcome back ⌄ Signed in with Google Email & account My shortlist Membership & billing View paid plans Sign out"
-  },
-  {
-   "src": "Latent Space",
-   "ab": "LS",
-   "at": "2026-12-06T05:37+00:00",
-   "topic": "agents",
-   "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-   "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-   "sum": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th..."
   }
  ]
 }
