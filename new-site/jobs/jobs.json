@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-15",
  "days": 7,
- "count": 45,
+ "count": 50,
  "jobs": [
   {
    "title": "Lead AI/ ML Engineer",
@@ -9,6 +9,11 @@
    "location": "Hyderabad",
    "posted": "2026-12-15",
    "url": "https://careers.unitedhealthgroup.com/job/hyderabad/lead-ai-ml-engineer/34088/104320815376",
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "LLMs",
@@ -23,10 +28,109 @@
      "2+ years of hands-on AI/ML experience",
      "2+ years of experience building and deploying Generative AI solutions"
     ]
+   }
+  },
+  {
+   "title": "Lead AI/ML Engineer",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Bengaluru",
+   "posted": "2026-12-15",
+   "url": "https://careers.unitedhealthgroup.com/job/bengaluru/lead-ai-ml-engineer/34088/104646100032",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "NLP",
+     "Deep learning",
+     "Optimisation",
+     "Computer vision"
+    ],
+    "needs": [
+     "Undergraduate degree or equivalent experience"
+    ]
    },
    "exp": [
-    8,
+    7,
     null
+   ],
+   "exp_from": "title"
+  },
+  {
+   "title": "AI/ML Engineer- (Python, LangChain, LangGraph, MCP)",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Hyderabad",
+   "posted": "2026-12-15",
+   "url": "https://careers.unitedhealthgroup.com/job/hyderabad/ai-ml-engineer-python-langchain-langgraph-mcp/34088/101972236512",
+   "jd": {
+    "skills": [
+     "Azure",
+     "Agents",
+     "RAG",
+     "Vector databases",
+     "LangChain",
+     "Python"
+    ],
+    "needs": [
+     "Graduate or Postgraduate in Computer Science /Engineering/Science or related field, B.Tech./MCA/Graduation (15+ years of formal education, Correspondence courses are not…",
+     "Hands-on expertise with: Lang Chain, Lang Graph and MCP (Model Context Protocol)",
+     "Experience with RAG architecture, including Vector storage and retrieval, Embedding pipelines, Query routing and relevance tuning"
+    ]
+   },
+   "exp": [
+    15,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Gen AI Engineer - AD",
+   "company": "KPMG",
+   "location": "Pune",
+   "posted": "2026-12-15",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30047731",
+   "jd": {
+    "skills": [
+     "Generative AI",
+     "RAG",
+     "LLMs",
+     "Agents",
+     "Vector databases",
+     "Deep learning"
+    ],
+    "needs": [
+     "Job Title: Associate Director Role: AI Architect Experience: 12+ Years About the Role: We are seeking a Principal AI Engineer / AI Architect with extensive experience in…",
+     "Generative AI: Proven experience in LLM fine-tuning, prompt engineering, and production deployment."
+    ]
+   },
+   "exp": [
+    12,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "AI Architect- Associate Director",
+   "company": "KPMG",
+   "location": "Bengaluru",
+   "posted": "2026-12-15",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30048766",
+   "jd": {
+    "skills": [
+     "Azure",
+     "Agents",
+     "MLOps",
+     "Generative AI",
+     "RAG",
+     "Python"
+    ],
+    "needs": [
+     "Generative AI: Proven experience with Agentic AI solutions, RAG, fine-tuning, and deployment in production.",
+     "Agentic AI: Hands-on experience with agentic AI frameworks such as LangChain, AutoGen, Semantic Kernel , or similar, with understanding of production-grade agent…",
+     "13 - 16 years of experience in AI/ML development, with at least 5 years in Generative AI and advanced AI systems ."
+    ]
+   },
+   "exp": [
+    13,
+    16
    ],
    "exp_from": "jd"
   },
@@ -36,6 +140,11 @@
    "location": "Bengaluru",
    "posted": "2026-12-15",
    "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30050262",
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Python",
@@ -50,9 +159,31 @@
      "Deep expertise in applied AI/ML, including generative AI, LLMs, and agent-based frameworks.",
      "Proficiency in Python, JavaScript, or similar languages, and experience with APIs, microservices, and enterprise integration."
     ]
+   }
+  },
+  {
+   "title": "Senior Staff Software Engineer, ML/Quality Search",
+   "company": "Google",
+   "location": "Bengaluru",
+   "posted": "2026-12-15",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/121940230373548742",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "NLP",
+     "Generative AI",
+     "MLOps",
+     "Recommender systems",
+     "Search and ranking"
+    ],
+    "needs": [
+     "8 years of experience in software development.",
+     "5 years of experience with one or more of the following: Speech/audio (e.g., technology duplicating and responding to the human voice), reinforcement learning (e.g.…",
+     "5 years of experience with design and architecture; and testing/launching software products."
+    ]
    },
    "exp": [
-    3,
+    8,
     null
    ],
    "exp_from": "jd"
@@ -63,12 +194,48 @@
    "location": "Bengaluru",
    "posted": "2026-12-15",
    "url": "https://higher.gs.com/roles/169324",
-   "jd": {},
    "exp": [
     3,
     null
    ],
+   "exp_from": "jd",
+   "jd": {}
+  },
+  {
+   "title": "Data Scientist I A - GBS IND",
+   "company": "Bank of America",
+   "location": "Chennai",
+   "posted": "2026-12-15",
+   "url": "https://careers.bankofamerica.com/en-us/job-detail/26038301/data-scientist-i-a-gbs-ind-multiple-locations",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "Python",
+     "SQL",
+     "Spark",
+     "Time series",
+     "Optimisation"
+    ],
+    "needs": [
+     "Bachelor's degree in statistics, operations research, economics, finance, physics or mathematics",
+     "Proficiency in programming languages such as SQL, Python, or R",
+     "Knowledge of databases and SQL language for Oracle, and Hive/Impala"
+    ]
+   },
+   "exp": [
+    6,
+    9
+   ],
    "exp_from": "jd"
+  },
+  {
+   "title": "AI/ML Engineer",
+   "company": "Apple",
+   "location": "Hyderabad",
+   "posted": "2026-12-15",
+   "url": "https://jobs.apple.com/en-in/details/200699236/ai-ml-engineer",
+   "jd": {},
+   "exp_from": "none"
   },
   {
    "title": "ML System Software Engineer",
@@ -76,8 +243,8 @@
    "location": "Bengaluru",
    "posted": "2026-12-15",
    "url": "https://jobs.apple.com/en-in/details/200699728/ml-system-software-engineer",
-   "jd": {},
-   "exp_from": "none"
+   "exp_from": "none",
+   "jd": {}
   },
   {
    "title": "AI Engineer (Platform Engineering)",
@@ -85,6 +252,15 @@
    "location": "Hyderabad",
    "posted": "2026-12-15",
    "url": "https://jobs.apple.com/en-in/details/200699498/ai-engineer-platform-engineering",
+   "exp_from": "none",
+   "jd": {}
+  },
+  {
+   "title": "Data Scientist II, eCommerce Services Data engineering and Analytics",
+   "company": "Amazon",
+   "location": "Bengaluru",
+   "posted": "2026-12-15",
+   "url": "https://www.amazon.jobs/en/jobs/10630090/data-scientist-ii-ecommerce-services-data-engineering-and-analytics",
    "jd": {},
    "exp_from": "none"
   },
@@ -167,38 +343,16 @@
    }
   },
   {
-   "title": "Senior AI/ML Engineer",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Chennai",
-   "posted": "2026-12-14",
-   "url": "https://careers.unitedhealthgroup.com/job/chennai/senior-ai-ml-engineer/34088/98153162720",
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "RAG",
-     "Agents",
-     "LLMs",
-     "Vector databases",
-     "AWS",
-     "LangChain"
-    ],
-    "needs": [
-     "Bachelor's or Master's degree in Computer Science, Artificial Intelligence, Data Science, or a related field",
-     "8+ years of overall software / AI engineering experience",
-     "2+ years of direct hands-on experience building and deploying GenAI / LLM-based applications in production"
-    ]
-   }
-  },
-  {
    "title": "Principal Applied Scientist",
    "company": "Microsoft",
    "location": "Hyderabad",
    "posted": "2026-12-14",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557107726",
+   "exp": [
+    6,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Statistics",
@@ -211,36 +365,6 @@
     "needs": [
      "Bachelor's Degree in Statistics, Econometrics, Computer Science, Electrical or Computer Engineering, or related field AND 6+ years related experience (e.g., statistics…",
      "OR Master's Degree in Statistics, Econometrics, Computer Science, Electrical or Computer Engineering, or related field AND 4+ years related experience (e.g., statistics…"
-    ]
-   },
-   "exp": [
-    6,
-    null
-   ],
-   "exp_from": "jd"
-  },
-  {
-   "title": "Data Scientist II, Marketplace Analytics",
-   "company": "Expedia",
-   "location": "Bengaluru",
-   "posted": "2026-12-14",
-   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Marketplace-Analytics_R-109369",
-   "exp": [
-    1,
-    2
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "SQL",
-     "Python",
-     "Optimisation"
-    ],
-    "needs": [
-     "1-2+ years for Bachelors/Masters grad (preference for Mathematics or Scientific degree)",
-     "Demonstrates begineer level understanding and correct applicaton of descriptive statistics. Like Analysis of variance, regression analysis & knowledge of basic…",
-     "Has a basic knowledge of the business domain and uses this knowledge to refine the question at the heart of the modelling project, drive model design decisions (i.e.…"
     ]
    }
   },
@@ -938,33 +1062,6 @@
      "5+ years of experience designing, implementing, and integrating enterprise data solutions spanning data engineering, cloud platforms, system integration, solution…",
      "5+ years of hands-on experience with modern data platforms , Databricks, Snowflake, and/or Microsoft Fabric , including lakehouse design, warehouse modeling, semantic…",
      "5+ years of hands-on experience architecting and implementing solutions on public cloud platforms such as Azure, AWS, or Google Cloud"
-    ]
-   }
-  },
-  {
-   "title": "AI or ML Engineer",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Hyderabad",
-   "posted": "2026-12-08",
-   "url": "https://careers.unitedhealthgroup.com/job/hyderabad/ai-or-ml-engineer/34088/101972236512",
-   "exp": [
-    15,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Azure",
-     "Agents",
-     "RAG",
-     "Vector databases",
-     "LangChain",
-     "Python"
-    ],
-    "needs": [
-     "Graduate or Postgraduate in Computer Science /Engineering/Science or related field, B.Tech./MCA/Graduation (15+ years of formal education, Correspondence courses are not…",
-     "Hands-on expertise with: Lang Chain, Lang Graph and MCP (Model Context Protocol)",
-     "Experience with RAG architecture, including Vector storage and retrieval, Embedding pipelines, Query routing and relevance tuning"
     ]
    }
   },
