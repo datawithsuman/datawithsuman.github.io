@@ -1,8 +1,35 @@
 {
  "updated": "2026-12-16",
  "days": 7,
- "count": 41,
+ "count": 43,
  "jobs": [
+  {
+   "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
+   "company": "Salesforce",
+   "location": "2 locations in India",
+   "posted": "2026-12-16",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
+   "jd": {
+    "skills": [
+     "Fine-tuning",
+     "LLMs",
+     "Optimisation",
+     "Agents",
+     "Python",
+     "PyTorch"
+    ],
+    "needs": [
+     "10+ years of software engineering experience, including technical leadership on production systems.",
+     "Strong Python engineering experience building and maintaining reliable production systems.",
+     "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
+    ]
+   },
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd"
+  },
   {
    "title": "Software Engineering - Data, Lakehouse and AI Data Platform Engineer-Bangalore-Associate",
    "company": "Goldman Sachs",
@@ -15,6 +42,15 @@
    ],
    "exp_from": "jd",
    "jd": {}
+  },
+  {
+   "title": "Machine Learning Engineer II, Enki",
+   "company": "Amazon",
+   "location": "Bengaluru",
+   "posted": "2026-12-16",
+   "url": "https://www.amazon.jobs/en/jobs/10630587/machine-learning-engineer-ii-enki",
+   "jd": {},
+   "exp_from": "none"
   },
   {
    "title": "AI/ML Technical Architect/Senior Technical Architect",
