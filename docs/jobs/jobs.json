@@ -1,14 +1,45 @@
 {
  "updated": "2026-12-16",
  "days": 7,
- "count": 45,
+ "count": 47,
  "jobs": [
+  {
+   "title": "Director, Data Science",
+   "company": "Walmart Global Tech",
+   "location": "Bengaluru",
+   "posted": "2026-12-16",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/Director--Data-Science_R-2728016-1",
+   "jd": {
+    "skills": [
+     "Optimisation",
+     "LLMs",
+     "Statistics",
+     "RAG",
+     "Deep learning",
+     "Python"
+    ],
+    "needs": [
+     "Hands-on experience with distributed GPU training, including data, tensor, and pipeline parallelism, FSDP/DeepSpeed/Megatron-style frameworks, and mixed precision.",
+     "Experience with low-latency inference serving (e.g. vLLM, TensorRT-LLM, Triton Inference Server) and model compression."
+    ]
+   },
+   "exp": [
+    15,
+    null
+   ],
+   "exp_from": "jd"
+  },
   {
    "title": "(IND) DISTINGUISHED, DATA SCIENTIST",
    "company": "Walmart Global Tech",
    "location": "Bengaluru",
    "posted": "2026-12-16",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--DISTINGUISHED--DATA-SCIENTIST_R-2732490-1",
+   "exp": [
+    4,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Computer vision",
@@ -20,12 +51,7 @@
      "Minimum Qualifications:Option 1: Bachelor's degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 6…",
      "Option 2: Master's degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 4 years' experience in an…"
     ]
-   },
-   "exp": [
-    4,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
@@ -53,6 +79,29 @@
      "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
     ]
    }
+  },
+  {
+   "title": "AI or ML Engineer",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Hyderabad",
+   "posted": "2026-12-16",
+   "url": "https://careers.unitedhealthgroup.com/job/hyderabad/ai-or-ml-engineer/34088/104451018768",
+   "jd": {
+    "skills": [
+     "Fine-tuning",
+     "LLMs",
+     "Agents",
+     "Prompt engineering",
+     "Vector databases",
+     "Optimisation"
+    ],
+    "needs": [
+     "Full-time Bachelor's Degree",
+     "Knowledge of Agentic AI, Gen AI & LLMs: GPT based solutions, prompt engineering, agentic AI, AI Agents, Multi agent frameworks",
+     "Knowledge of Programming: Python (primary); (Preferred : React Based UI developer)"
+    ]
+   },
+   "exp_from": "none"
   },
   {
    "title": "Azure AI Platform- Embedded Product Engineer",
@@ -86,8 +135,8 @@
    "location": "Bengaluru",
    "posted": "2026-12-16",
    "url": "https://www.amazon.jobs/en/jobs/10628689/machine-learning-engineer-ii-field-ai-inference",
-   "jd": {},
-   "exp_from": "none"
+   "exp_from": "none",
+   "jd": {}
   },
   {
    "title": "Applied Scientist II, International Seller Services",
@@ -383,6 +432,33 @@
    "jd": {}
   },
   {
+   "title": "AI DevOps Engineer",
+   "company": "Siemens Healthineers",
+   "location": "India",
+   "posted": "2026-12-14",
+   "url": "https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/PUN-MIC-T-4/AI-DevOps-Engineer_R-31066",
+   "jd": {
+    "skills": [
+     "MLOps",
+     "Kubernetes",
+     "Docker",
+     "Python",
+     "AWS",
+     "GCP"
+    ],
+    "needs": [
+     "Bachelor's or Master's degree in Computer Science, Engineering, Data Science/related field.",
+     "3+ years of software engineering experience.",
+     "2+ years of experience working on DevOps or Generative AI solutions."
+    ]
+   },
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
    "title": "AI/ML Technical Architect/Senior Technical Architect",
    "company": "Salesforce",
    "location": "Bengaluru",
@@ -629,31 +705,6 @@
      "Graduate degree or equivalent experience",
      "5+ years of experience in software development",
      "4+ years of hands on experience delivering AI/ML solutions in production environments"
-    ]
-   }
-  },
-  {
-   "title": "Lead AI Platform Backend Engineer/Senior Associate Director",
-   "company": "HSBC",
-   "location": "Hyderabad",
-   "posted": "2026-12-11",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612809845",
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "title",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "RAG",
-     "Python",
-     "AWS",
-     "Azure",
-     "Agents"
-    ],
-    "needs": [
-     "Bring strong software engineering fundamentals and experience designing modular maintainable systems"
     ]
    }
   },
