@@ -1,8 +1,32 @@
 {
  "updated": "2026-12-16",
  "days": 7,
- "count": 44,
+ "count": 45,
  "jobs": [
+  {
+   "title": "(IND) DISTINGUISHED, DATA SCIENTIST",
+   "company": "Walmart Global Tech",
+   "location": "Bengaluru",
+   "posted": "2026-12-16",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--DISTINGUISHED--DATA-SCIENTIST_R-2732490-1",
+   "jd": {
+    "skills": [
+     "Computer vision",
+     "Generative AI",
+     "Statistics",
+     "Agents"
+    ],
+    "needs": [
+     "Minimum Qualifications:Option 1: Bachelor's degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 6…",
+     "Option 2: Master's degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 4 years' experience in an…"
+    ]
+   },
+   "exp": [
+    4,
+    null
+   ],
+   "exp_from": "jd"
+  },
   {
    "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
    "company": "Salesforce",
@@ -36,12 +60,12 @@
    "location": "Hyderabad",
    "posted": "2026-12-16",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557138952",
-   "jd": {},
    "exp": [
     3,
     null
    ],
-   "exp_from": "jd"
+   "exp_from": "jd",
+   "jd": {}
   },
   {
    "title": "Software Engineering - Data, Lakehouse and AI Data Platform Engineer-Bangalore-Associate",
@@ -57,13 +81,22 @@
    "jd": {}
   },
   {
+   "title": "Machine Learning Engineer II, Field AI Inference",
+   "company": "Amazon",
+   "location": "Bengaluru",
+   "posted": "2026-12-16",
+   "url": "https://www.amazon.jobs/en/jobs/10628689/machine-learning-engineer-ii-field-ai-inference",
+   "jd": {},
+   "exp_from": "none"
+  },
+  {
    "title": "Applied Scientist II, International Seller Services",
    "company": "Amazon",
    "location": "Hyderabad",
    "posted": "2026-12-16",
    "url": "https://www.amazon.jobs/en/jobs/10630642/applied-scientist-ii-international-seller-services",
-   "jd": {},
-   "exp_from": "none"
+   "exp_from": "none",
+   "jd": {}
   },
   {
    "title": "Machine Learning Engineer II, Enki",
@@ -238,6 +271,11 @@
    "location": "Pune",
    "posted": "2026-12-15",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612826617",
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "title",
    "jd": {
     "skills": [
      "Fine-tuning",
@@ -252,12 +290,7 @@
      "Demonstrate deep expertise in inference optimisation including KV-cache batching quantisation and operator optimisation",
      "Show practical experience integrating inference frameworks such as vLLM TensorRT-LLM or SGLang for production performance"
     ]
-   },
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "title"
+   }
   },
   {
    "title": "Senior Staff Software Engineer, ML/Quality Search",
@@ -605,6 +638,11 @@
    "location": "Hyderabad",
    "posted": "2026-12-11",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612809845",
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "title",
    "jd": {
     "skills": [
      "LLMs",
@@ -617,12 +655,7 @@
     "needs": [
      "Bring strong software engineering fundamentals and experience designing modular maintainable systems"
     ]
-   },
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "title"
+   }
   },
   {
    "title": "Senior AI Architect",
@@ -778,33 +811,6 @@
      "RAG",
      "Transformers",
      "Azure"
-    ]
-   }
-  },
-  {
-   "title": "Senior AI ML Engineer with Databricks Experience",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Hyderabad",
-   "posted": "2026-12-09",
-   "url": "https://careers.unitedhealthgroup.com/job/hyderabad/senior-ai-ml-engineer-with-databricks-experience/34088/104057297280",
-   "exp": [
-    3,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Databricks",
-     "Spark",
-     "SQL",
-     "Azure",
-     "Generative AI",
-     "Agents"
-    ],
-    "needs": [
-     "Full-time Bachelor's or Master's degree in Computer Science, Data Science, Statistics, Engineering or a related field",
-     "3+ years of hands-on experience with the Databricks platform, including notebooks, Lakeflow Jobs, Delta Lake, Unity Catalog, MLflow and Model Serving",
-     "Hands-on experience with scikit-learn, XGBoost or LightGBM, and PyTorch or TensorFlow"
     ]
    }
   },
