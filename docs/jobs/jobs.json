@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-16",
  "days": 7,
- "count": 43,
+ "count": 44,
  "jobs": [
   {
    "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
@@ -9,6 +9,11 @@
    "location": "2 locations in India",
    "posted": "2026-12-16",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Fine-tuning",
@@ -23,9 +28,17 @@
      "Strong Python engineering experience building and maintaining reliable production systems.",
      "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
     ]
-   },
+   }
+  },
+  {
+   "title": "Azure AI Platform- Embedded Product Engineer",
+   "company": "Microsoft",
+   "location": "Hyderabad",
+   "posted": "2026-12-16",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138952",
+   "jd": {},
    "exp": [
-    10,
+    3,
     null
    ],
    "exp_from": "jd"
@@ -44,40 +57,22 @@
    "jd": {}
   },
   {
+   "title": "Applied Scientist II, International Seller Services",
+   "company": "Amazon",
+   "location": "Hyderabad",
+   "posted": "2026-12-16",
+   "url": "https://www.amazon.jobs/en/jobs/10630642/applied-scientist-ii-international-seller-services",
+   "jd": {},
+   "exp_from": "none"
+  },
+  {
    "title": "Machine Learning Engineer II, Enki",
    "company": "Amazon",
    "location": "Bengaluru",
    "posted": "2026-12-16",
    "url": "https://www.amazon.jobs/en/jobs/10630587/machine-learning-engineer-ii-enki",
-   "jd": {},
-   "exp_from": "none"
-  },
-  {
-   "title": "AI/ML Technical Architect/Senior Technical Architect",
-   "company": "Salesforce",
-   "location": "Bengaluru",
-   "posted": "2026-12-15",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
-   "exp": [
-    12,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "RAG",
-     "Agents",
-     "Fine-tuning",
-     "Python",
-     "AWS"
-    ],
-    "needs": [
-     "12+ years of experience in software, security or platform engineering, with 4+ years in AI/ML or AI security.",
-     "Strong hands-on engineering skills in Python and at least one of Java, Go or TypeScript. You can build, debug and review production code.",
-     "Experience with Secure SDLC and DevSecOps tooling (SAST, DAST, SCA), vulnerability management and penetration testing."
-    ]
-   }
+   "exp_from": "none",
+   "jd": {}
   },
   {
    "title": "Lead AI/ ML Engineer",
@@ -238,6 +233,33 @@
    }
   },
   {
+   "title": "Senior AI/ML Infrastructure Engineer/Senior Associate Director Software Engineering",
+   "company": "HSBC",
+   "location": "Pune",
+   "posted": "2026-12-15",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612826617",
+   "jd": {
+    "skills": [
+     "Fine-tuning",
+     "Optimisation",
+     "LLMs",
+     "Python",
+     "Kubernetes",
+     "Docker"
+    ],
+    "needs": [
+     "Bring substantial experience building AI platform capabilities spanning model hosting inference optimisation and fine-tuning pipelines",
+     "Demonstrate deep expertise in inference optimisation including KV-cache batching quantisation and operator optimisation",
+     "Show practical experience integrating inference frameworks such as vLLM TensorRT-LLM or SGLang for production performance"
+    ]
+   },
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "title"
+  },
+  {
    "title": "Senior Staff Software Engineer, ML/Quality Search",
    "company": "Google",
    "location": "Bengaluru",
@@ -261,31 +283,6 @@
      "8 years of experience in software development.",
      "5 years of experience with one or more of the following: Speech/audio (e.g., technology duplicating and responding to the human voice), reinforcement learning (e.g.…",
      "5 years of experience with design and architecture; and testing/launching software products."
-    ]
-   }
-  },
-  {
-   "title": "Data Scientist II – Hotels.com Loyalty Analytics",
-   "company": "Expedia",
-   "location": "Bengaluru",
-   "posted": "2026-12-15",
-   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II---Hotelscom-Loyalty-Analytics_R-111945-1",
-   "exp": [
-    3,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Python",
-     "SQL",
-     "Statistics",
-     "A/B testing"
-    ],
-    "needs": [
-     "Bachelor's, Master’s, PhD; Mathematics, Science, Statistics, Economics degree; or equivalent related professional experience as applicable",
-     "You typically have 3+ years experience in a similar analytical role",
-     "You have solid SQL skills and a working knowledge of Python (or R) to structure, transform and visualise large datasets, and a willingness to learn new frameworks and…"
     ]
    }
   },
@@ -351,6 +348,33 @@
    "url": "https://www.amazon.jobs/en/jobs/10630090/data-scientist-ii-ecommerce-services-data-engineering-and-analytics",
    "exp_from": "none",
    "jd": {}
+  },
+  {
+   "title": "AI/ML Technical Architect/Senior Technical Architect",
+   "company": "Salesforce",
+   "location": "Bengaluru",
+   "posted": "2026-12-14",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
+   "exp": [
+    12,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "RAG",
+     "Agents",
+     "Fine-tuning",
+     "Python",
+     "AWS"
+    ],
+    "needs": [
+     "12+ years of experience in software, security or platform engineering, with 4+ years in AI/ML or AI security.",
+     "Strong hands-on engineering skills in Python and at least one of Java, Go or TypeScript. You can build, debug and review production code.",
+     "Experience with Secure SDLC and DevSecOps tooling (SAST, DAST, SCA), vulnerability management and penetration testing."
+    ]
+   }
   },
   {
    "title": "Data Scientist (ML) - 3 to 5 years",
@@ -426,6 +450,31 @@
     "needs": [
      "Bachelor's Degree in Statistics, Econometrics, Computer Science, Electrical or Computer Engineering, or related field AND 6+ years related experience (e.g., statistics…",
      "OR Master's Degree in Statistics, Econometrics, Computer Science, Electrical or Computer Engineering, or related field AND 4+ years related experience (e.g., statistics…"
+    ]
+   }
+  },
+  {
+   "title": "Data Scientist II – Hotels.com Loyalty Analytics",
+   "company": "Expedia",
+   "location": "Bengaluru",
+   "posted": "2026-12-14",
+   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II---Hotelscom-Loyalty-Analytics_R-111945-1",
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "Python",
+     "SQL",
+     "Statistics",
+     "A/B testing"
+    ],
+    "needs": [
+     "Bachelor's, Master’s, PhD; Mathematics, Science, Statistics, Economics degree; or equivalent related professional experience as applicable",
+     "You typically have 3+ years experience in a similar analytical role",
+     "You have solid SQL skills and a working knowledge of Python (or R) to structure, transform and visualise large datasets, and a willingness to learn new frameworks and…"
     ]
    }
   },
@@ -551,6 +600,31 @@
    }
   },
   {
+   "title": "Lead AI Platform Backend Engineer/Senior Associate Director",
+   "company": "HSBC",
+   "location": "Hyderabad",
+   "posted": "2026-12-11",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612809845",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "RAG",
+     "Python",
+     "AWS",
+     "Azure",
+     "Agents"
+    ],
+    "needs": [
+     "Bring strong software engineering fundamentals and experience designing modular maintainable systems"
+    ]
+   },
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "title"
+  },
+  {
    "title": "Senior AI Architect",
    "company": "EXL",
    "location": "India",
@@ -659,33 +733,6 @@
    }
   },
   {
-   "title": "AI/ML Engineer, Cloud Experience - Multiple Locations",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Chennai",
-   "posted": "2026-12-10",
-   "url": "https://careers.unitedhealthgroup.com/job/chennai/ai-ml-engineer-cloud-experience-multiple-locations/34088/104419517024",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "Python",
-     "Docker",
-     "AWS",
-     "GCP",
-     "Azure"
-    ],
-    "needs": [
-     "5+ years of experience in Python programming",
-     "3+ years of hands-on experience in modern cloud infrastructure (AWS, Azure or Google. GCP is a plus)",
-     "3+ years of experience working with various AI/ML infrastructure, tools and platforms across the full stack of AI/ML technology"
-    ]
-   }
-  },
-  {
    "title": "Senior Data Scientist - Python, ML, LLM",
    "company": "Optum (UnitedHealth Group)",
    "location": "Noida",
@@ -709,29 +756,6 @@
      "Bachelor's or Master's degree in Engineering, Computer Science, Statistics, Mathematics, Economics, or related quantitative discipline, or equivalent practical experience",
      "5+ years of hands-on experience in Data Science, AI/ML, or Advanced Analytics roles",
      "Solid hands-on experience with Spark, Hive, Databricks, and distributed data processing"
-    ]
-   }
-  },
-  {
-   "title": "AI or ML Engineer",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Hyderabad",
-   "posted": "2026-12-10",
-   "url": "https://careers.unitedhealthgroup.com/job/hyderabad/ai-or-ml-engineer/34088/104451018768",
-   "exp_from": "none",
-   "jd": {
-    "skills": [
-     "Fine-tuning",
-     "LLMs",
-     "Agents",
-     "Prompt engineering",
-     "Vector databases",
-     "Optimisation"
-    ],
-    "needs": [
-     "Full-time Bachelor's Degree",
-     "Knowledge of Agentic AI, Gen AI & LLMs: GPT based solutions, prompt engineering, agentic AI, AI Agents, Multi agent frameworks",
-     "Knowledge of Programming: Python (primary); (Preferred : React Based UI developer)"
     ]
    }
   },
@@ -927,32 +951,6 @@
    ],
    "exp_from": "title",
    "jd": {}
-  },
-  {
-   "title": "DataOps / MLOps Engineer II",
-   "company": "Sigmoid",
-   "location": "Bengaluru",
-   "posted": "2026-12-08",
-   "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8936127002",
-   "exp": [
-    4,
-    5
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "MLOps",
-     "Python",
-     "AWS",
-     "GCP",
-     "Agents",
-     "LLMs"
-    ],
-    "needs": [
-     "Role Overview We are looking for a skilled DataOps / MLOps Engineer with 4–5 years of experience in building, deploying, and managing end-to-end Machine Learning and…",
-     "Hands-on experience with Git, GitHub/GitLab, branching strategies, and CI/CD pipelines."
-    ]
-   }
   }
  ]
 }
