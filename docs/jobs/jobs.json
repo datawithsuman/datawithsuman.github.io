@@ -4,10 +4,84 @@
  "count": 43,
  "jobs": [
   {
+   "title": "Principal ML Engineer",
+   "company": "Sprinklr",
+   "location": "Gurugram",
+   "posted": "2026-12-17",
+   "url": "https://sprinklr.wd1.myworkdayjobs.com/careers/job/India---Haryana---Gurgaon/Principal-ML-Engineer_113674-JOB",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "Agents",
+     "Optimisation",
+     "Kubernetes",
+     "PyTorch",
+     "Docker"
+    ],
+    "needs": [
+     "Degree in Computer Science or a related quantitative field from a Tier 1 college.",
+     "At least 7 years of experience in machine learning, with a distinguished track record as a senior individual contributor driving technically fast-paced, high-impact AI…",
+     "Deep hands-on experience with modern LLMs (both frontier APIs and open-weight models such as Llama, Qwen, Gemma, or Mistral) and post-training techniques—including fine-…"
+    ]
+   },
+   "exp": [
+    7,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Senior AI/ML Engineer",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Noida",
+   "posted": "2026-12-17",
+   "url": "https://careers.unitedhealthgroup.com/job/noida/senior-ai-ml-engineer/34088/103229769088",
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "RAG",
+     "LangChain",
+     "Python",
+     "SQL",
+     "PyTorch"
+    ],
+    "needs": [
+     "8+ years of hands-on software development experience using Java, SQL, Git, APIs, and automated testing",
+     "5+ years of software engineering experience",
+     "2+ years of experience in developing and supporting AI/ML applications, LLM"
+    ]
+   }
+  },
+  {
+   "title": "Data Scientist",
+   "company": "EXL",
+   "location": "Gurugram",
+   "posted": "2026-12-17",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/22200",
+   "exp_from": "none",
+   "jd": {
+    "skills": [
+     "Python",
+     "SQL",
+     "Statistics"
+    ],
+    "needs": [
+     "Experience in Data Science, Machine Learning, and Statistical Modeling.",
+     "Strong proficiency in Python, SQL, and data visualization tools.",
+     "Knowledge of predictive analytics and model development lifecycle."
+    ]
+   }
+  },
+  {
    "title": "Director, Data Science",
    "company": "Walmart Global Tech",
    "location": "Bengaluru",
-   "posted": "2026-12-17",
+   "posted": "2026-12-16",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/Director--Data-Science_R-2728016-1",
    "exp": [
     15,
@@ -33,7 +107,7 @@
    "title": "(IND) DISTINGUISHED, DATA SCIENTIST",
    "company": "Walmart Global Tech",
    "location": "Bengaluru",
-   "posted": "2026-12-17",
+   "posted": "2026-12-16",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--DISTINGUISHED--DATA-SCIENTIST_R-2732490-1",
    "exp": [
     4,
@@ -52,53 +126,6 @@
      "Option 2: Master's degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 4 years' experience in an…"
     ]
    }
-  },
-  {
-   "title": "Senior AI/ML Engineer",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Noida",
-   "posted": "2026-12-17",
-   "url": "https://careers.unitedhealthgroup.com/job/noida/senior-ai-ml-engineer/34088/103229769088",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "RAG",
-     "LangChain",
-     "Python",
-     "SQL",
-     "PyTorch"
-    ],
-    "needs": [
-     "8+ years of hands-on software development experience using Java, SQL, Git, APIs, and automated testing",
-     "5+ years of software engineering experience",
-     "2+ years of experience in developing and supporting AI/ML applications, LLM"
-    ]
-   },
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "jd"
-  },
-  {
-   "title": "Data Scientist",
-   "company": "EXL",
-   "location": "Gurugram",
-   "posted": "2026-12-17",
-   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/22200",
-   "jd": {
-    "skills": [
-     "Python",
-     "SQL",
-     "Statistics"
-    ],
-    "needs": [
-     "Experience in Data Science, Machine Learning, and Statistical Modeling.",
-     "Strong proficiency in Python, SQL, and data visualization tools.",
-     "Knowledge of predictive analytics and model development lifecycle."
-    ]
-   },
-   "exp_from": "none"
   },
   {
    "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
@@ -156,12 +183,12 @@
    "location": "Hyderabad",
    "posted": "2026-12-16",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557138952",
-   "jd": {},
    "exp": [
     3,
     null
    ],
-   "exp_from": "jd"
+   "exp_from": "jd",
+   "jd": {}
   },
   {
    "title": "Software Engineering - Data, Lakehouse and AI Data Platform Engineer-Bangalore-Associate",
@@ -678,7 +705,7 @@
    "title": "PRINCIPAL, DATA SCIENTIST",
    "company": "Walmart Global Tech",
    "location": "Bengaluru",
-   "posted": "2026-12-12",
+   "posted": "2026-12-11",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/PRINCIPAL--DATA-SCIENTIST_R-2725702",
    "exp": [
     10,
@@ -705,7 +732,7 @@
    "title": "Staff, Machine Learning Engineer",
    "company": "Walmart Global Tech",
    "location": "Bengaluru",
-   "posted": "2026-12-12",
+   "posted": "2026-12-11",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Staff--Machine-Learning-Engineer_R-2727716",
    "exp": [
     4,
@@ -725,33 +752,6 @@
      "Strong software engineering experience building and operating distributed, scalable production systems, with proficiency in Python and experience in a systems or backend…",
      "Hands-on experience with deep learning and model development or integration using PyTorch or a comparable framework; understanding of model training, fine-tuning…",
      "Experience with distributed ML workloads and serving frameworks such as Ray Train and Ray Serve, PyTorch Distributed, vLLM, NVIDIA Triton Inference Server, or equivalent…"
-    ]
-   }
-  },
-  {
-   "title": "SENIOR, DATA SCIENTIST",
-   "company": "Walmart Global Tech",
-   "location": "Bengaluru",
-   "posted": "2026-12-11",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--DATA-SCIENTIST_R-2727691",
-   "exp": [
-    4,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "Fine-tuning",
-     "Statistics",
-     "A/B testing",
-     "Optimisation",
-     "Generative AI"
-    ],
-    "needs": [
-     "Strong hands-on expertise in Python, machine learning, deep learning, NLP, information retrieval, computer vision, multimodal AI, and model evaluation.",
-     "Experience with distributed training and inference, large-scale model serving, and massively parallel GPU systems; ability to use AI coding assistants effectively and…",
-     "4+ years of experience building machine learning models or developing algorithms for business applications."
     ]
    }
   },
@@ -864,6 +864,33 @@
    }
   },
   {
+   "title": "SENIOR, DATA SCIENTIST",
+   "company": "Walmart Global Tech",
+   "location": "Bengaluru",
+   "posted": "2026-12-10",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--DATA-SCIENTIST_R-2727691",
+   "exp": [
+    4,
+    null
+   ],
+   "exp_from": "jd",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "Fine-tuning",
+     "Statistics",
+     "A/B testing",
+     "Optimisation",
+     "Generative AI"
+    ],
+    "needs": [
+     "Strong hands-on expertise in Python, machine learning, deep learning, NLP, information retrieval, computer vision, multimodal AI, and model evaluation.",
+     "Experience with distributed training and inference, large-scale model serving, and massively parallel GPU systems; ability to use AI coding assistants effectively and…",
+     "4+ years of experience building machine learning models or developing algorithms for business applications."
+    ]
+   }
+  },
+  {
    "title": "Senior Data Scientist - Python, ML, LLM",
    "company": "Optum (UnitedHealth Group)",
    "location": "Noida",
@@ -909,29 +936,6 @@
      "RAG",
      "Transformers",
      "Azure"
-    ]
-   }
-  },
-  {
-   "title": "Software Engineer, ML Infrastructure, PhD, Early Career, 2027",
-   "company": "Google",
-   "location": "Bengaluru",
-   "posted": "2026-12-09",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/139786798740972230",
-   "exp_from": "none",
-   "jd": {
-    "skills": [
-     "GCP",
-     "PyTorch",
-     "TensorFlow",
-     "JAX",
-     "Python",
-     "NLP"
-    ],
-    "needs": [
-     "PhD degree in Computer Science, Electrical Engineering, or a related technical field, or currently pursuing a PhD with formal thesis submission completed prior to the…",
-     "Experience in software development for large-scale distributed systems, machine learning infrastructure, compilers, or performance optimization.",
-     "Experience in Machine Learning model development and deployment frameworks (e.g., PyTorch, Tensorflow, Jax, Ray), AI accelerators (e.g., TPUs, GPUs), model architectures…"
     ]
    }
   }
