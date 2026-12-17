@@ -1,9 +1,36 @@
 {
- "updated": "2026-12-17T05:50+00:00",
+ "updated": "2026-12-17T13:01+00:00",
  "days": 7,
- "count": 132,
+ "count": 136,
  "sources": 22,
  "items": [
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-17T06:22+00:00",
+   "topic": "tools",
+   "title": "MapmyIndia Maker Launches 3D AI World Platform on Mappls",
+   "url": "https://analyticsindiamag.com/ai-news/ce-info-systems-takes-mappls-beyond-maps-with-3d-world-ai-platform",
+   "sum": "Mappls World combines a 3D digital representation of the Earth with navigation tools and APIs for developers. It is initially rolling it out on the web."
+  },
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-17T05:58+00:00",
+   "topic": "models",
+   "title": "Google Launches Gemini Titanium to Outsmart Cybercriminals",
+   "url": "https://analyticsindiamag.com/ai-news/google-launches-gemini-titanium-to-outsmart-cybercriminals",
+   "sum": "The model discovered 140 previously unknown vulnerabilities in Chromium during testing by Google's Chrome security team."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-17T00:00+00:00",
+   "topic": "prod",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "sum": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+  },
   {
    "src": "LangChain",
    "ab": "LC",
@@ -140,7 +167,7 @@
    "topic": "infer",
    "title": "Hugging Face Memo Series",
    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Hugging Face Memo Series Team Article Published December 16, 2026 Upvote 21 +15 Ian Reynolds IJ-Reynolds Follow huggingface Irene Solaiman irenesolaiman Follow huggin…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Hugging Face Memo Series Team Article Published December 16, 2026 Upvote 30 +24 Ian Reynolds IJ-Reynolds Follow huggingface Irene Solaiman irenesolaiman Follow huggin…"
   },
   {
    "src": "Anthropic",
@@ -237,6 +264,15 @@
    "ab": "V",
    "at": "2026-12-16T00:00+00:00",
    "topic": "tools",
+   "title": "Muse Image 2.0 and Muse Video 2.0 now available on AI Gateway",
+   "url": "https://vercel.com/changelog/muse-image-2-0-and-muse-video-2-0-now-available-on-ai-gateway",
+   "sum": "Generate images with Meta's Muse Image 2.0 and videos with Muse Video 2.0 through Vercel AI Gateway: one API key and spend tracking."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-16T00:00+00:00",
+   "topic": "tools",
    "title": "TypeSafe AI's Jev 1.16 50% off on AI Gateway",
    "url": "https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway",
    "sum": "Call TypeSafe AI's Jev 1.16 through Vercel AI Gateway with one API key: no provider account, spend tracking, and traces on every request."
@@ -318,19 +354,19 @@
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-15T18:00+00:00",
-   "topic": "models",
-   "title": "Dynamic Weird Machine Programming",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "sum": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+   "topic": "tools",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "sum": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
   },
   {
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-15T18:00+00:00",
-   "topic": "tools",
-   "title": "The judgement bubble",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "sum": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+   "topic": "models",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "sum": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
   },
   {
    "src": "Google",
@@ -357,7 +393,7 @@
    "topic": "infer",
    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs Enterprise + Article Published December 15, 2026 Upvote 48 +42 Vid Kocij…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs Enterprise + Article Published December 15, 2026 Upvote 50 +44 Vid Kocij…"
   },
   {
    "src": "Google",
@@ -550,7 +586,7 @@
    "topic": "agents",
    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
    "url": "https://huggingface.co/blog/phonon-small",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB Published December 15, 2026 Update on GitHub Upvote 14 +8 Olesia Krizhevich olesiag…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB Published December 15, 2026 Update on GitHub Upvote 16 +10 Olesia Krizhevich olesia…"
   },
   {
    "src": "Vercel",
@@ -783,9 +819,9 @@
    "ab": "OAI",
    "at": "2026-12-14T00:00+00:00",
    "topic": "prod",
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "sum": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "sum": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
   },
   {
    "src": "OpenAI",
@@ -801,9 +837,9 @@
    "ab": "OAI",
    "at": "2026-12-14T00:00+00:00",
    "topic": "prod",
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "sum": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "sum": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
   },
   {
    "src": "Vercel",
