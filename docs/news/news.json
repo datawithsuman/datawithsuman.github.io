@@ -1,9 +1,36 @@
 {
- "updated": "2026-12-18T05:21+00:00",
+ "updated": "2026-12-18T12:43+00:00",
  "days": 7,
- "count": 134,
+ "count": 137,
  "sources": 25,
  "items": [
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-18T12:37+00:00",
+   "topic": "agents",
+   "title": "The Open-Source AI Tools That Changed How Developers Built in 2026",
+   "url": "https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026",
+   "sum": "From autonomous agents and coding assistants to inference engines, persistent memory and decision models, a new generation of developer-built tools is reshaping"
+  },
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-18T12:33+00:00",
+   "topic": "models",
+   "title": "BharatGen Launches 1.42B-Parameter Embedding Model for Search Across 23 Languages",
+   "url": "https://analyticsindiamag.com/ai-news/bharatgen-launches-142b-parameter-embedding-model-for-search-across-23-languages",
+   "sum": "The open-weight model can match queries in one language with documents written in another and is available for commercial use under an Apache 2.0 licence."
+  },
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-18T10:15+00:00",
+   "topic": "tools",
+   "title": "TCS to Build Maharashtra's Rental Portal With DigiBOLT AI Platform",
+   "url": "https://analyticsindiamag.com/ai-news/tcs-to-build-maharashtras-rental-portal-with-future-ai-features",
+   "sum": "TCS' platform will cover property discovery, documentation, and rental payments, while giving MHADA data on housing demand and occupancy."
+  },
   {
    "src": "Hugging Face",
    "ab": "HF",
@@ -11,7 +38,7 @@
    "topic": "infer",
    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters Enterprise + Article Published December 18, 2026 Upvote 3 Meshari Alaeena malaeena Fol…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters Enterprise + Article Published December 18, 2026 Upvote 7 +1 Meshari Alaeena malaeena…"
   },
   {
    "src": "LangChain",
@@ -27,7 +54,7 @@
    "ab": "TC",
    "at": "2026-12-18T01:32+00:00",
    "topic": "models",
-   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "title": "Thinking Machines launches its real-time AI model in limited preview",
    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
    "sum": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
   },
@@ -93,7 +120,7 @@
    "topic": "infer",
    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch Enterprise Article Published December 17, 2026 Upvote 4 Abraham Daniels abedaniels Follow ibm-gra…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch Enterprise Article Published December 17, 2026 Upvote 5 Abraham Daniels abedaniels Follow ibm-gra…"
   },
   {
    "src": "Google",
@@ -136,7 +163,7 @@
    "ab": "TC",
    "at": "2026-12-17T17:00+00:00",
    "topic": "agents",
-   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+   "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
    "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
    "sum": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
   },
@@ -283,7 +310,7 @@
    "topic": "infer",
    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness Published December 17, 2026 Update on GitHub Upvote 10 +4 Avijit Ghosh evijit Follow hfpolicy Iren…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness Published December 17, 2026 Update on GitHub Upvote 11 +5 Avijit Ghosh evijit Follow hfpolicy Iren…"
   },
   {
    "src": "Hugging Face",
@@ -292,7 +319,7 @@
    "topic": "agents",
    "title": "SmolSwarm: learning to collaborate through self-distillation",
    "url": "https://huggingface.co/blog/smolswarm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 50 +44 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 59 +53 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
   },
   {
    "src": "LangChain",
@@ -430,7 +457,7 @@
    "topic": "infer",
    "title": "Hugging Face Memo Series",
    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Hugging Face Memo Series Team Article Published December 16, 2026 Upvote 33 +27 Ian Reynolds IJ-Reynolds Follow huggingface Irene Solaiman irenesolaiman Follow huggin…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Hugging Face Memo Series Team Article Published December 16, 2026 Upvote 32 +26 Ian Reynolds IJ-Reynolds Follow huggingface Irene Solaiman irenesolaiman Follow huggin…"
   },
   {
    "src": "Anthropic",
@@ -695,7 +722,7 @@
    "topic": "agents",
    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation Team Article Published December 15, 2026 Upvote 19 +13 Antonio Tiene AntonioTN Foll…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation Team Article Published December 15, 2026 Upvote 18 +12 Antonio Tiene AntonioTN Foll…"
   },
   {
    "src": "Hugging Face",
