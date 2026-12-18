@@ -27,10 +27,10 @@
         opts.map(([name],i)=>button('answer-'+i,name,s.answer===i)).join('')+
         '<div role="status" class="xp-feedback"></div></div>'+
         '<div class="xp-steps">'+u.stages.map(([name],i)=>button('step-'+i,(i+1)+' · '+name,s.stage===i)).join('')+'</div>'+
-        '<div class="xp-trace" aria-live="polite"></div>'+
+        '<div class="xp-trace" tabindex="-1" aria-live="polite"></div>'+
+        '<div class="xp-next"></div>'+
         u.reading.map(([title,note])=>fold(title,para(note))).join('')+
-        (u.sources.length?fold('Sources and further reading',u.sources.map(([label,url,why])=>'<p><a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a> '+esc(why)+'</p>').join('')):'')+
-        '<div class="xp-next">'+button('try','Try the experiment →')+'</div>';
+        (u.sources.length?fold('Sources and further reading',u.sources.map(([label,url,why])=>'<p><a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a> '+esc(why)+'</p>').join('')):'');
     } else {
       content='<h3>'+esc(u.title)+'</h3>'+para(u.goal)+
         '<div class="xp-fields">'+u.fields.map(([name,opts],i)=>'<label>'+esc(name)+'<select data-field="'+i+'">'+choices(opts,s.settings[i])+'</select></label>').join('')+'</div>'+
@@ -43,7 +43,9 @@
   function learn(){
     const u=units[index],s=state();
     const [,title,how,trace,why]=u.stages[s.stage];
-    body.querySelector('.xp-trace').innerHTML='<b>'+esc(title)+'</b>'+para(how)+(trace?'<strong>'+esc(trace)+'</strong>':'')+para(why);
+    body.querySelector('.xp-next').innerHTML=s.stage+1<u.stages.length
+      ?button('advance','Next step →'):button('try','Try the experiment →');
+    body.querySelector('.xp-trace').innerHTML='<small>Step '+(s.stage+1)+' of '+u.stages.length+'</small><b>'+esc(title)+'</b>'+para(how)+(trace?'<strong>'+esc(trace)+'</strong>':'')+para(why);
     if(s.answer!=null){
       const correct=s.answer===u.quiz[2];
       const feedback=body.querySelector('.xp-feedback');
@@ -74,6 +76,12 @@
     const metrics=rows=>'<div class="xp-metrics">'+rows.map(([label,value])=>'<div><small>'+esc(label)+'</small><b>'+esc(value)+'</b></div>').join('')+'</div>';
     body.querySelector('.xp-result').innerHTML=metrics(r.metrics)+evidence(u,r)+
       (r.trace.length?'<ol>'+r.trace.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ol>':'')+para(r.why);
+    const sheet=body.querySelector('.xp-sheet');
+    if(sheet && sheet.scrollWidth>sheet.clientWidth+2){
+      const hint=document.createElement('small');
+      hint.textContent='Scroll sideways to see all columns →';
+      sheet.before(hint);
+    }
     const pin=body.querySelector('[data-xp=pin]');
     pin.disabled=!r.metrics.length||s.saved?.key===key;
     pin.textContent=s.saved?.key===key?'Saved':s.saved?'Replace comparison':'Save for comparison';
@@ -93,6 +101,13 @@
     if(!act||act==='pin')return;
     if(act==='reload'){load();return}
     const [type,n]=act.split('-');
+    if(type==='advance'){
+      body.querySelector('[data-xp="step-'+(state().stage+1)+'"]').click();
+      const trace=body.querySelector('.xp-trace');
+      trace.focus({preventScroll:true});
+      trace.scrollIntoView({block:'nearest'});
+      return;
+    }
     if(type==='answer'||type==='step'){
       state()[type==='step'?'stage':'answer']=+n;
       body.querySelectorAll('[data-xp^="'+type+'-"]').forEach(b=>b.setAttribute('aria-pressed',b===e.target));

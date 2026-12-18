@@ -28,6 +28,8 @@
 <link rel="stylesheet" href="../../../assets/interface.css?v=f75f058e">
 <!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
+<link rel="stylesheet" href="../../../assets/lesson-layout.css?v=0e7d1cba0db3">
+<script defer src="../../../assets/lesson-layout.js?v=141ecaecdafa"></script>
 </head>
 <body class="t-ai-engineering" data-root="../../../">
 <a class="skip" href="#main">Skip to content</a>
@@ -917,7 +919,7 @@ const debounce = (fn, ms = 80) => { let t; return () => { clearTimeout(t); t = s
       const t = svgEl('text', { x: xR + 10, y: y + 25, style: 'font-size:12px' }, svg); t.textContent = `${n}  ${tot[j].toFixed(2)}`; });
     E.forEach((_, i) => L.forEach((_, j) => { if (!Wt[i][j]) return; const on = z[i] > 0;
       const p = svgEl('path', { d: `M${xL + 172} ${y0 + i * dy + 20} C ${xL + 260} ${y0 + i * dy + 20} ${xR - 90} ${y0 + j * dy + 20} ${xR - 2} ${y0 + j * dy + 20}`, fill: 'none', stroke: on ? 'var(--a)' : 'var(--faint)', 'stroke-width': 1 + 4 * Wt[i][j] * (on ? 1 : 0.4), opacity: on ? 0.95 : 0.35 }, svg);
-      const m = svgEl('text', { x: (xL + xR) / 2 + 20, y: (y0 + i * dy + y0 + j * dy) / 2 + 24, style: `font-size:10px;font-family:var(--mono);fill:${on ? 'var(--ink)' : 'var(--faint)'}` }, svg); m.textContent = 'w=' + Wt[i][j]; }));
+      const m = svgEl('text', { x: i === j ? 270 : 205, y: y0 + i * dy + (i === j ? 14 : j > i ? 42 : 6), style: `font-size:10px;font-family:var(--mono);fill:${on ? 'var(--ink)' : 'var(--faint)'}` }, svg); m.textContent = 'w=' + Wt[i][j]; }));
     [...seg.children].forEach((b, i) => b.setAttribute('aria-pressed', i === cur));
     const top = tot.indexOf(Math.max(...tot));
     out.innerHTML = `Input <b>“${IN[cur][0]}”</b>: strongest later feature is <b style="color:var(--ok)">${L[top]}</b> (${tot[top].toFixed(2)}). The connection weights (w) are the same for every input; only the earlier activations changed.`;

@@ -28,6 +28,8 @@
 <link rel="stylesheet" href="../../../assets/interface.css?v=f75f058e">
 <!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
+<link rel="stylesheet" href="../../../assets/lesson-layout.css?v=0e7d1cba0db3">
+<script defer src="../../../assets/lesson-layout.js?v=141ecaecdafa"></script>
 </head>
 <body class="t-ai-engineering" data-root="../../../">
 <a class="skip" href="#main">Skip to content</a>
@@ -757,7 +759,7 @@ function saePlotBase(svg) {
   while (svg.firstChild) svg.removeChild(svg.firstChild);
   svgEl('line', { x1: -125, y1: 0, x2: 125, y2: 0, stroke: 'var(--st)', opacity: .45 }, svg); svgEl('line', { x1: 0, y1: -125, x2: 0, y2: 125, stroke: 'var(--st)', opacity: .45 }, svg);
   const n1 = svgEl('text', { x: 122, y: 12, 'text-anchor': 'end', style: 'fill:var(--st);font-size:9px' }, svg); n1.textContent = 'neuron 1';
-  const n2 = svgEl('text', { x: -5, y: -116, 'text-anchor': 'end', style: 'fill:var(--st);font-size:9px' }, svg); n2.textContent = 'neuron 2';
+  const n2 = svgEl('text', { x: -26, y: -116, 'text-anchor': 'end', style: 'fill:var(--st);font-size:9px' }, svg); n2.textContent = 'neuron 2';
   ['cat', 'code', 'French', 'math', 'sports'].forEach((nm, i) => { const f = SAE_TRUE[i];
     svgEl('line', { x1: 0, y1: 0, x2: f[0] * 100, y2: -f[1] * 100, stroke: 'var(--b)', 'stroke-width': 5, 'stroke-dasharray': '6 5', opacity: .55, 'stroke-linecap': 'round' }, svg);
     const t = svgEl('text', { x: f[0] * 116, y: -f[1] * 116 + 4, 'text-anchor': 'middle', style: 'fill:var(--b);font-size:10px' }, svg); t.textContent = nm; });

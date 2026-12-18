@@ -28,8 +28,10 @@
 <link rel="stylesheet" href="../../../assets/interface.css?v=f75f058e">
 <!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
-<link rel="stylesheet" href="../../../assets/explore.css?v=47c408718428">
-<script defer src="../../../assets/explore.js?v=88ecca4b4a23"></script>
+<link rel="stylesheet" href="../../../assets/lesson-layout.css?v=0e7d1cba0db3">
+<script defer src="../../../assets/lesson-layout.js?v=141ecaecdafa"></script>
+<link rel="stylesheet" href="../../../assets/explore.css?v=ff18ab0d03ae">
+<script defer src="../../../assets/explore.js?v=2730de43bd51"></script>
 </head>
 <body class="t-ai-engineering" data-root="../../../">
 <a class="skip" href="#main">Skip to content</a>
@@ -519,7 +521,7 @@ const counts = toks => toks.reduce((m, t) => (m[t] = (m[t] || 0) + 1, m), {});
     return { t, util: busy / (t * S), lat: lat.reduce((a, b) => a + b, 0) / N }; };
   const A = sim(false), B = sim(true);
   const upd = () => { const c = onv(lab).dataset.v === 'cont', r = c ? B : A;
-    svg.innerHTML = `<text x="4" y="18" font-size="14" class="d">Decode steps to finish all 48 requests</text>` + [['static', A], ['continuous', B]].map(([n, x], i) => { const w = 300 * x.t / A.t, y = 30 + i * 46, on = (n === 'continuous') === c; return `<text x="4" y="${y + 16}" font-size="14" class="${on ? 'ta' : 'd'}">${n}</text><rect x="100" y="${y}" width="${w.toFixed(1)}" height="24" rx="5" fill="var(--${on ? 'a' : 'dim'})" opacity="${on ? .9 : .4}"/><text x="${(108 + w).toFixed(1)}" y="${y + 17}" font-size="13" class="d">${x.t}</text>`; }).join('');
+    svg.innerHTML = `<text x="4" y="18" font-size="14" class="d">Decode steps to finish all 48 requests</text>` + [['static', A], ['continuous', B]].map(([n, x], i) => { const w = 266 * x.t / A.t, y = 30 + i * 46, on = (n === 'continuous') === c; return `<text x="4" y="${y + 16}" font-size="14" class="${on ? 'ta' : 'd'}">${n}</text><rect x="100" y="${y}" width="${w.toFixed(1)}" height="24" rx="5" fill="var(--${on ? 'a' : 'dim'})" opacity="${on ? .9 : .4}"/><text x="${(108 + w).toFixed(1)}" y="${y + 17}" font-size="13" class="d">${x.t}</text>`; }).join('');
     put(lab, 'steps', String(r.t)); put(lab, 'util', pct(r.util), r.util < 0.6 ? 'bad' : 'ok'); put(lab, 'lat', Math.round(r.lat) + ' steps'); };
   segs(lab, upd); upd(); })();
 

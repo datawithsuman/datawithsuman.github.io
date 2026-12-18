@@ -1,0 +1,39 @@
+/* AI Engineering lessons. Keep context labels and references inside the reading column. */
+.lesson .lx .src {white-space:normal}
+.lesson .lx :is(p,li,td,th,.stat,.src) {overflow-wrap:anywhere}
+.lesson .lx .slider input {margin-inline:0;max-width:100%}
+.lesson .lx .eq .brace {transition:opacity .18s}
+.lesson .lx .eq mjx-container[display="true"] {display:block;max-width:100%;overflow-x:auto;padding-block:4px}
+.lesson .lx .ch {container-type:inline-size}
+.lesson .lx .tw,.lesson .lx .scroll,.lesson .xp-sheet {max-width:100%;overscroll-behavior-inline:contain}
+.lesson .lx .pan-note,.lesson .xp .pan-note {display:block;font:500 13px/1.45 var(--body);color:var(--muted);margin:6px 0}
+.lesson .lx .pan-note[hidden] {display:none}
+@container (max-width: 540px) {
+  .lesson .lx table.read-rows {display:block;min-width:0;width:100%;margin-block:12px}
+  .lesson .lx table.read-rows :is(thead,tbody,tr,td,th) {display:block;width:auto;text-align:left}
+  .lesson .lx table.read-rows tr.read-head {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .lesson .lx table.read-rows tr:not(.read-head) {border:1px solid var(--line);border-radius:12px;margin:0 0 12px;padding:12px;background:var(--card)}
+  .lesson .lx table.read-rows tr:not(.read-head)>* {margin:0;padding:0;border:none;white-space:normal;line-height:1.55}
+  .lesson .lx table.read-rows tr:not(.read-head)>*+* {margin-top:10px}
+  .lesson .lx table.read-rows [data-column]::before {content:attr(data-column);display:block;font:600 13px/1.5 var(--body);color:var(--muted);margin-bottom:2px}
+}
+
+.lesson .lx .reader .eq.reading mjx-container {color:#48556d}
+.lesson .lx .reader .eq mjx-container svg {max-width:100%!important;height:auto!important}
+.lesson .lx :is(.stage,.reader,.ch,.card,table),.lesson .tab-panel {scroll-margin-top:76px}
+.lesson .lx .reader .eq {padding:14px 4px 48px}
+.lesson .lx .reader .eq mjx-container {margin-block:12px}
+.math-view {width:fit-content;max-width:96vw;max-height:90dvh;padding:18px;border:1px solid var(--line);border-radius:16px;background:white;color:var(--ink)}
+.math-view::backdrop {background:rgba(15,23,42,.45)}
+.math-view .math-scroll {max-width:100%;overflow-x:auto;font-size:22px;margin:12px 0;padding:12px 0}
+.math-view .math-scroll mjx-container {display:block;width:max-content;margin:0 auto}
+.math-view .math-scroll svg {max-width:none}
+.math-view small {color:var(--muted);font-size:14px}
+.math-view button,.lesson .lx button.expand-math {font:600 14px var(--body);color:var(--action);background:white;border:1px solid var(--line);border-radius:9px;padding:10px 14px;cursor:pointer;min-height:42px}
+.lesson .lx button.expand-math {display:block;margin:10px auto}
+/* A diagram close to its native size fits without an extra horizontal scroll. */
+.lesson .lx .stage.scroll {container-type:inline-size}
+.lesson .lx .stage.scroll>svg {scroll-margin-top:76px}
+@container (min-width:540px) {
+  .lesson .lx .stage.scroll>svg {min-width:0}
+}

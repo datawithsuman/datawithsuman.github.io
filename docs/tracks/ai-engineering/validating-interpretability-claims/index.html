@@ -28,6 +28,8 @@
 <link rel="stylesheet" href="../../../assets/interface.css?v=f75f058e">
 <!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
+<link rel="stylesheet" href="../../../assets/lesson-layout.css?v=0e7d1cba0db3">
+<script defer src="../../../assets/lesson-layout.js?v=141ecaecdafa"></script>
 </head>
 <body class="t-ai-engineering" data-root="../../../">
 <a class="skip" href="#main">Skip to content</a>
@@ -1119,7 +1121,7 @@ const pearson = (a, b) => { const n = a.length, ma = a.reduce((s, x) => s + x) /
     const H = Array.from({ length: 12 }, (_, i) => hm * (i + 1) / 12), eff = H.map((h) => 3 * Math.tanh(h)), sc = H.map((h) => 3 * (1 - Math.tanh(h) ** 2) * h);
     const sp = pearson(rankOf(sc), rankOf(eff)), pe = pearson(sc, eff), err = sc.reduce((a, x, i) => a + Math.abs(x - eff[i]), 0) / 12, meff = eff.reduce((a, x) => a + x) / 12;
     while (svg.firstChild) svg.removeChild(svg.firstChild);
-    const X0 = 60, X1 = 330, Y0 = 220, Y1 = 15, mx = (x) => X0 + x / 3 * (X1 - X0), my = (y) => Y0 - y / 3 * (Y0 - Y1);
+    const X0 = 60, X1 = 330, Y0 = 212, Y1 = 15, mx = (x) => X0 + x / 3 * (X1 - X0), my = (y) => Y0 - y / 3 * (Y0 - Y1);
     svgEl('rect', { x: X0, y: Y1, width: X1 - X0, height: Y0 - Y1, fill: 'none', stroke: 'var(--line)' }, svg);
     svgEl('line', { x1: mx(0), y1: my(0), x2: mx(3), y2: my(3), stroke: 'var(--ok)', 'stroke-dasharray': '5 4' }, svg);
     const dl = svgEl('text', { x: mx(2.15), y: my(1.85), style: 'font-size:10.5px;fill:var(--ok)' }, svg); dl.textContent = 'score = effect';

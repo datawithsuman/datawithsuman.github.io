@@ -674,7 +674,7 @@ const counts = toks => toks.reduce((m, t) => (m[t] = (m[t] || 0) + 1, m), {});
     return { t, util: busy / (t * S), lat: lat.reduce((a, b) => a + b, 0) / N }; };
   const A = sim(false), B = sim(true);
   const upd = () => { const c = onv(lab).dataset.v === 'cont', r = c ? B : A;
-    svg.innerHTML = `<text x="4" y="18" font-size="14" class="d">Decode steps to finish all 48 requests</text>` + [['static', A], ['continuous', B]].map(([n, x], i) => { const w = 300 * x.t / A.t, y = 30 + i * 46, on = (n === 'continuous') === c; return `<text x="4" y="${y + 16}" font-size="14" class="${on ? 'ta' : 'd'}">${n}</text><rect x="100" y="${y}" width="${w.toFixed(1)}" height="24" rx="5" fill="var(--${on ? 'a' : 'dim'})" opacity="${on ? .9 : .4}"/><text x="${(108 + w).toFixed(1)}" y="${y + 17}" font-size="13" class="d">${x.t}</text>`; }).join('');
+    svg.innerHTML = `<text x="4" y="18" font-size="14" class="d">Decode steps to finish all 48 requests</text>` + [['static', A], ['continuous', B]].map(([n, x], i) => { const w = 266 * x.t / A.t, y = 30 + i * 46, on = (n === 'continuous') === c; return `<text x="4" y="${y + 16}" font-size="14" class="${on ? 'ta' : 'd'}">${n}</text><rect x="100" y="${y}" width="${w.toFixed(1)}" height="24" rx="5" fill="var(--${on ? 'a' : 'dim'})" opacity="${on ? .9 : .4}"/><text x="${(108 + w).toFixed(1)}" y="${y + 17}" font-size="13" class="d">${x.t}</text>`; }).join('');
     put(lab, 'steps', String(r.t)); put(lab, 'util', pct(r.util), r.util < 0.6 ? 'bad' : 'ok'); put(lab, 'lat', Math.round(r.lat) + ' steps'); };
   segs(lab, upd); upd(); })();
 

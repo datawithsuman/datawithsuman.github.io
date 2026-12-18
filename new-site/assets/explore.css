@@ -43,3 +43,8 @@
 .xp-line .xp-on{background:var(--action);color:#fff}
 .xp-pair{display:grid;gap:2px 8px;grid-template-columns:70px 54px 1fr;align-items:center;font-size:14px;margin-bottom:8px}
 .xp-pair b{grid-row:span 2}.xp-pair meter{width:100%;min-width:0}
+.xp-next{margin:0 0 18px}
+.xp-next button{min-height:44px}
+.xp-trace small{margin-bottom:5px}
+.xp-trace{scroll-margin-block:88px}
+.xp-trace:focus{outline:none}

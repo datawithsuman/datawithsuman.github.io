@@ -12,6 +12,11 @@ def version(path):
 def attach(rel, text):
     if not rel.startswith('tracks/ai-engineering/') or rel.count('/') != 3 or not rel.endswith('/index.html'):
         return text
+    if 'class="lesson-meta"' not in text:
+        return text
+    layout = (f'<link rel="stylesheet" href="../../../assets/lesson-layout.css?v={version(ASSETS / "lesson-layout.css")}">\n'
+              f'<script defer src="../../../assets/lesson-layout.js?v={version(ASSETS / "lesson-layout.js")}"></script>\n')
+    text = text.replace('</head>', layout + '</head>', 1)
     slug = rel.split('/')[2]
     data = ASSETS / 'explore' / (slug + '.json')
     if not data.exists():

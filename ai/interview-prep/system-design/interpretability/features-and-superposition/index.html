@@ -615,7 +615,7 @@ function readout(x, b, r = 1) {
       B.post.setAttribute('fill', ghost ? 'var(--bad)' : colOf(i));
       B.val.setAttribute('y', Math.min(y1, y2, Y0) - 5); B.val.textContent = q.toFixed(2);
       B.val.style.fill = ghost || lost ? 'var(--bad)' : 'var(--ink)'; });
-    const ty = yOf(-b); thr.setAttribute('y1', ty); thr.setAttribute('y2', ty); thrT.setAttribute('y', ty - 4); thrT.textContent = 'threshold ' + (-b).toFixed(2);
+    const ty = yOf(-b); thr.setAttribute('y1', ty); thr.setAttribute('y2', ty); thrT.setAttribute('y', 30); thrT.textContent = 'threshold ' + (-b).toFixed(2);
     const ghosts = FEATS.filter((f, i) => !active[i] && R.post[i] > 0.001), lost = FEATS.filter((f, i) => active[i] && R.post[i] <= 0.001);
     const act = FEATS.filter((f, i) => active[i]);
     let verdict = act.length === 0 ? 'Nothing active: every readout should be 0.' :
