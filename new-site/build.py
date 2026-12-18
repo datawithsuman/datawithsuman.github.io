@@ -123,7 +123,7 @@ EXP_PRIV1 = '<li>If you share an <b>interview experience</b>, we store the role 
 EXP_PRIV2 = "<li><b>Cloudflare Workers and D1</b> store shared interview experiences, and <b>Cloudflare Turnstile</b> checks that the person sharing one isn't a bot.</li>" if EXPERIENCES_PUBLIC else ""
 def EXP_HEAD(root):
     return f'<a class="head-link" href="{root}experiences/">Experiences</a>' if EXPERIENCES_PUBLIC else ""
-LOGO = '<svg class="logo" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#11141B"/><circle cx="8" cy="14" r="2.4" fill="#fff"/><circle cx="14" cy="14" r="2.4" fill="#fff"/><circle cx="20" cy="14" r="2.4" fill="#fff"/></svg>'
+LOGO = '<svg class="logo" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path fill="#101318" d="M1 1h17a9.5 9.5 0 0 1 1.6 18.86L30.5 31H20l-9.4-10.4H9V31H1V17h7.1l4.5-5.2H19V9.4h-7.55l-4.5 5.2H1Z"/><circle fill="#164BFF" cx="19" cy="10.6" r="3.1"/></svg>'
 SEARCH_ICON = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="m11 11 3.5 3.5"/></svg>'
 
 
@@ -182,7 +182,7 @@ def head_html(title, desc, root, active=None, page="home", extra_head="", path=N
 <meta name="description" content="{esc(desc)}">
 {preview_tags(title, desc, path)}
 <script>document.documentElement.classList.add('has-js')</script>
-<link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{root}assets/favicon.svg?v=neural-r1" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="AIML Rounds: what's new" href="{root}feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
