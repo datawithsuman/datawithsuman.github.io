@@ -28,6 +28,8 @@
 <link rel="stylesheet" href="../../../assets/interface.css?v=f75f058e">
 <!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
+<link rel="stylesheet" href="../../../assets/explore.css?v=47c408718428">
+<script defer src="../../../assets/explore.js?v=88ecca4b4a23"></script>
 </head>
 <body class="t-ai-engineering" data-root="../../../">
 <a class="skip" href="#main">Skip to content</a>
@@ -47,6 +49,7 @@
   <h1 class="h1-lesson">Sizing and Cost: Cost per Million Tokens</h1>
   <p class="lead">What does a million tokens cost to self-host, and when is an API cheaper?</p>
   <div class="lesson-meta"><span class="chip type-concept">Concept</span><span class="mins">20 min</span><span class="before">Before this:</span><a class="chip chip-link t-ai-engineering" href="../../../tracks/ai-engineering/scaling-inference/">Scaling Inference: Parallelism, Replicas and Routing</a></div>
+  <details class="xp" id="experiment" data-src="../../../assets/explore/sizing-and-cost.json?v=adc4e3ec1531"><summary><span><small>Learn &amp; experiment</small><b>Size a resilient fleet</b></span></summary><div class="xp-body"><noscript>Enable JavaScript for the interactive example.</noscript></div></details>
   <div class="lesson-tabs" role="tablist" aria-label="Lesson sections"><button type="button" role="tab" id="tab-intuition" aria-controls="panel-intuition" data-tab="intuition" aria-selected="true">Intuition</button><button type="button" role="tab" id="tab-how" aria-controls="panel-how" data-tab="how" aria-selected="false">Maths</button><button type="button" role="tab" id="tab-practice" aria-controls="panel-practice" data-tab="practice" aria-selected="false">In practice</button><button type="button" role="tab" id="tab-say" aria-controls="panel-say" data-tab="say" aria-selected="false">Say it</button></div><div class="lx"><div class="tab-panel" id="panel-intuition" role="tabpanel" aria-labelledby="tab-intuition" tabindex="-1"><section class="panel block sit" id="situation"><h2 class="eyebrow">The situation</h2>
 <p class="sit-lead">Finance asks what it costs per million output tokens to self-host the 8B assistant on rented H100s, and whether the 70B would be affordable for the premium tier. A colleague says an H100 costs about $4 an hour, so tokens are almost free. The interviewer asks:</p>
 <blockquote class="sit-q">What does a million tokens cost to self-host, and when is an API cheaper?</blockquote><div class="sit-more"><p class="small" style="margin-top:22px"><b>Running example:</b> finance asks what it costs per million output tokens to self-host the 8B assistant on rented H100s, and whether the 70B would be affordable for the premium tier.</p><section class="ch" id="c1" data-toc="1 · The problem">

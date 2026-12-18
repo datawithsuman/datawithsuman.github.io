@@ -28,6 +28,8 @@
 <link rel="stylesheet" href="../../../assets/interface.css?v=f75f058e">
 <!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
+<link rel="stylesheet" href="../../../assets/explore.css?v=47c408718428">
+<script defer src="../../../assets/explore.js?v=88ecca4b4a23"></script>
 </head>
 <body class="t-ai-engineering" data-root="../../../">
 <a class="skip" href="#main">Skip to content</a>
@@ -47,6 +49,7 @@
   <h1 class="h1-lesson">Fine-Tuning Incidents</h1>
   <p class="lead">9 incidents: wrong chat template, echoing users, forgetting, leaked evals, LoRA that does nothing, flattering DPO, memorised personal data.</p>
   <div class="lesson-meta"><span class="chip type-interview">Interview</span><span class="mins">40 min</span><span class="before">Before this:</span><a class="chip chip-link t-fundamentals" href="../../../tracks/fundamentals/supervised-fine-tuning/">SFT and Instruction Tuning</a><a class="chip chip-link t-fundamentals" href="../../../tracks/fundamentals/lora-and-qlora/">LoRA and QLoRA: Parameter-Efficient Fine-Tuning</a></div>
+  <details class="xp" id="experiment" data-src="../../../assets/explore/fine-tuning-incidents.json?v=85eba1aad76f"><summary><span><small>Learn &amp; experiment</small><b>The assistant writes both sides + 4 more</b></span></summary><div class="xp-body"><noscript>Enable JavaScript for the interactive example.</noscript></div></details>
   <div class="lx">
 <section class="panel block idea" id="idea"><p class="eyebrow">How to use this page</p><div class="idea-text">Give yourself about 5 minutes per question, as in an interview. Each is a symptom after fine-tuning a model. Say your diagnosis out loud (most likely cause first, how you'd confirm it, then the fix), then open the answer and compare.<div class="tool"><b>The diagnosis order:</b> compare with the base model on the same eval → check the data (format, template, duplicates, leaks) → check the training setup (masking, learning rate, epochs, adapters) → check serving matches training → fix, then keep a general-skills eval beside the task eval.</div></div></section>
 

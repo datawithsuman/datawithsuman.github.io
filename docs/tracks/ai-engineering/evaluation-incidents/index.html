@@ -28,6 +28,8 @@
 <link rel="stylesheet" href="../../../assets/interface.css?v=f75f058e">
 <!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
+<link rel="stylesheet" href="../../../assets/explore.css?v=47c408718428">
+<script defer src="../../../assets/explore.js?v=88ecca4b4a23"></script>
 </head>
 <body class="t-ai-engineering" data-root="../../../">
 <a class="skip" href="#main">Skip to content</a>
@@ -47,6 +49,7 @@
   <h1 class="h1-lesson">Evaluation Incidents: LLM Apps and Agents</h1>
   <p class="lead">22 incidents: overfitted prompts, leaky judges, flaky agents, misleading metrics and more.</p>
   <div class="lesson-meta"><span class="chip type-interview">Interview</span><span class="mins">40 min</span><span class="before">Before this:</span><a class="chip chip-link t-ai-engineering" href="../../../tracks/ai-engineering/rag-evals/">RAG Evals: Retrieval, Faithfulness and Relevance</a><a class="chip chip-link t-ai-engineering" href="../../../tracks/ai-engineering/evaluating-agents/">Agent Evals: End States, pass^k and Cost</a></div>
+  <details class="xp" id="experiment" data-src="../../../assets/explore/evaluation-incidents.json?v=240bfefd0b87"><summary><span><small>Learn &amp; experiment</small><b>The dashboard stayed green</b></span></summary><div class="xp-body"><noscript>Enable JavaScript for the interactive example.</noscript></div></details>
   <div class="lx">
 <section class="panel block idea" id="idea"><p class="eyebrow">How to use this page</p><div class="idea-text">Give yourself about 5 minutes per question, as in an interview. Each is a symptom where evaluation misled a team. Say your diagnosis out loud (most likely cause first, how you'd confirm it, then the fix), then open the answer and compare.<div class="tool"><b>The diagnosis order:</b> check the eval set looks like real traffic → check the scorer (judge version, biases, agreement with people) → check noise (repeat runs, sample size) → compare offline results with online outcomes → fix, then add the case to the eval suite.</div></div></section>
 

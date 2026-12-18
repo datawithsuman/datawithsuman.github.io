@@ -28,6 +28,8 @@
 <link rel="stylesheet" href="../../../assets/interface.css?v=f75f058e">
 <!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
+<link rel="stylesheet" href="../../../assets/explore.css?v=47c408718428">
+<script defer src="../../../assets/explore.js?v=88ecca4b4a23"></script>
 </head>
 <body class="t-ai-engineering" data-root="../../../">
 <a class="skip" href="#main">Skip to content</a>
@@ -47,6 +49,7 @@
   <h1 class="h1-lesson">Prefill vs Decode</h1>
   <p class="lead">Why does an LLM read your prompt fast but write its answer slowly?</p>
   <div class="lesson-meta"><span class="chip type-concept">Concept</span><span class="mins">30 min</span><span class="before">Before this:</span><a class="chip chip-link t-fundamentals" href="../../../tracks/fundamentals/attention-variants-mqa-gqa-mla/">Attention Variants: MQA, GQA and MLA</a></div>
+  <details class="xp" id="experiment" data-src="../../../assets/explore/prefill-vs-decode.json?v=33e664e84546"><summary><span><small>Learn &amp; experiment</small><b>Prefill and decode</b></span></summary><div class="xp-body"><noscript>Enable JavaScript for the interactive example.</noscript></div></details>
   <div class="lesson-tabs" role="tablist" aria-label="Lesson sections"><button type="button" role="tab" id="tab-intuition" aria-controls="panel-intuition" data-tab="intuition" aria-selected="true">Intuition</button><button type="button" role="tab" id="tab-how" aria-controls="panel-how" data-tab="how" aria-selected="false">How it works</button><button type="button" role="tab" id="tab-practice" aria-controls="panel-practice" data-tab="practice" aria-selected="false">In practice</button><button type="button" role="tab" id="tab-say" aria-controls="panel-say" data-tab="say" aria-selected="false">Say it</button></div><div class="lx"><div class="tab-panel" id="panel-intuition" role="tabpanel" aria-labelledby="tab-intuition" tabindex="-1"><section class="panel block sit" id="situation"><h2 class="eyebrow">The situation</h2>
 <p class="sit-lead">One user sends a 2,000-token document and asks for a 300-token summary. The first word comes quickly, and then the rest crawls. A colleague says to buy a faster GPU. The interviewer asks:</p>
 <blockquote class="sit-q">Why does an LLM read your prompt fast but write its answer slowly?</blockquote><div class="sit-more"><p class="small" style="margin-top:22px"><b>Running example, used on every chapter:</b> one user sends a 2,000-token document and asks for a 300-token summary. The model is Llama 3.1 8B in 16-bit on one H100 (989 TFLOP/s dense BF16, 3.35 TB/s memory bandwidth, 80 GB). All times are ideal ceilings from those specs: real engines reach less, but the shape holds.</p><section class="ch" id="c1" data-toc="1 · The problem">

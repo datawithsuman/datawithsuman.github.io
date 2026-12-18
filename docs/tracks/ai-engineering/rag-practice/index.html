@@ -28,6 +28,8 @@
 <link rel="stylesheet" href="../../../assets/interface.css?v=f75f058e">
 <!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
+<link rel="stylesheet" href="../../../assets/explore.css?v=47c408718428">
+<script defer src="../../../assets/explore.js?v=88ecca4b4a23"></script>
 </head>
 <body class="t-ai-engineering" data-root="../../../">
 <a class="skip" href="#main">Skip to content</a>
@@ -47,6 +49,7 @@
   <h1 class="h1-lesson">RAG Practice</h1>
   <p class="lead">10 questions to work by hand: recall, MRR, fusion, memory, filters, tokens and migrations.</p>
   <div class="lesson-meta"><span class="chip type-interview">Interview</span><span class="mins">40 min</span><span class="before">Before this:</span><a class="chip chip-link t-ai-engineering" href="../../../tracks/ai-engineering/reranking-and-late-interaction/">Re-ranking and Late Interaction</a><a class="chip chip-link t-ai-engineering" href="../../../tracks/ai-engineering/rag-evals/">RAG Evals: Retrieval, Faithfulness and Relevance</a></div>
+  <details class="xp" id="experiment" data-src="../../../assets/explore/rag-practice.json?v=779a8913b9a5"><summary><span><small>Learn &amp; experiment</small><b>RAG Practice</b></span></summary><div class="xp-body"><noscript>Enable JavaScript for the interactive example.</noscript></div></details>
   <div class="lx">
 <section class="panel block idea" id="idea"><p class="eyebrow">How to use this page</p><div class="idea-text">Give yourself about 5 minutes per question, as in an interview. Work each one out by hand, then open the answer and compare.<div class="tool"><b>The toolkit:</b> precision@k = relevant found ÷ k; recall@k = relevant found ÷ all relevant; MRR = average of 1 ÷ first relevant rank; RRF score = Σ 1 ÷ (60 + rank); memory = chunks × dimensions × bytes, plus 8M bytes per chunk for HNSW links; loop tokens = Σ (S + i × C); faithfulness = supported claims ÷ all claims.</div></div></section>
 

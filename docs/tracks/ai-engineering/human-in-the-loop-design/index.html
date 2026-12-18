@@ -28,6 +28,8 @@
 <link rel="stylesheet" href="../../../assets/interface.css?v=f75f058e">
 <!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
+<link rel="stylesheet" href="../../../assets/explore.css?v=47c408718428">
+<script defer src="../../../assets/explore.js?v=88ecca4b4a23"></script>
 </head>
 <body class="t-ai-engineering" data-root="../../../">
 <a class="skip" href="#main">Skip to content</a>
@@ -47,6 +49,7 @@
   <h1 class="h1-lesson">Human-in-the-Loop Design for Agents</h1>
   <p class="lead">Your agent can issue refunds, send emails and change code. Which actions should wait for a person, how should approval work, and why do approvals often fail to catch problems?</p>
   <div class="lesson-meta"><span class="chip type-concept">Concept</span><span class="mins">20 min</span><span class="before">Before this:</span><a class="chip chip-link t-ai-engineering" href="../../../tracks/ai-engineering/agent-safety/">Agent Safety: Permissions, Sandboxing and the Lethal Trifecta</a><a class="chip chip-link t-ai-engineering" href="../../../tracks/ai-engineering/agent-frameworks-and-harnesses/">Agent Frameworks and Harnesses: Graphs, State and Middleware</a></div>
+  <details class="xp" id="experiment" data-src="../../../assets/explore/human-in-the-loop-design.json?v=4ce2243b3049"><summary><span><small>Learn &amp; experiment</small><b>Human-in-the-loop design</b></span></summary><div class="xp-body"><noscript>Enable JavaScript for the interactive example.</noscript></div></details>
   <div class="lesson-tabs" role="tablist" aria-label="Lesson sections"><button type="button" role="tab" id="tab-intuition" aria-controls="panel-intuition" data-tab="intuition" aria-selected="true">Intuition</button><button type="button" role="tab" id="tab-how" aria-controls="panel-how" data-tab="how" aria-selected="false">How it works</button><button type="button" role="tab" id="tab-practice" aria-controls="panel-practice" data-tab="practice" aria-selected="false">In practice</button><button type="button" role="tab" id="tab-say" aria-controls="panel-say" data-tab="say" aria-selected="false">Say it</button></div><div class="lx"><div class="tab-panel" id="panel-intuition" role="tabpanel" aria-labelledby="tab-intuition" tabindex="-1"><section class="panel block sit" id="situation"><h2 class="eyebrow">The situation</h2>
 <p class="sit-lead">Your agent issues refunds, sends emails and edits code, and asks for approval before every action. Reviewers approve almost everything within seconds, and a destructive command slipped through last week. The interviewer asks:</p>
 <blockquote class="sit-q">Your agent can issue refunds, send emails and change code. Which actions should wait for a person, how should approval work, and why do approvals often fail to catch problems?</blockquote><div class="sit-more"><section class="ch" id="c1" data-toc="1 · Why it matters">

@@ -28,6 +28,8 @@
 <link rel="stylesheet" href="../../../assets/interface.css?v=f75f058e">
 <!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
+<link rel="stylesheet" href="../../../assets/explore.css?v=47c408718428">
+<script defer src="../../../assets/explore.js?v=88ecca4b4a23"></script>
 </head>
 <body class="t-ai-engineering" data-root="../../../">
 <a class="skip" href="#main">Skip to content</a>
@@ -47,6 +49,7 @@
   <h1 class="h1-lesson">Long-Running and Scheduled Agents</h1>
   <p class="lead">An agent must build an app over many hours, longer than any context window. Another runs every morning without being asked. How do you design harnesses for both?</p>
   <div class="lesson-meta"><span class="chip type-concept">Concept</span><span class="mins">20 min</span><span class="before">Before this:</span><a class="chip chip-link t-ai-engineering" href="../../../tracks/ai-engineering/agent-frameworks-and-harnesses/">Agent Frameworks and Harnesses: Graphs, State and Middleware</a><a class="chip chip-link t-ai-engineering" href="../../../tracks/ai-engineering/multi-agent-systems/">Multi-Agent Systems</a></div>
+  <details class="xp" id="experiment" data-src="../../../assets/explore/long-running-and-scheduled-agents.json?v=d2401948f7d9"><summary><span><small>Learn &amp; experiment</small><b>Long-running and scheduled agents</b></span></summary><div class="xp-body"><noscript>Enable JavaScript for the interactive example.</noscript></div></details>
   <div class="lesson-tabs" role="tablist" aria-label="Lesson sections"><button type="button" role="tab" id="tab-intuition" aria-controls="panel-intuition" data-tab="intuition" aria-selected="true">Intuition</button><button type="button" role="tab" id="tab-how" aria-controls="panel-how" data-tab="how" aria-selected="false">How it works</button><button type="button" role="tab" id="tab-practice" aria-controls="panel-practice" data-tab="practice" aria-selected="false">In practice</button><button type="button" role="tab" id="tab-say" aria-controls="panel-say" data-tab="say" aria-selected="false">Say it</button></div><div class="lx"><div class="tab-panel" id="panel-intuition" role="tabpanel" aria-labelledby="tab-intuition" tabindex="-1"><section class="panel block sit" id="situation"><h2 class="eyebrow">The situation</h2>
 <p class="sit-lead">Your agent must build a web app over many hours, far longer than one context window. On the first try, it forgot what it had done, redid work, and declared the job finished with half the features missing. The interviewer asks:</p>
 <blockquote class="sit-q">An agent must build an app over many hours, longer than any context window. Another runs every morning without being asked. How do you design harnesses for both?</blockquote><div class="sit-more"><section class="ch" id="c1" data-toc="1 · Why it matters">

@@ -304,7 +304,7 @@ def lesson_markdown(html):
             if not isinstance(b, str) and b.attrs.get("id"):
                 TAB_NAMES[b.attrs["id"]] = "".join(x for x in b.kids if isinstance(x, str)).strip()
     # Drop the parts already in the header or that only make sense on the page.
-    drop = ("crumbs", "lesson-meta", "h1-lesson", "lead", "prev-next", "mark-done", "quiz-cta", "picture")
+    drop = ("xp", "crumbs", "lesson-meta", "h1-lesson", "lead", "prev-next", "mark-done", "quiz-cta", "picture")
     art.kids = [k for k in art.kids if isinstance(k, str) or not any(d in k.cls().split() for d in drop)]
     out = []
     blocks(art, out)

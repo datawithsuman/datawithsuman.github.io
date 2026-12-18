@@ -28,6 +28,8 @@
 <link rel="stylesheet" href="../../../assets/interface.css?v=f75f058e">
 <!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
+<link rel="stylesheet" href="../../../assets/explore.css?v=47c408718428">
+<script defer src="../../../assets/explore.js?v=88ecca4b4a23"></script>
 </head>
 <body class="t-ai-engineering" data-root="../../../">
 <a class="skip" href="#main">Skip to content</a>
@@ -47,6 +49,7 @@
   <h1 class="h1-lesson">LLMOps: What&#x27;s Different</h1>
   <p class="lead">How do you ship prompt changes without breaking things?</p>
   <div class="lesson-meta"><span class="chip type-concept">Concept</span><span class="mins">20 min</span><span class="before">Before this:</span><a class="chip chip-link t-ai-engineering" href="../../../tracks/ai-engineering/deployment-patterns/">Deployment Patterns: Shadow, Canary, A/B and Rollback</a><a class="chip chip-link t-ai-engineering" href="../../../tracks/ai-engineering/rag-evals/">RAG Evals: Retrieval, Faithfulness and Relevance</a></div>
+  <details class="xp" id="experiment" data-src="../../../assets/explore/llmops.json?v=2c0f8101bd65"><summary><span><small>Learn &amp; experiment</small><b>CI/CD for an AI release</b></span></summary><div class="xp-body"><noscript>Enable JavaScript for the interactive example.</noscript></div></details>
   <div class="lesson-tabs" role="tablist" aria-label="Lesson sections"><button type="button" role="tab" id="tab-intuition" aria-controls="panel-intuition" data-tab="intuition" aria-selected="true">Intuition</button><button type="button" role="tab" id="tab-how" aria-controls="panel-how" data-tab="how" aria-selected="false">How it works</button><button type="button" role="tab" id="tab-practice" aria-controls="panel-practice" data-tab="practice" aria-selected="false">In practice</button><button type="button" role="tab" id="tab-say" aria-controls="panel-say" data-tab="say" aria-selected="false">Say it</button></div><div class="lx"><div class="tab-panel" id="panel-intuition" role="tabpanel" aria-labelledby="tab-intuition" tabindex="-1"><section class="panel block sit" id="situation"><h2 class="eyebrow">The situation</h2>
 <p class="sit-lead">The company runs an LLM support assistant, and three prompt changes are proposed this week. Each fixes the complaint that prompted it. A colleague says it works on that complaint, so ship it. The interviewer asks:</p>
 <blockquote class="sit-q">How do you ship prompt changes without breaking things?</blockquote><div class="sit-more"><p class="small" style="margin-top:22px"><b>Running example:</b> alongside the ETA model, the company runs the LLM support assistant. Three prompt changes are proposed this week; which ones should ship?</p><section class="ch" id="c1" data-toc="1 · The problem">

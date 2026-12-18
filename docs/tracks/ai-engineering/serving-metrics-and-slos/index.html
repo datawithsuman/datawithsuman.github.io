@@ -28,6 +28,8 @@
 <link rel="stylesheet" href="../../../assets/interface.css?v=f75f058e">
 <!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
+<link rel="stylesheet" href="../../../assets/explore.css?v=47c408718428">
+<script defer src="../../../assets/explore.js?v=88ecca4b4a23"></script>
 </head>
 <body class="t-ai-engineering" data-root="../../../">
 <a class="skip" href="#main">Skip to content</a>
@@ -47,6 +49,7 @@
   <h1 class="h1-lesson">Serving Metrics and SLOs</h1>
   <p class="lead">TTFT, TPOT, p99 and goodput: why latency explodes near capacity.</p>
   <div class="lesson-meta"><span class="chip type-concept">Concept</span><span class="mins">20 min</span><span class="before">Before this:</span><a class="chip chip-link t-ai-engineering" href="../../../tracks/ai-engineering/continuous-batching/">Continuous Batching and Scheduling</a></div>
+  <details class="xp" id="experiment" data-src="../../../assets/explore/serving-metrics-and-slos.json?v=387dfea7298d"><summary><span><small>Learn &amp; experiment</small><b>Measure latency and goodput</b></span></summary><div class="xp-body"><noscript>Enable JavaScript for the interactive example.</noscript></div></details>
   <div class="lesson-tabs" role="tablist" aria-label="Lesson sections"><button type="button" role="tab" id="tab-intuition" aria-controls="panel-intuition" data-tab="intuition" aria-selected="true">Intuition</button><button type="button" role="tab" id="tab-how" aria-controls="panel-how" data-tab="how" aria-selected="false">How it works</button><button type="button" role="tab" id="tab-practice" aria-controls="panel-practice" data-tab="practice" aria-selected="false">In practice</button><button type="button" role="tab" id="tab-say" aria-controls="panel-say" data-tab="say" aria-selected="false">Say it</button></div><div class="lx"><div class="tab-panel" id="panel-intuition" role="tabpanel" aria-labelledby="tab-intuition" tabindex="-1"><section class="panel block sit" id="situation"><h2 class="eyebrow">The situation</h2>
 <p class="sit-lead">The assistant&#x27;s SLO is TTFT under 1 s and TPOT under 50 ms. A colleague load-tests one GPU, gets 1,100 tokens per second, and calls that its capacity. The interviewer asks:</p>
 <blockquote class="sit-q">How do you measure LLM serving, and why does latency explode near capacity?</blockquote><div class="sit-more"><p class="small" style="margin-top:22px"><b>Running example:</b> the support assistant's SLO is <b>TTFT ≤ 1 s</b> and <b>TPOT ≤ 50 ms</b> (about 20 tokens/s, faster than people read). Requests arrive randomly; each has a 1,000-token prompt and a 200-token answer. How much traffic can one GPU take?</p><section class="ch" id="c1" data-toc="1 · The problem">

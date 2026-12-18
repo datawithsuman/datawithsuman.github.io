@@ -11,6 +11,7 @@ from html import escape as esc
 from pathlib import Path
 
 import interface
+import free_activities
 import classical_ml
 import deep_learning
 import nlp_fundamentals
@@ -1406,6 +1407,7 @@ def redirects():
 
 
 def write(rel, text):
+    text = free_activities.attach(str(rel), text)
     p = DIST / rel
     p.parent.mkdir(parents=True, exist_ok=True)
     if rel.endswith(".html") and os.environ.get("AIML_LOCAL_PREVIEW"):

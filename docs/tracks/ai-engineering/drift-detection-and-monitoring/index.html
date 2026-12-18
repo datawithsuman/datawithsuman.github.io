@@ -28,6 +28,8 @@
 <link rel="stylesheet" href="../../../assets/interface.css?v=f75f058e">
 <!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
+<link rel="stylesheet" href="../../../assets/explore.css?v=47c408718428">
+<script defer src="../../../assets/explore.js?v=88ecca4b4a23"></script>
 </head>
 <body class="t-ai-engineering" data-root="../../../">
 <a class="skip" href="#main">Skip to content</a>
@@ -47,6 +49,7 @@
   <h1 class="h1-lesson">Drift Detection and Monitoring</h1>
   <p class="lead">How do you know a model is degrading before labels arrive?</p>
   <div class="lesson-meta"><span class="chip type-concept">Concept</span><span class="mins">25 min</span><span class="before">Before this:</span><a class="chip chip-link t-ai-engineering" href="../../../tracks/ai-engineering/training-serving-skew-and-feature-stores/">Training/Serving Skew and Feature Stores</a></div>
+  <details class="xp" id="experiment" data-src="../../../assets/explore/drift-detection-and-monitoring.json?v=bb38c2fda166"><summary><span><small>Learn &amp; experiment</small><b>Monitor changing traffic</b></span></summary><div class="xp-body"><noscript>Enable JavaScript for the interactive example.</noscript></div></details>
   <div class="lesson-tabs" role="tablist" aria-label="Lesson sections"><button type="button" role="tab" id="tab-intuition" aria-controls="panel-intuition" data-tab="intuition" aria-selected="true">Intuition</button><button type="button" role="tab" id="tab-how" aria-controls="panel-how" data-tab="how" aria-selected="false">How it works</button><button type="button" role="tab" id="tab-practice" aria-controls="panel-practice" data-tab="practice" aria-selected="false">In practice</button><button type="button" role="tab" id="tab-say" aria-controls="panel-say" data-tab="say" aria-selected="false">Say it</button></div><div class="lx"><div class="tab-panel" id="panel-intuition" role="tabpanel" aria-labelledby="tab-intuition" tabindex="-1"><section class="panel block sit" id="situation"><h2 class="eyebrow">The situation</h2>
 <p class="sit-lead">The ETA model was trained when most orders were within 5 km, and the company is expanding into suburbs. A crashed service pages someone, but a degrading model keeps returning numbers. A colleague sets an alert for whenever a statistical test says the data changed. The interviewer asks:</p>
 <blockquote class="sit-q">How do you know a model is degrading before labels arrive?</blockquote><div class="sit-more"><p class="small" style="margin-top:22px"><b>Running example:</b> the ETA model was trained when most orders were within 5 km. The company is expanding into suburbs, and delivery distances are creeping up.</p><section class="ch" id="c1" data-toc="1 · The problem">

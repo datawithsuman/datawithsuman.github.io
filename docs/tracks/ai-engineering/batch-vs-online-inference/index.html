@@ -28,6 +28,8 @@
 <link rel="stylesheet" href="../../../assets/interface.css?v=f75f058e">
 <!-- Cloudflare Web Analytics: anonymous visit counts, no cookies -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "99b9fb2040864298af15ad158d509e17"}'></script>
+<link rel="stylesheet" href="../../../assets/explore.css?v=47c408718428">
+<script defer src="../../../assets/explore.js?v=88ecca4b4a23"></script>
 </head>
 <body class="t-ai-engineering" data-root="../../../">
 <a class="skip" href="#main">Skip to content</a>
@@ -47,6 +49,7 @@
   <h1 class="h1-lesson">Batch vs Online vs Streaming Inference</h1>
   <p class="lead">When do you precompute predictions, and when compute them live?</p>
   <div class="lesson-meta"><span class="chip type-concept">Concept</span><span class="mins">20 min</span></div>
+  <details class="xp" id="experiment" data-src="../../../assets/explore/batch-vs-online-inference.json?v=2b49a4d92f4d"><summary><span><small>Learn &amp; experiment</small><b>Batch or online inference? + 1 more</b></span></summary><div class="xp-body"><noscript>Enable JavaScript for the interactive example.</noscript></div></details>
   <div class="lesson-tabs" role="tablist" aria-label="Lesson sections"><button type="button" role="tab" id="tab-intuition" aria-controls="panel-intuition" data-tab="intuition" aria-selected="true">Intuition</button><button type="button" role="tab" id="tab-how" aria-controls="panel-how" data-tab="how" aria-selected="false">How it works</button><button type="button" role="tab" id="tab-practice" aria-controls="panel-practice" data-tab="practice" aria-selected="false">In practice</button><button type="button" role="tab" id="tab-say" aria-controls="panel-say" data-tab="say" aria-selected="false">Say it</button></div><div class="lx"><div class="tab-panel" id="panel-intuition" role="tabpanel" aria-labelledby="tab-intuition" tabindex="-1"><section class="panel block sit" id="situation"><h2 class="eyebrow">The situation</h2>
 <p class="sit-lead">The app needs two predictions: restaurant prep time, which changes slowly, and order ETA, which depends on the address and the courier&#x27;s position. A colleague says to run everything in real time, and another says to precompute everything more often. The interviewer asks:</p>
 <blockquote class="sit-q">When do you precompute predictions, and when do you compute them live?</blockquote><div class="sit-more"><p class="small" style="margin-top:22px"><b>Running example:</b> the app needs two predictions. <b>Restaurant prep time</b> (per restaurant, changes slowly through the day) and <b>order ETA</b> (per order: depends on the customer's address, the courier's position and live traffic). 50,000 restaurants, 200,000 orders a day.</p><section class="ch" id="c1" data-toc="1 · The problem">
