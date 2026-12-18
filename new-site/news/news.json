@@ -1,9 +1,45 @@
 {
- "updated": "2026-12-17T22:04+00:00",
+ "updated": "2026-12-18T05:21+00:00",
  "days": 7,
- "count": 148,
+ "count": 134,
  "sources": 25,
  "items": [
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-12-18T05:00+00:00",
+   "topic": "infer",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters Enterprise + Article Published December 18, 2026 Upvote 3 Meshari Alaeena malaeena Fol…"
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-18T01:36+00:00",
+   "topic": "agents",
+   "title": "Building a CLI for coding agents",
+   "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
+   "sum": "Coding agents now send most of the LangSmith CLI's traffic. We rebuilt it around what an agent needs, and on debugging tasks it now uses 30–78% fewer tokens than the raw API."
+  },
+  {
+   "src": "TechCrunch",
+   "ab": "TC",
+   "at": "2026-12-18T01:32+00:00",
+   "topic": "models",
+   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "sum": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+  },
+  {
+   "src": "GitHub",
+   "ab": "GH",
+   "at": "2026-12-17T23:34+00:00",
+   "topic": "models",
+   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+   "sum": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable."
+  },
   {
    "src": "AWS",
    "ab": "AWS",
@@ -20,7 +56,7 @@
    "topic": "infer",
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Adding segmentation and text-free pointing to vLLM for Molmo 3 Enterprise Article Published December 17, 2026 Upvote 2 Christopher Clark chrisc36 Follow allenai Kyle…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Adding segmentation and text-free pointing to vLLM for Molmo 3 Enterprise Article Published December 17, 2026 Upvote 4 Christopher Clark chrisc36 Follow allenai Kyle…"
   },
   {
    "src": "MCP TypeScript SDK",
@@ -247,7 +283,7 @@
    "topic": "infer",
    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness Published December 17, 2026 Update on GitHub Upvote 8 +2 Avijit Ghosh evijit Follow hfpolicy Irene…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness Published December 17, 2026 Update on GitHub Upvote 10 +4 Avijit Ghosh evijit Follow hfpolicy Iren…"
   },
   {
    "src": "Hugging Face",
@@ -256,7 +292,7 @@
    "topic": "agents",
    "title": "SmolSwarm: learning to collaborate through self-distillation",
    "url": "https://huggingface.co/blog/smolswarm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 35 +29 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 50 +44 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
   },
   {
    "src": "LangChain",
@@ -394,7 +430,7 @@
    "topic": "infer",
    "title": "Hugging Face Memo Series",
    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Hugging Face Memo Series Team Article Published December 16, 2026 Upvote 32 +26 Ian Reynolds IJ-Reynolds Follow huggingface Irene Solaiman irenesolaiman Follow huggin…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Hugging Face Memo Series Team Article Published December 16, 2026 Upvote 33 +27 Ian Reynolds IJ-Reynolds Follow huggingface Irene Solaiman irenesolaiman Follow huggin…"
   },
   {
    "src": "Anthropic",
@@ -493,7 +529,8 @@
    "topic": "tools",
    "title": "Muse Image 2.0 and Muse Video 2.0 now available on AI Gateway",
    "url": "https://vercel.com/changelog/muse-image-2-0-and-muse-video-2-0-now-available-on-ai-gateway",
-   "sum": "Generate images with Meta's Muse Image 2.0 and videos with Muse Video 2.0 through Vercel AI Gateway: one API key and spend tracking."
+   "sum": "Generate images with Meta's Muse Image 2.0 and videos with Muse Video 2.0 through Vercel AI Gateway: one API key and spend tracking.",
+   "also": "Vercel"
   },
   {
    "src": "Vercel",
@@ -604,15 +641,6 @@
    "title": "A more helpful creative agent in Google Flow",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
    "sum": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-12-15T18:00+00:00",
-   "topic": "infer",
-   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs Enterprise + Article Published December 15, 2026 Upvote 50 +44 Vid Kocij…"
   },
   {
    "src": "Google DeepMind",
@@ -1185,7 +1213,7 @@
    "topic": "infer",
    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
    "url": "https://huggingface.co/blog/hf-s3ream",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets Published December 11, 2026 Update on GitHub Upvote 45 +39 Mathieu Morlon glutamatt Follow huggin…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets Published December 11, 2026 Update on GitHub Upvote 46 +40 Mathieu Morlon glutamatt Follow huggin…"
   },
   {
    "src": "Vercel",
@@ -1195,159 +1223,6 @@
    "title": "GPT-6.3 Astra now available on AI Gateway",
    "url": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
    "sum": "Call OpenAI's GPT-6.3 Astra through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and request traces."
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-10T22:29+00:00",
-   "topic": "agents",
-   "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
-   "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
-   "sum": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language."
-  },
-  {
-   "src": "GitHub",
-   "ab": "GH",
-   "at": "2026-12-10T22:01+00:00",
-   "topic": "tools",
-   "title": "Update on the May 2026 GitHub security incident",
-   "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-   "sum": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing."
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-10T21:29+00:00",
-   "topic": "agents",
-   "title": "Build conversational voice agents on WebRTC with Amazon IVS",
-   "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
-   "sum": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic."
-  },
-  {
-   "src": "Google DeepMind",
-   "ab": "GDM",
-   "at": "2026-12-10T17:06+00:00",
-   "topic": "tools",
-   "title": "Accurate, robust transcription for real-world audio",
-   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "sum": "Google releases Gemini Transcribe 1 and Live 1, offering high-accuracy streaming, 8-hour batch audio, and custom biasing. Get the details."
-  },
-  {
-   "src": "NVIDIA",
-   "ab": "NV",
-   "at": "2026-12-10T17:00+00:00",
-   "topic": "agents",
-   "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
-   "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
-   "sum": "AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can..."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-10T15:00+00:00",
-   "topic": "tools",
-   "title": "Investing in San Francisco",
-   "url": "https://openai.com/index/investing-in-san-francisco-housing",
-   "sum": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-10T14:00+00:00",
-   "topic": "tools",
-   "title": "Honoring human rights defenders",
-   "url": "https://openai.com/index/honoring-human-rights-defenders",
-   "sum": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
-  },
-  {
-   "src": "Latent Space",
-   "ab": "LS",
-   "at": "2026-12-10T14:00+00:00",
-   "topic": "agents",
-   "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
-   "url": "https://latent.space/p/decision-models-security/",
-   "sum": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones."
-  },
-  {
-   "src": "Google DeepMind",
-   "ab": "GDM",
-   "at": "2026-12-10T13:59+00:00",
-   "topic": "tools",
-   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-   "sum": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-10T12:00+00:00",
-   "topic": "tools",
-   "title": "Additional privacy information for Australian users",
-   "url": "https://openai.com/policies/au-privacy-information",
-   "sum": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-12-10T09:18+00:00",
-   "topic": "infer",
-   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU Team Article Published December 10, 2026 Upvote 22 +16 Tianchi Liu liu-tianchi F…"
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-10T08:00+00:00",
-   "topic": "models",
-   "title": "Reconstructing molecular structures with AI",
-   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-   "sum": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
-  },
-  {
-   "src": "GitHub",
-   "ab": "GH",
-   "at": "2026-12-10T01:36+00:00",
-   "topic": "tools",
-   "title": "GitHub availability report: November 2026",
-   "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-   "sum": "In November, we experienced five incidents that resulted in degraded performance across GitHub services."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-12-10T00:00+00:00",
-   "topic": "infer",
-   "title": "Phonon TTS now speaks 15 languages",
-   "url": "https://huggingface.co/blog/phonon-15-languages",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Phonon TTS now speaks 15 languages Published December 10, 2026 Update on GitHub Upvote 44 +38 Olesia Krizhevich olesiagradium Follow gradium david blum davencyw Follo…"
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-12-10T00:00+00:00",
-   "topic": "infer",
-   "title": "Accelerating Color’s beta development with open models",
-   "url": "https://huggingface.co/blog/color-speech",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Accelerating Color’s beta development with open models Published December 10, 2026 Update on GitHub Upvote 3 Nico Perony nperony Follow withcolor-ai Andres Marafioti…"
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-12-10T00:00+00:00",
-   "topic": "infer",
-   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations Published December 10, 2026 Update on GitHub Upvote 9 +3 Avijit Ghosh evijit Foll…"
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-12-10T00:00+00:00",
-   "topic": "tools",
-   "title": "HappyWan and HappyWan Prime now available on AI Gateway",
-   "url": "https://vercel.com/changelog/happywan-and-happywan-prime-now-available-on-ai-gateway",
-   "sum": "Generate video with Alibaba's HappyWan through Vercel AI Gateway with one API key: no provider account, spend tracking, and request traces."
   }
  ]
 }
