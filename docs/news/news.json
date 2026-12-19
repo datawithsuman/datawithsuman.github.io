@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-18T21:58+00:00",
+ "updated": "2026-12-19T05:10+00:00",
  "days": 7,
- "count": 171,
+ "count": 164,
  "sources": 25,
  "items": [
+  {
+   "src": "TechCrunch",
+   "ab": "TC",
+   "at": "2026-12-18T22:19+00:00",
+   "topic": "agents",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "sum": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+  },
+  {
+   "src": "Google Research",
+   "ab": "GR",
+   "at": "2026-12-18T22:05+00:00",
+   "topic": "research",
+   "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+   "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+   "sum": "Our evaluation of the European Commission’s search data sharing mandate shows that it exposes millions of users in Europe to severe privacy risks, particularly given the abilities of modern AI tools."
+  },
   {
    "src": "Vercel",
    "ab": "V",
@@ -313,6 +331,15 @@
    "sum": "Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment."
   },
   {
+   "src": "Thinking Machines",
+   "ab": "TM",
+   "at": "2026-12-18T12:00+00:00",
+   "topic": "agents",
+   "title": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks",
+   "url": "https://thinkingmachines.ai/news/tinkerbench/",
+   "sum": "A benchmark that measures how well AI agents can post-train a small model for a custom task using Tinker."
+  },
+  {
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-18T11:30+00:00",
@@ -355,7 +382,7 @@
    "topic": "infer",
    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters Enterprise + Article Published December 18, 2026 Upvote 10 +4 Meshari Alaeena malaeena…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters Enterprise + Article Published December 18, 2026 Upvote 11 +5 Meshari Alaeena malaeena…"
   },
   {
    "src": "LangChain",
@@ -379,10 +406,37 @@
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-18T00:00+00:00",
+   "topic": "prod",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "sum": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-18T00:00+00:00",
+   "topic": "prod",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "sum": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-18T00:00+00:00",
    "topic": "research",
    "title": "Market beyond your means",
    "url": "https://openai.com/index/market-beyond-your-means",
    "sum": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-18T00:00+00:00",
+   "topic": "infer",
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "sum": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
   },
   {
    "src": "Hugging Face",
@@ -391,7 +445,7 @@
    "topic": "agents",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 12…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 16…"
   },
   {
    "src": "Vercel",
@@ -570,6 +624,16 @@
    "src": "Anthropic",
    "ab": "A",
    "at": "2026-12-17T12:00+00:00",
+   "topic": "research",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/safeguards",
+   "sum": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+   "also": "Anthropic"
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-17T12:00+00:00",
    "topic": "tools",
    "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
    "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
@@ -672,7 +736,7 @@
    "topic": "agents",
    "title": "SmolSwarm: learning to collaborate through self-distillation",
    "url": "https://huggingface.co/blog/smolswarm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 70 +64 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 72 +66 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
   },
   {
    "src": "LangChain",
@@ -1376,18 +1440,18 @@
    "ab": "OAI",
    "at": "2026-12-14T00:00+00:00",
    "topic": "prod",
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "sum": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "sum": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
   },
   {
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-14T00:00+00:00",
    "topic": "prod",
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "sum": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "sum": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
   },
   {
    "src": "Vercel",
@@ -1434,132 +1498,6 @@
    "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
    "url": "https://eugeneyan.com/speaking/neurips-2026",
    "sum": "The nuance behind an aggregated eval score, and where evals go next."
-  },
-  {
-   "src": "Simon Willison",
-   "ab": "SW",
-   "at": "2026-12-11T23:52+00:00",
-   "topic": "agents",
-   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-   "sum": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite."
-  },
-  {
-   "src": "NVIDIA",
-   "ab": "NV",
-   "at": "2026-12-11T22:35+00:00",
-   "topic": "agents",
-   "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
-   "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
-   "sum": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a..."
-  },
-  {
-   "src": "Simon Willison",
-   "ab": "SW",
-   "at": "2026-12-11T22:30+00:00",
-   "topic": "agents",
-   "title": "GPT-6.3 Astra",
-   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-   "sum": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-11T19:00+00:00",
-   "topic": "models",
-   "title": "Introducing GPT‑6.3 Astra",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "sum": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
-  },
-  {
-   "src": "Netflix",
-   "ab": "N",
-   "at": "2026-12-11T17:01+00:00",
-   "topic": "agents",
-   "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
-   "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
-   "sum": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol By Rajat Shah , Fan Yang , Daneo Zhang Historically, running a model at Netflix looked like a function call."
-  },
-  {
-   "src": "Google Research",
-   "ab": "GR",
-   "at": "2026-12-11T17:00+00:00",
-   "topic": "research",
-   "title": "10 years: From a landmark paper to one million AI eye screenings",
-   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-   "sum": "Ten years since our 2016 landmark JAMA paper on using machine learning to detect diabetic retinopathy. Reflecting on how the research evolved to a licensed AI model adapted by third party partners in clinics, with more than one million screenings across India, Thailand, and Australia."
-  },
-  {
-   "src": "Google DeepMind",
-   "ab": "GDM",
-   "at": "2026-12-11T14:59+00:00",
-   "topic": "tools",
-   "title": "Easing power grid congestion",
-   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-   "sum": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
-  },
-  {
-   "src": "Cloudflare",
-   "ab": "CF",
-   "at": "2026-12-11T14:00+00:00",
-   "topic": "infer",
-   "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-   "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-   "sum": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned."
-  },
-  {
-   "src": "Thinking Machines",
-   "ab": "TM",
-   "at": "2026-12-11T12:00+00:00",
-   "topic": "research",
-   "title": "Inkling 2 Mini Base",
-   "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
-   "sum": "Today we are releasing Inkling 2 Mini Base to facilitate open research into model character and alignment. This model is the base checkpoint from which Inkling 2 Mini was post-trained."
-  },
-  {
-   "src": "Microsoft Research",
-   "ab": "MSR",
-   "at": "2026-12-11T02:00+00:00",
-   "topic": "research",
-   "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
-   "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
-   "sum": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-11T00:00+00:00",
-   "topic": "prod",
-   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-   "sum": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-12-11T00:00+00:00",
-   "topic": "agents",
-   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-   "url": "https://huggingface.co/blog/training-swarms-part-2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?"
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-12-11T00:00+00:00",
-   "topic": "infer",
-   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-   "url": "https://huggingface.co/blog/hf-s3ream",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets Published December 11, 2026 Update on GitHub Upvote 46 +40 Mathieu Morlon glutamatt Follow huggin…"
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-12-11T00:00+00:00",
-   "topic": "models",
-   "title": "GPT-6.3 Astra now available on AI Gateway",
-   "url": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
-   "sum": "Call OpenAI's GPT-6.3 Astra through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and request traces."
   }
  ]
 }
