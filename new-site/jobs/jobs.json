@@ -1,10 +1,10 @@
 {
  "updated": "2026-12-19",
- "updated_at": "2026-12-19T05:38:17+00:00",
+ "updated_at": "2026-12-19T12:43:16+00:00",
  "sources": 106,
- "failed_sources": 38,
+ "failed_sources": 37,
  "days": 7,
- "count": 42,
+ "count": 43,
  "jobs": [
   {
    "title": "(IND) SENIOR, DATA SCIENTIST",
@@ -189,6 +189,27 @@
      "Fresh postgraduate candidates with a strong Master's specialization in AI/ML and relevant internships or substantial hands-on project experience may also be considered."
     ]
    }
+  },
+  {
+   "title": "Data Scientist Associate",
+   "company": "JPMorgan Chase",
+   "location": "Bengaluru",
+   "posted": "2026-12-18",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818232",
+   "jd": {
+    "skills": [
+     "A/B testing",
+     "Statistics",
+     "Python",
+     "SQL"
+    ],
+    "needs": [
+     "Demonstrated experience in customer analytics (behavioural analysis, funnels/journeys, cohorting, campaign measurement) and commercial thinking (profitability / unit…",
+     "Familiarity with quasi-experimental/causal approaches when randomisation isn’t feasible (e.g., diff-in-diff, matching/propensity approaches), and knowing when not to use…",
+     "Experience building interpretable predictive models (e.g., logistic/linear regression, tree-based methods) with disciplined evaluation (leakage checks, calibration…"
+    ]
+   },
+   "exp_from": "none"
   },
   {
    "title": "Senior AI Architect",
