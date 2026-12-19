@@ -8,6 +8,8 @@ daily GitHub Action also writes it straight into docs/jobs/.
 Run: python3 new-site/jobs/fetch_jobs.py
 """
 import csv, datetime as dt, html, json, re, sys, time, urllib.error, urllib.parse, urllib.request
+import random, threading
+from email.utils import parsedate_to_datetime
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -46,16 +48,73 @@ def is_ai_ml(title):
     return family(title) is not None
 
 
-def get(url, data=None, tries=3):
-    for i in range(tries):
+# All tenants use the same Workday service. Pace starts across the pool,
+# including retries and job descriptions. Never wait out a long block in CI.
+_workday_lock = threading.Lock()
+_workday_next = 0.0
+_workday_throttles = 0
+
+
+def workday_slot():
+    global _workday_next
+    with _workday_lock:
+        if _workday_throttles >= 6:
+            raise RuntimeError("Workday paused after repeated rate limits")
+        time.sleep(max(0, _workday_next - time.monotonic()))
+        _workday_next = time.monotonic() + 1
+
+
+def retry_delay(error, attempt):
+    raw = (error.headers or {}).get("Retry-After", "")
+    if raw.isdigit():
+        return int(raw)
+    if raw:
         try:
-            req = urllib.request.Request(url, data=data, headers={**UA, **({"Content-Type": "application/json"} if data else {})})
+            return max(0, parsedate_to_datetime(raw).timestamp() - time.time())
+        except (TypeError, ValueError, OverflowError):
+            pass
+    return (15 if error.code == 429 else 3) * 2**attempt + random.random()
+
+
+def request(req, tries, as_text=False):
+    global _workday_next, _workday_throttles
+    shared = req.host.endswith(".myworkdayjobs.com")
+    for i in range(tries):
+        if shared:
+            workday_slot()
+        try:
             with urllib.request.urlopen(req, timeout=30) as r:
-                return json.load(r)
-        except Exception as e:
-            err = e
-            time.sleep(1 + i)
-    raise err
+                body = r.read()
+            if shared:
+                with _workday_lock:
+                    _workday_throttles = 0
+            if as_text:
+                return body.decode("utf8", "ignore")
+            if body.lstrip().startswith(b"<"):
+                raise ValueError("Expected JSON, received an HTML service page")
+            return json.loads(body)
+        except urllib.error.HTTPError as e:
+            if e.code not in (408, 429, 500, 502, 503, 504):
+                raise
+            delay = retry_delay(e, i)
+            if shared and e.code == 429:
+                with _workday_lock:
+                    _workday_throttles += 1
+                    if delay > 90:
+                        _workday_throttles = 6
+                    _workday_next = max(_workday_next, time.monotonic() + delay)
+            if i + 1 == tries or delay > 90:
+                raise
+        except (OSError, json.JSONDecodeError):
+            if i + 1 == tries:
+                raise
+            delay = 3 * 2**i + random.random()
+        time.sleep(delay)
+
+
+def get(url, data=None, tries=3):
+    headers = {**UA, **({"Content-Type": "application/json"} if data else {})}
+    return request(urllib.request.Request(url, data=data, headers=headers), tries)
 
 
 def iso(s):
@@ -216,30 +275,13 @@ QUERIES = ["machine learning", "data scientist", "applied scientist", "research 
 
 
 def get_text(url):
-    for i in range(4):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA["User-Agent"]}), timeout=30) as r:
-                return r.read().decode("utf8", "ignore")
-        except urllib.error.HTTPError as e:
-            if e.code != 429 or i == 3:
-                raise
-            time.sleep(15 * (i + 1))
-
-
-def slow_json(url):
-    for i in range(4):
-        try:
-            return get(url, tries=1)
-        except urllib.error.HTTPError as e:
-            if e.code != 429 or i == 3:
-                raise
-            time.sleep(15 * (i + 1))
+    return request(urllib.request.Request(url, headers={"User-Agent": UA["User-Agent"]}), 3, as_text=True)
 
 
 def amazon(company, board):
     out = []
     for q in QUERIES:
-        d = slow_json("https://www.amazon.jobs/en/search.json?" + urllib.parse.urlencode(
+        d = get("https://www.amazon.jobs/en/search.json?" + urllib.parse.urlencode(
             {"base_query": q, "country": "IND", "result_limit": 100, "sort": "recent"}))
         for j in d.get("jobs", []):
             posted = dt.datetime.strptime(" ".join(j["posted_date"].split()), "%B %d, %Y").replace(tzinfo=dt.timezone.utc)
@@ -252,13 +294,8 @@ def microsoft(company, board):
     out = []
     for q in QUERIES:
         for start in (0, 10, 20):
-            try:
-                d = slow_json("https://apply.careers.microsoft.com/api/pcsx/search?" + urllib.parse.urlencode(
+            d = get("https://apply.careers.microsoft.com/api/pcsx/search?" + urllib.parse.urlencode(
                     {"domain": "microsoft.com", "query": q, "location": "India", "start": start, "sort_by": "timestamp"}))
-            except urllib.error.HTTPError as e:
-                if e.code == 429 and out:  # rate-limited late in the run: keep what we already have
-                    return out
-                raise
             posts = d["data"]["positions"]
             for j in posts:
                 posted = dt.datetime.fromtimestamp(j["postedTs"], dt.timezone.utc)
@@ -333,7 +370,7 @@ def eightfold(company, board):
     out, seen = [], set()
     for q in QUERIES:
         for start in range(0, 100, 10):
-            d = slow_json(f"https://{host}/api/pcsx/search?" + urllib.parse.urlencode({"domain": domain, "query": q, "location": "India", "start": start}))
+            d = get(f"https://{host}/api/pcsx/search?" + urllib.parse.urlencode({"domain": domain, "query": q, "location": "India", "start": start}))
             pos = (d.get("data") or {}).get("positions") or []
             for j in pos:
                 if j["id"] in seen:
@@ -416,7 +453,7 @@ def eightfold_v2(company, board):
     out, seen = [], set()
     for q in QUERIES:
         for start in range(0, 100, 10):
-            d = slow_json(f"https://{host}/api/apply/v2/jobs?" + urllib.parse.urlencode({"domain": domain, "query": q, "location": "India", "start": start, "num": 10}))
+            d = get(f"https://{host}/api/apply/v2/jobs?" + urllib.parse.urlencode({"domain": domain, "query": q, "location": "India", "start": start, "num": 10}))
             pos = d.get("positions") or []
             for j in pos:
                 if j["id"] in seen:
@@ -855,9 +892,17 @@ def dedupe_key(j):
 
 
 def main():
-    rows = [r for r in csv.DictReader(open(HERE / "companies.csv")) if r["how_we_get_jobs"] == "Automatic" and r["source"] in SOURCES]
-    with ThreadPoolExecutor(12) as ex:
-        results = list(ex.map(fetch, rows))
+    with (HERE / "companies.csv").open() as f:
+        rows = [r for r in csv.DictReader(f) if r["how_we_get_jobs"] == "Automatic" and r["source"] in SOURCES]
+    with ThreadPoolExecutor(6) as general, ThreadPoolExecutor(2) as wd:
+        tasks = [(wd if r["source"] == "workday" else general).submit(fetch, r) for r in rows]
+        results = [t.result() for t in tasks]
+    errors = sum(1 for _, _, e in results if e)
+    if not rows or errors * 2 >= len(rows):
+        for row, _, error in results:
+            if error:
+                print(row["company"], error)
+        sys.exit(f"{errors} of {len(rows)} companies failed, preserving previous feed")
     # Some boards give no posting date. Date those jobs by the day we first saw them (kept in seen.json);
     # the first time a company is read, its existing jobs count as old so the backlog doesn't flood the page.
     seen_path = HERE / "seen.json"
@@ -872,12 +917,11 @@ def main():
             key = row["company"] + "|" + j["url"]
             first_seen.setdefault(key, today if known else "2000-01-01")
             j["posted"] = dt.datetime.fromisoformat(first_seen[key]).replace(tzinfo=dt.timezone.utc)
-    seen_path.write_text(json.dumps(dict(sorted(first_seen.items())), indent=0))
     # A company whose board fails this run keeps its jobs from the last good run (still within DAYS),
     # so one timeout doesn't empty it from the page until tomorrow.
     try:
         previous = json.loads((HERE / "jobs.json").read_text())["jobs"]
-    except (OSError, ValueError, KeyError):
+    except FileNotFoundError:
         previous = []
     keep, seen, report = [], set(), []
     for row, jobs, err in results:
@@ -902,17 +946,22 @@ def main():
             n += 1
         report.append(f'{row["company"]:28} {"ERROR " + err if err else f"{len(jobs):4} postings, {n} kept"}')
     keep.sort(key=lambda j: (j["posted"], j["company"]), reverse=True)
+    if errors:
+        if not keep:
+            sys.exit("Partial refresh returned no listings, preserving previous feed")
+        print(f"::warning::{errors} of {len(rows)} sources unavailable. Retained unexpired listings.")
+    seen_path.write_text(json.dumps(dict(sorted(first_seen.items())), indent=0))
     report.append("\n" + add_experience(keep, previous, {r["company"]: r for r in rows}))
-    data = {"updated": NOW.date().isoformat(), "days": DAYS, "count": len(keep), "jobs": keep}
+    finished = dt.datetime.now(dt.timezone.utc)
+    data = {"updated": finished.date().isoformat(), "updated_at": finished.isoformat(timespec="seconds"),
+            "sources": len(rows), "failed_sources": errors,
+            "days": DAYS, "count": len(keep), "jobs": keep}
     text = json.dumps(data, ensure_ascii=False, indent=1)
     for out in [HERE / "jobs.json"] + [Path(p) for p in sys.argv[1:]]:
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(text)
     print("\n".join(report))
     print(f"\n{len(keep)} jobs kept from {len(rows)} companies")
-    errors = sum(1 for _, _, e in results if e)
-    if errors > len(rows) // 3:
-        sys.exit(f"{errors} companies failed, not trusting this run")
 
 
 if __name__ == "__main__":

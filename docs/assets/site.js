@@ -468,13 +468,19 @@
       }
       if (!jobList) return;
       var meta = document.getElementById("jobsMeta"), search = document.getElementById("jobSearch");
-      var today = new Date(data.updated + "T00:00:00");
+      var ist = "Asia/Kolkata";
+      var today = new Date(new Date().toLocaleDateString("sv-SE", { timeZone: ist }) + "T00:00:00");
       function ago(day) {
         var n = Math.round((today - new Date(day + "T00:00:00")) / 864e5);
         return n <= 0 ? "Today" : n === 1 ? "1 day ago" : n + " days ago";
       }
       function esc(t) { var d = document.createElement("div"); d.textContent = t; return d.innerHTML; }
-      var updated = today.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+      var stamp = new Date(data.updated_at || data.updated + "T00:00:00Z");
+      var updated = stamp.toLocaleDateString("en-GB", { timeZone: ist, day: "numeric", month: "short", year: "numeric" });
+      if (data.updated_at) {
+        updated += ", " + stamp.toLocaleTimeString("en-GB", { timeZone: ist, hour: "2-digit", minute: "2-digit" }) + " IST";
+      }
+      if (data.failed_sources) updated += " · " + (data.sources - data.failed_sources) + "/" + data.sources + " sources refreshed";
       // "Applied" ticks live only in this browser (dws.* keys travel with the My progress download).
       var APPLIED = "dws.applied", applied = read(APPLIED, {}) || {};
       function appliedCount() { return data.jobs.filter(function (j) { return applied[j.url]; }).length; }
