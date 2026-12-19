@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:04+00:00",
+ "updated": "2026-12-19T17:03+00:00",
  "days": 7,
  "count": 165,
  "sources": 25,
@@ -119,7 +119,8 @@
    "topic": "agents",
    "title": "Building Persistent Agents",
    "url": "https://www.langchain.com/blog/building-persistent-agents",
-   "sum": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior."
+   "sum": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.",
+   "also": "LangChain"
   },
   {
    "src": "LangChain",
@@ -391,7 +392,7 @@
    "topic": "infer",
    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters Enterprise + Article Published December 18, 2026 Upvote 15 +9 Meshari Alaeena malaeena…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters Enterprise + Article Published December 18, 2026 Upvote 18 +12 Meshari Alaeena malaeen…"
   },
   {
    "src": "LangChain",
@@ -454,7 +455,7 @@
    "topic": "agents",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 19…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 22…"
   },
   {
    "src": "Vercel",
@@ -490,7 +491,7 @@
    "topic": "infer",
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Adding segmentation and text-free pointing to vLLM for Molmo 3 Enterprise Article Published December 17, 2026 Upvote 5 Christopher Clark chrisc36 Follow allenai Kyle…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Adding segmentation and text-free pointing to vLLM for Molmo 3 Enterprise Article Published December 17, 2026 Upvote 6 Christopher Clark chrisc36 Follow allenai Kyle…"
   },
   {
    "src": "MCP TypeScript SDK",
@@ -527,7 +528,7 @@
    "topic": "infer",
    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch Enterprise Article Published December 17, 2026 Upvote 5 Abraham Daniels abedaniels Follow ibm-gra…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch Enterprise Article Published December 17, 2026 Upvote 6 Abraham Daniels abedaniels Follow ibm-gra…"
   },
   {
    "src": "Google",
@@ -745,7 +746,7 @@
    "topic": "agents",
    "title": "SmolSwarm: learning to collaborate through self-distillation",
    "url": "https://huggingface.co/blog/smolswarm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 73 +67 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 76 +70 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
   },
   {
    "src": "LangChain",
@@ -883,7 +884,7 @@
    "topic": "infer",
    "title": "Hugging Face Memo Series",
    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Hugging Face Memo Series Team Article Published December 16, 2026 Upvote 35 +29 Ian Reynolds IJ-Reynolds Follow huggingface Irene Solaiman irenesolaiman Follow huggin…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Hugging Face Memo Series Team Article Published December 16, 2026 Upvote 36 +30 Ian Reynolds IJ-Reynolds Follow huggingface Irene Solaiman irenesolaiman Follow huggin…"
   },
   {
    "src": "Anthropic",
