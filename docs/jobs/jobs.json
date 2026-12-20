@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19",
- "updated_at": "2026-12-19T17:19:41+00:00",
+ "updated": "2026-12-20",
+ "updated_at": "2026-12-20T05:31:10+00:00",
  "sources": 106,
- "failed_sources": 38,
+ "failed_sources": 36,
  "days": 7,
- "count": 42,
+ "count": 41,
  "jobs": [
   {
    "title": "(IND) SENIOR, DATA SCIENTIST",
@@ -678,33 +678,6 @@
      "8 years of experience in software development.",
      "5 years of experience with one or more of the following: Speech/audio (e.g., technology duplicating and responding to the human voice), reinforcement learning (e.g.…",
      "5 years of experience with design and architecture; and testing/launching software products."
-    ]
-   }
-  },
-  {
-   "title": "Data Scientist I A - GBS IND",
-   "company": "Bank of America",
-   "location": "Chennai",
-   "posted": "2026-12-15",
-   "url": "https://careers.bankofamerica.com/en-us/job-detail/26038301/data-scientist-i-a-gbs-ind-multiple-locations",
-   "exp": [
-    6,
-    9
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "Python",
-     "SQL",
-     "Spark",
-     "Time series",
-     "Optimisation"
-    ],
-    "needs": [
-     "Bachelor's degree in statistics, operations research, economics, finance, physics or mathematics",
-     "Proficiency in programming languages such as SQL, Python, or R",
-     "Knowledge of databases and SQL language for Oracle, and Hive/Impala"
     ]
    }
   },
