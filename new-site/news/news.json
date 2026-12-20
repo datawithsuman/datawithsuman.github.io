@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T21:17+00:00",
+ "updated": "2026-12-20T04:58+00:00",
  "days": 7,
- "count": 165,
- "sources": 25,
+ "count": 164,
+ "sources": 24,
  "items": [
   {
    "src": "Analytics India Mag",
@@ -392,7 +392,7 @@
    "topic": "infer",
    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters Enterprise + Article Published December 18, 2026 Upvote 19 +13 Meshari Alaeena malaeen…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters Enterprise + Article Published December 18, 2026 Upvote 20 +14 Meshari Alaeena malaeen…"
   },
   {
    "src": "LangChain",
@@ -455,7 +455,16 @@
    "topic": "agents",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 22…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 27…"
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-18T00:00+00:00",
+   "topic": "tools",
+   "title": "Kling 4.5 Preview now available on AI Gateway",
+   "url": "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
+   "sum": "Generate up to 45 seconds of video with native audio from Kling 4.5 Preview through Vercel AI Gateway with one API key: no provider account, spend tracking, and request traces."
   },
   {
    "src": "Vercel",
@@ -491,7 +500,7 @@
    "topic": "infer",
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Adding segmentation and text-free pointing to vLLM for Molmo 3 Enterprise Article Published December 17, 2026 Upvote 6 Christopher Clark chrisc36 Follow allenai Kyle…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Adding segmentation and text-free pointing to vLLM for Molmo 3 Enterprise Article Published December 17, 2026 Upvote 8 +2 Christopher Clark chrisc36 Follow allenai Ky…"
   },
   {
    "src": "MCP TypeScript SDK",
@@ -746,7 +755,7 @@
    "topic": "agents",
    "title": "SmolSwarm: learning to collaborate through self-distillation",
    "url": "https://huggingface.co/blog/smolswarm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 77 +71 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 78 +72 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
   },
   {
    "src": "LangChain",
@@ -1490,24 +1499,6 @@
    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
    "sum": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-12T18:37+00:00",
-   "topic": "agents",
-   "title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
-   "url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
-   "sum": "How we used LangSmith to cut our agent’s costs by 42% without sacrificing quality."
-  },
-  {
-   "src": "Eugene Yan",
-   "ab": "EY",
-   "at": "2026-12-12T00:00+00:00",
-   "topic": "research",
-   "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
-   "url": "https://eugeneyan.com/speaking/neurips-2026",
-   "sum": "The nuance behind an aggregated eval score, and where evals go next."
   }
  ]
 }
