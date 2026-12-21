@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T21:36+00:00",
+ "updated": "2026-12-21T05:39+00:00",
  "days": 7,
- "count": 163,
+ "count": 161,
  "sources": 24,
  "items": [
   {
@@ -392,7 +392,7 @@
    "topic": "infer",
    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters Enterprise + Article Published December 18, 2026 Upvote 23 +17 Meshari Alaeena malaeen…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters Enterprise + Article Published December 18, 2026 Upvote 26 +20 Meshari Alaeena malaeen…"
   },
   {
    "src": "LangChain",
@@ -455,7 +455,7 @@
    "topic": "agents",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 37…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 40…"
   },
   {
    "src": "Vercel",
@@ -500,7 +500,7 @@
    "topic": "infer",
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Adding segmentation and text-free pointing to vLLM for Molmo 3 Enterprise Article Published December 17, 2026 Upvote 11 +5 Christopher Clark chrisc36 Follow allenai K…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Adding segmentation and text-free pointing to vLLM for Molmo 3 Enterprise Article Published December 17, 2026 Upvote 12 +6 Christopher Clark chrisc36 Follow allenai K…"
   },
   {
    "src": "MCP TypeScript SDK",
@@ -746,7 +746,7 @@
    "topic": "agents",
    "title": "SmolSwarm: learning to collaborate through self-distillation",
    "url": "https://huggingface.co/blog/smolswarm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 84 +78 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 86 +80 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
   },
   {
    "src": "LangChain",
@@ -1472,24 +1472,6 @@
    "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway",
    "sum": "Call DeepSeek V4.1 Flash 1214 through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and request traces.",
    "also": "Vercel"
-  },
-  {
-   "src": "Simon Willison",
-   "ab": "SW",
-   "at": "2026-12-13T23:45+00:00",
-   "topic": "agents",
-   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-   "sum": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal."
-  },
-  {
-   "src": "Simon Willison",
-   "ab": "SW",
-   "at": "2026-12-13T22:16+00:00",
-   "topic": "research",
-   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-   "sum": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results."
   }
  ]
 }
