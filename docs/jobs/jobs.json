@@ -1,11 +1,38 @@
 {
- "updated": "2026-12-20",
- "updated_at": "2026-12-20T17:31:59+00:00",
+ "updated": "2026-12-21",
+ "updated_at": "2026-12-21T06:02:29+00:00",
  "sources": 106,
- "failed_sources": 36,
+ "failed_sources": 37,
  "days": 7,
- "count": 41,
+ "count": 40,
  "jobs": [
+  {
+   "title": "Associate AI/ML Engineer - golang, python, agentic AI",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Hyderabad",
+   "posted": "2026-12-20",
+   "url": "https://careers.unitedhealthgroup.com/job/hyderabad/associate-ai-ml-engineer-golang-python-agentic-ai/34088/104864815216",
+   "jd": {
+    "skills": [
+     "Azure",
+     "Agents",
+     "Python",
+     "Spark",
+     "RAG",
+     "Kafka"
+    ],
+    "needs": [
+     "Bachelor's degree(Full time) in Computer Science or similar field.",
+     "3+ years of software engineering experience, including hands-on experience building AI/GenAI or LLM-based applications (e.g., RAG systems, agentic workflows/Digital…",
+     "Hands-on experience with Go Lang for backend/domain-service development"
+    ]
+   },
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd"
+  },
   {
    "title": "(IND) SENIOR, DATA SCIENTIST",
    "company": "Walmart Global Tech",
@@ -31,56 +58,6 @@
     null
    ],
    "exp_from": "jd"
-  },
-  {
-   "title": "Applied Scientist II",
-   "company": "Swiggy",
-   "location": "Bengaluru",
-   "posted": "2026-12-18",
-   "url": "https://jobs.smartrecruiters.com/swiggy/6000000001662737",
-   "exp": [
-    3,
-    5
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Optimisation",
-     "Deep learning",
-     "Statistics",
-     "Recommender systems"
-    ],
-    "needs": [
-     "3 to 5 years of industry/research lab experience",
-     "Masters degree in areas related to Applied Mathematics, Machine Learning, Statistics"
-    ]
-   }
-  },
-  {
-   "title": "Staff Data Scientist",
-   "company": "Swiggy",
-   "location": "Bengaluru",
-   "posted": "2026-12-18",
-   "url": "https://jobs.smartrecruiters.com/swiggy/6000000001662731",
-   "exp": [
-    8,
-    12
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "PyTorch",
-     "Generative AI",
-     "Deep learning",
-     "MLOps",
-     "A/B testing",
-     "Causal inference"
-    ],
-    "needs": [
-     "Risk/Fraud: graph-based models (e.g., entity graphs, GNNs for fraud rings), classical ML (GBMs, tree ensembles, logistic regression), and deep learning frameworks such…",
-     "Hands-on experience with: Strong system design skills for low-latency, high-throughput ML platforms; fluency with Python, PySpark, PyTorch/TensorFlow, feature stores…"
-    ]
-   }
   },
   {
    "title": "Senior AI/ML Applied Scientist - architect, python, agentic AI",
