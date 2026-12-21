@@ -1,9 +1,247 @@
 {
- "updated": "2026-12-21T05:39+00:00",
+ "updated": "2026-12-21T15:17+00:00",
  "days": 7,
- "count": 161,
+ "count": 166,
  "sources": 24,
  "items": [
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-21T14:00+00:00",
+   "topic": "tools",
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "sum": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+  },
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-21T10:35+00:00",
+   "topic": "models",
+   "title": "upGrad Backs Lymph Labs with ₹38 Cr to Build AI for Indian Doctors",
+   "url": "https://analyticsindiamag.com/ai-news/upgrad-invests-38-crore-411-million-in-lymph-labs-to-build-medical-ai-platform-for-indian-doctors",
+   "sum": "The investment marks upGrad’s first venture investment and will fund the startup’s proprietary medical retrieval systems, AI models, and clinical teams."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-21T06:00+00:00",
+   "topic": "models",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "sum": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "Building a CLI for coding agents",
+   "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
+   "sum": "Coding agents now send most of the LangSmith CLI's traffic. We rebuilt it around what an agent needs, and on debugging tasks it now uses 30–78% fewer tokens than the raw API."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "How we built raven-1 to evaluate million-token agent trajectories",
+   "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+   "sum": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.",
+   "also": "LangChain"
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "",
+   "url": "https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
+   "sum": "Expedia Group helps millions of travelers plan, book and manage trips across our brands, and AI agents are becoming part of how that work gets done. Travelers meet them as trip planners that help discover and compare options, answer questions about a booking, or step in when plans change."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "Building Persistent Agents",
+   "url": "https://www.langchain.com/blog/building-persistent-agents",
+   "sum": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.",
+   "also": "LangChain"
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "How to build a knowledge factory for AI agents",
+   "url": "https://www.langchain.com/blog/knowledge-factory",
+   "sum": "How LangChain keeps its agents' company knowledge current: agents flag what is missing, and a curator agent fixes it in the background."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "LangSmith Tool Gateway: Secure, governed tool use for agents",
+   "url": "https://www.langchain.com/blog/langsmith-tool-gateway",
+   "sum": "Now in public beta: a gateway that handles credentials, identity and access for every tool call an agent makes, with policies, approvals and traces."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "How our GTM Agent builds consistent, high-quality sales artifacts",
+   "url": "https://www.langchain.com/blog/gtm-agent-high-quality-sales-artifacts",
+   "sum": "Learn how LangChain built GTM Agent on Deep Agents to build high-quality, custom sales artifacts trained on business context."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "Agents Are Going Async",
+   "url": "https://www.langchain.com/blog/agents-are-going-async",
+   "sum": "Async subagents let an agent stay responsive while background workers run long tasks. How the orchestrator, notifications and approvals work in Deep Agents."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "LangSmith BYOC is now available on AWS, Azure, and Google Cloud",
+   "url": "https://www.langchain.com/blog/langsmith-byoc-aws-gc-azure",
+   "sum": "LangSmith BYOC now runs on AWS (GA), Azure and Google Cloud (Beta). Your traces, evals, and agent deployments stay in your cloud account while LangChain runs it.",
+   "also": "LangChain"
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "New context engineering challenges in late 2026",
+   "url": "https://www.langchain.com/blog/context-engineering-challenges-late-2026",
+   "sum": "LangChain CEO Harrison Chase shares insights into the biggest harness engineering challenges with the emergence of proactive agents."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "Managed Agents v0.10: Browser Use and Async Subagents",
+   "url": "https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents",
+   "sum": "Managed Agents v0.10 adds browser use, so agents can work on sites with no API and hand you the window to sign in, and async subagents for background work.",
+   "also": "LangChain"
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Agents",
+   "url": "https://www.langchain.com/blog/proactive-agents",
+   "sum": "Most proactive agents run on a simple cron. Learn what scheduled runs unlock, from memory to smart triage, and how to add them to Managed Agents."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "How We Built Our Design Agent",
+   "url": "https://www.langchain.com/blog/design-agent",
+   "sum": "How LangChain built Content Studio, an open-source design agent in Slack that makes on-brand videos, graphics and decks, and the harness that powers it."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "The five components of building a \"company harness\"",
+   "url": "https://www.langchain.com/blog/components-building-company-harness",
+   "sum": "Learn how LangChain built internal agents across marketing, sales, and engineering, and how they have completely changed how those teams work."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "How to build great out-of-the-box user experiences with Managed Agents",
+   "url": "https://www.langchain.com/blog/slack-sdk-managed-deep-agents",
+   "sum": "Managed Agents includes a new API for managing reactions for your distributed agents, and a system to dynamically assign emoji responses with your instrument of choice. Learn more."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "Agents that can pay: building Restock with Stripe's Link and Managed Agents",
+   "url": "https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link",
+   "sum": "Build an agent that pays for real purchases. Restock runs in Slack on Managed Agents and pays with Stripe's Link over the Machine Payments Protocol."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "What's New in Managed Agents: schedules, per-run configuration, and Slack reactions",
+   "url": "https://www.langchain.com/blog/managed-deep-agents-schedules-per-run-configuration-slack",
+   "sum": "LangChain just released new capabilities in Managed Agents. Agents can now schedule follow-ups, reconfigure themselves on every run, and react to Slack messages."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "Managed Agents delivers a better user experience for agents in production",
+   "url": "https://www.langchain.com/blog/langsmith-managed-deep-agents-whats-new",
+   "sum": "Managed Agents is the simplest way to build, deploy, and run agents in production. The 0.8 release adds support for user-owned credentials, user-level memory, HTTP channels, file transfer in Slack and a pre-built tool for web search."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "How We Built LangChain’s Paid Media Agent",
+   "url": "https://www.langchain.com/blog/paid-media-agent",
+   "sum": "How LangChain built a paid media agent to analyze campaign performance, optimize ads, propose changes, and turn marketing data into action."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "Connections: managed credentials and per-caller identity for Managed Agents",
+   "url": "https://www.langchain.com/blog/connections-managed-credentials-and-per-caller-identity-for-managed-deep-agents",
+   "sum": "Learn how Connections in Managed Agents securely manage credentials, support per-user OAuth, and let agents act with each caller’s identity."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "Why managed agents are the next big thing in agent building",
+   "url": "https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building",
+   "sum": "Managed Agents gives developers a managed way to build, run, and deploy Deep Agents with built-in runtime, streaming, sandboxes, evals, memory, and auth."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "Managed Agents is now in public beta",
+   "url": "https://www.langchain.com/blog/managed-deep-agents-is-now-in-public-beta",
+   "sum": "Deploy Deep Agents to a managed LangSmith runtime with durable execution, memory, sandboxes, channels, evals, and production-ready infrastructure."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-20T21:47+00:00",
+   "topic": "agents",
+   "title": "Everything we shipped at Interrupt",
+   "url": "https://www.langchain.com/blog/interrupt-2026-overview",
+   "sum": "From autonomous debugging to one-line deploys, here's every product LangChain launched at Interrupt 2026 to help teams build, test, and ship agents in production."
+  },
   {
    "src": "Analytics India Mag",
    "ab": "AIM",
@@ -95,152 +333,6 @@
    "sum": "We introduce Model Specializer, an experimental autonomous agent research system that enables domain experts to adapt LLMs on their own data through automated data checks, prompt optimization, and fine-tuning."
   },
   {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-18T16:20+00:00",
-   "topic": "agents",
-   "title": "Agents Are Going Async",
-   "url": "https://www.langchain.com/blog/agents-are-going-async",
-   "sum": "Async subagents let an agent stay responsive while background workers run long tasks. How the orchestrator, notifications and approvals work in Deep Agents."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-18T16:19+00:00",
-   "topic": "agents",
-   "title": "LangSmith Tool Gateway: Secure, governed tool use for agents",
-   "url": "https://www.langchain.com/blog/langsmith-tool-gateway",
-   "sum": "Now in public beta: a gateway that handles credentials, identity and access for every tool call an agent makes, with policies, approvals and traces."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-18T16:19+00:00",
-   "topic": "agents",
-   "title": "Building Persistent Agents",
-   "url": "https://www.langchain.com/blog/building-persistent-agents",
-   "sum": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.",
-   "also": "LangChain"
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-18T16:18+00:00",
-   "topic": "agents",
-   "title": "Why managed agents are the next big thing in agent building",
-   "url": "https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building",
-   "sum": "Managed Agents gives developers a managed way to build, run, and deploy Deep Agents with built-in runtime, streaming, sandboxes, evals, memory, and auth."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-18T16:18+00:00",
-   "topic": "agents",
-   "title": "New context engineering challenges in late 2026",
-   "url": "https://www.langchain.com/blog/context-engineering-challenges-late-2026",
-   "sum": "LangChain CEO Harrison Chase shares insights into the biggest harness engineering challenges with the emergence of proactive agents."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-18T16:15+00:00",
-   "topic": "agents",
-   "title": "How our GTM Agent builds consistent, high-quality sales artifacts",
-   "url": "https://www.langchain.com/blog/gtm-agent-high-quality-sales-artifacts",
-   "sum": "Learn how LangChain built GTM Agent on Deep Agents to build high-quality, custom sales artifacts trained on business context."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-18T16:15+00:00",
-   "topic": "agents",
-   "title": "How We Built LangChain’s Paid Media Agent",
-   "url": "https://www.langchain.com/blog/paid-media-agent",
-   "sum": "How LangChain built a paid media agent to analyze campaign performance, optimize ads, propose changes, and turn marketing data into action."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-18T16:15+00:00",
-   "topic": "agents",
-   "title": "Everything we shipped at Interrupt",
-   "url": "https://www.langchain.com/blog/interrupt-2026-overview",
-   "sum": "From autonomous debugging to one-line deploys, here's every product LangChain launched at Interrupt 2026 to help teams build, test, and ship agents in production."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-18T16:13+00:00",
-   "topic": "agents",
-   "title": "Managed Agents is now in public beta",
-   "url": "https://www.langchain.com/blog/managed-deep-agents-is-now-in-public-beta",
-   "sum": "Deploy Deep Agents to a managed LangSmith runtime with durable execution, memory, sandboxes, channels, evals, and production-ready infrastructure."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-18T16:13+00:00",
-   "topic": "agents",
-   "title": "The five components of building a \"company harness\"",
-   "url": "https://www.langchain.com/blog/components-building-company-harness",
-   "sum": "Learn how LangChain built internal agents across marketing, sales, and engineering, and how they have completely changed how those teams work."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-18T16:12+00:00",
-   "topic": "agents",
-   "title": "LangSmith BYOC is now available on AWS, Azure, and Google Cloud",
-   "url": "https://www.langchain.com/blog/langsmith-byoc-aws-gc-azure",
-   "sum": "LangSmith BYOC now runs on AWS (GA), Azure and Google Cloud (Beta). Your traces, evals, and agent deployments stay in your cloud account while LangChain runs it.",
-   "also": "LangChain"
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-18T16:12+00:00",
-   "topic": "agents",
-   "title": "How We Built Our Design Agent",
-   "url": "https://www.langchain.com/blog/design-agent",
-   "sum": "How LangChain built Content Studio, an open-source design agent in Slack that makes on-brand videos, graphics and decks, and the harness that powers it."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-18T16:11+00:00",
-   "topic": "agents",
-   "title": "Managed Agents delivers a better user experience for agents in production",
-   "url": "https://www.langchain.com/blog/langsmith-managed-deep-agents-whats-new",
-   "sum": "Managed Agents is the simplest way to build, deploy, and run agents in production. The 0.8 release adds support for user-owned credentials, user-level memory, HTTP channels, file transfer in Slack and a pre-built tool for web search."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-18T16:11+00:00",
-   "topic": "agents",
-   "title": "Connections: managed credentials and per-caller identity for Managed Agents",
-   "url": "https://www.langchain.com/blog/connections-managed-credentials-and-per-caller-identity-for-managed-deep-agents",
-   "sum": "Learn how Connections in Managed Agents securely manage credentials, support per-user OAuth, and let agents act with each caller’s identity."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-18T16:10+00:00",
-   "topic": "agents",
-   "title": "How to build a knowledge factory for AI agents",
-   "url": "https://www.langchain.com/blog/knowledge-factory",
-   "sum": "How LangChain keeps its agents' company knowledge current: agents flag what is missing, and a curator agent fixes it in the background."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-18T16:09+00:00",
-   "topic": "agents",
-   "title": "What's New in Managed Agents: schedules, per-run configuration, and Slack reactions",
-   "url": "https://www.langchain.com/blog/managed-deep-agents-schedules-per-run-configuration-slack",
-   "sum": "LangChain just released new capabilities in Managed Agents. Agents can now schedule follow-ups, reconfigure themselves on every run, and react to Slack messages."
-  },
-  {
    "src": "LangGraph",
    "ab": "LG",
    "at": "2026-12-18T16:06+00:00",
@@ -248,25 +340,6 @@
    "title": "LangGraph langgraph-prebuilt==1.2.0 released",
    "url": "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0",
    "sum": "Changes since prebuilt==1.1.3 release(prebuilt): 1.2.0, langgraph 1.3.5 ( #10228 ) feat(prebuilt): name the tool call in the config ToolNode runs a tool with ( #10192 ) release(langgraph): 1.3.4 ( #10208 ) release(checkpoint): 4.4.1 ( #10207 ) release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 ( #10136 ) chore(de…"
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-18T16:02+00:00",
-   "topic": "agents",
-   "title": "Agents that can pay: building Restock with Stripe's Link and Managed Agents",
-   "url": "https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link",
-   "sum": "Build an agent that pays for real purchases. Restock runs in Slack on Managed Agents and pays with Stripe's Link over the Machine Payments Protocol."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-18T16:02+00:00",
-   "topic": "agents",
-   "title": "Managed Agents v0.10: Browser Use and Async Subagents",
-   "url": "https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents",
-   "sum": "Managed Agents v0.10 adds browser use, so agents can work on sites with no API and hand you the window to sign in, and async subagents for background work.",
-   "also": "LangChain"
   },
   {
    "src": "Google",
@@ -392,16 +465,7 @@
    "topic": "infer",
    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters Enterprise + Article Published December 18, 2026 Upvote 26 +20 Meshari Alaeena malaeen…"
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-18T01:36+00:00",
-   "topic": "agents",
-   "title": "Building a CLI for coding agents",
-   "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
-   "sum": "Coding agents now send most of the LangSmith CLI's traffic. We rebuilt it around what an agent needs, and on debugging tasks it now uses 30–78% fewer tokens than the raw API."
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters Enterprise + Article Published December 18, 2026 Upvote 31 +25 Meshari Alaeena malaeen…"
   },
   {
    "src": "TechCrunch",
@@ -411,6 +475,15 @@
    "title": "Thinking Machines launches its real-time AI model in limited preview",
    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
    "sum": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-18T00:00+00:00",
+   "topic": "research",
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "sum": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
   },
   {
    "src": "OpenAI",
@@ -434,15 +507,6 @@
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-18T00:00+00:00",
-   "topic": "research",
-   "title": "Market beyond your means",
-   "url": "https://openai.com/index/market-beyond-your-means",
-   "sum": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-18T00:00+00:00",
    "topic": "infer",
    "title": "From better models to faster inference with Etched",
    "url": "https://openai.com/index/faster-inference-with-etched",
@@ -455,7 +519,7 @@
    "topic": "agents",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 40…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 45…"
   },
   {
    "src": "Vercel",
@@ -500,7 +564,7 @@
    "topic": "infer",
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Adding segmentation and text-free pointing to vLLM for Molmo 3 Enterprise Article Published December 17, 2026 Upvote 12 +6 Christopher Clark chrisc36 Follow allenai K…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Adding segmentation and text-free pointing to vLLM for Molmo 3 Enterprise Article Published December 17, 2026 Upvote 13 +7 Christopher Clark chrisc36 Follow allenai K…"
   },
   {
    "src": "MCP TypeScript SDK",
@@ -537,7 +601,7 @@
    "topic": "infer",
    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch Enterprise Article Published December 17, 2026 Upvote 7 +1 Abraham Daniels abedaniels Follow ibm-…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch Enterprise Article Published December 17, 2026 Upvote 8 +2 Abraham Daniels abedaniels Follow ibm-…"
   },
   {
    "src": "Google",
@@ -737,7 +801,7 @@
    "topic": "infer",
    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness Published December 17, 2026 Update on GitHub Upvote 16 +10 Avijit Ghosh evijit Follow hfpolicy Ire…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness Published December 17, 2026 Update on GitHub Upvote 19 +13 Avijit Ghosh evijit Follow hfpolicy Ire…"
   },
   {
    "src": "Hugging Face",
@@ -746,16 +810,7 @@
    "topic": "agents",
    "title": "SmolSwarm: learning to collaborate through self-distillation",
    "url": "https://huggingface.co/blog/smolswarm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 86 +80 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-16T22:19+00:00",
-   "topic": "agents",
-   "title": "",
-   "url": "https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
-   "sum": "Expedia Group helps millions of travelers plan, book and manage trips across our brands, and AI agents are becoming part of how that work gets done. Travelers meet them as trip planners that help discover and compare options, answer questions about a booking, or step in when plans change."
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 87 +81 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
   },
   {
    "src": "Google Research",
@@ -783,16 +838,6 @@
    "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
    "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
    "sum": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-16T20:03+00:00",
-   "topic": "agents",
-   "title": "How we built raven-1 to evaluate million-token agent trajectories",
-   "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
-   "sum": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.",
-   "also": "LangChain"
   },
   {
    "src": "Google",
@@ -929,8 +974,7 @@
    "topic": "agents",
    "title": "Build persistent agents with LangSmith Managed Agents",
    "url": "https://www.langchain.com/blog/langsmith-managed-agents",
-   "sum": "LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted.",
-   "also": "LangChain"
+   "sum": "LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted."
   },
   {
    "src": "vLLM",
@@ -1450,18 +1494,18 @@
    "ab": "OAI",
    "at": "2026-12-14T00:00+00:00",
    "topic": "prod",
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "sum": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "sum": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
   },
   {
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-14T00:00+00:00",
    "topic": "prod",
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "sum": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "sum": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
   },
   {
    "src": "Vercel",
