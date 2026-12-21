@@ -1,17 +1,182 @@
 {
  "updated": "2026-12-21",
- "updated_at": "2026-12-21T06:02:29+00:00",
+ "updated_at": "2026-12-21T15:59:57+00:00",
  "sources": 106,
  "failed_sources": 37,
  "days": 7,
- "count": 40,
+ "count": 47,
  "jobs": [
+  {
+   "title": "Staff Data Scientist",
+   "company": "Swiggy",
+   "location": "Bengaluru",
+   "posted": "2026-12-21",
+   "url": "https://jobs.smartrecruiters.com/swiggy/6000000001665804",
+   "jd": {
+    "skills": [
+     "PyTorch",
+     "Generative AI",
+     "Deep learning",
+     "MLOps",
+     "A/B testing",
+     "Causal inference"
+    ],
+    "needs": [
+     "Risk/Fraud: graph-based models (e.g., entity graphs, GNNs for fraud rings), classical ML (GBMs, tree ensembles, logistic regression), and deep learning frameworks such…",
+     "Hands-on experience with: Strong system design skills for low-latency, high-throughput ML platforms; fluency with Python, PySpark, PyTorch/TensorFlow, feature stores…"
+    ]
+   },
+   "exp": [
+    8,
+    12
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Lead – MLOps & LLMOps",
+   "company": "Sigmoid",
+   "location": "Bengaluru",
+   "posted": "2026-12-21",
+   "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8995057002",
+   "jd": {
+    "skills": [
+     "Databricks",
+     "AWS",
+     "Azure",
+     "GCP",
+     "LLMs",
+     "Agents"
+    ],
+    "needs": [
+     "Must-Have Skills 3+ years taking ML models to production, not only building them.",
+     "2+ years leading engineers in client-facing delivery."
+    ]
+   },
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "AI Engineer",
+   "company": "Mercedes-Benz R&D India",
+   "location": "Bengaluru",
+   "posted": "2026-12-21",
+   "url": "https://jobs.mercedes-benz.com/ai-engineer-252676-MER0004BXV",
+   "jd": {
+    "skills": [
+     "Azure",
+     "LLMs",
+     "Agents",
+     "Databricks",
+     "RAG",
+     "Vector databases"
+    ],
+    "needs": [
+     "Experience with Databricks (Mosaic AI, Vector Search, MLflow) or Azure AI Foundry / Copilot Studio.",
+     "Experience with MCP servers, agent-to-agent protocols and enterprise agent platforms.",
+     "Knowledge of fine-tuning, model distillation and small language models."
+    ]
+   },
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "AI Engineer",
+   "company": "Mercedes-Benz R&D India",
+   "location": "Bengaluru",
+   "posted": "2026-12-21",
+   "url": "https://jobs.mercedes-benz.com/ai-engineer-252679-MER0004BXV",
+   "jd": {
+    "skills": [
+     "Azure",
+     "LLMs",
+     "Agents",
+     "Databricks",
+     "RAG",
+     "Vector databases"
+    ],
+    "needs": [
+     "Experience with Databricks (Mosaic AI, Vector Search, MLflow) or Azure AI Foundry / Copilot Studio.",
+     "Experience with MCP servers, agent-to-agent protocols and enterprise agent platforms.",
+     "Knowledge of fine-tuning, model distillation and small language models."
+    ]
+   },
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "AI Engineer",
+   "company": "Mercedes-Benz R&D India",
+   "location": "Bengaluru",
+   "posted": "2026-12-21",
+   "url": "https://jobs.mercedes-benz.com/ai-engineer-252675-MER0004BXV",
+   "jd": {
+    "skills": [
+     "Azure",
+     "LLMs",
+     "Agents",
+     "Databricks",
+     "RAG",
+     "Vector databases"
+    ],
+    "needs": [
+     "Experience with Databricks (Mosaic AI, Vector Search, MLflow) or Azure AI Foundry / Copilot Studio.",
+     "Experience with MCP servers, agent-to-agent protocols and enterprise agent platforms.",
+     "Knowledge of fine-tuning, model distillation and small language models."
+    ]
+   },
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Data Scientist Lead - Agentic Solutions",
+   "company": "JPMorgan Chase",
+   "location": "Bengaluru",
+   "posted": "2026-12-21",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818678",
+   "jd": {
+    "skills": [
+     "Agents",
+     "AWS",
+     "LangChain",
+     "LLMs",
+     "Python",
+     "Kubernetes"
+    ],
+    "needs": [
+     "BE/B. Tech, ME/MS or PhD degree in Computer Science, or Machine learning related field.",
+     "Strong hands-on skills in Python, Pydantic, FastAPI, LangGraph, and Vector Databases for building RAG based AI agent solutions integrating with multi-agent orchestration…",
+     "Experience with LLMs integration, prompt/context engineering, AI Agent frameworks like Langchain/LangGraph, Autogen, MCPs, A2A."
+    ]
+   },
+   "exp": [
+    7,
+    null
+   ],
+   "exp_from": "title"
+  },
   {
    "title": "Associate AI/ML Engineer - golang, python, agentic AI",
    "company": "Optum (UnitedHealth Group)",
    "location": "Hyderabad",
    "posted": "2026-12-20",
    "url": "https://careers.unitedhealthgroup.com/job/hyderabad/associate-ai-ml-engineer-golang-python-agentic-ai/34088/104864815216",
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Azure",
@@ -26,12 +191,7 @@
      "3+ years of software engineering experience, including hands-on experience building AI/GenAI or LLM-based applications (e.g., RAG systems, agentic workflows/Digital…",
      "Hands-on experience with Go Lang for backend/domain-service development"
     ]
-   },
-   "exp": [
-    3,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "(IND) SENIOR, DATA SCIENTIST",
@@ -227,6 +387,15 @@
      "AI Integration: Experience with enterprise AI APIs, authentication, logging, resilience and production support."
     ]
    }
+  },
+  {
+   "title": "Applied Scientist II, International Machine Learning",
+   "company": "Amazon",
+   "location": "Bengaluru",
+   "posted": "2026-12-18",
+   "url": "https://www.amazon.jobs/en/jobs/10632950/applied-scientist-ii-international-machine-learning",
+   "jd": {},
+   "exp_from": "none"
   },
   {
    "title": "Data Scientist II, Risk and Compliance Solutions (RCS)",
