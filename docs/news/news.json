@@ -1,9 +1,36 @@
 {
- "updated": "2026-12-22T00:34+00:00",
+ "updated": "2026-12-22T13:59+00:00",
  "days": 7,
- "count": 165,
+ "count": 166,
  "sources": 24,
  "items": [
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-22T13:22+00:00",
+   "topic": "tools",
+   "title": "HCLTech Launches AMD AI Factory Hub in Chennai",
+   "url": "https://analyticsindiamag.com/ai-news/hcltech-launches-amd-ai-factory-hub-in-chennai",
+   "sum": "The new AI Factory Hub in Chennai allows enterprises to test AI infrastructure and optimize workloads using AMD's advanced technologies."
+  },
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-22T08:10+00:00",
+   "topic": "agents",
+   "title": "Cognizant Launches Oracle Finance Service With OpenAI Models",
+   "url": "https://analyticsindiamag.com/ai-news/cognizant-launches-oracle-finance-service-with-openai-models",
+   "sum": "The offering spans five finance functions, with agent autonomy configured around enterprise policies, risk limits and regulatory requirements."
+  },
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-22T04:59+00:00",
+   "topic": "agents",
+   "title": "Meta Launches Muse Network to Let AI Agents Talk to Each Other",
+   "url": "https://analyticsindiamag.com/ai-news/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other",
+   "sum": "The feature also introduces shared spaces, allowing people to collaborate on shopping lists, travel plans and work projects."
+  },
   {
    "src": "AWS",
    "ab": "AWS",
@@ -83,7 +110,7 @@
    "topic": "infer",
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 17 +11 xx tugot17 Follow LiquidAI Leonie Monigatti…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 23 +17 xx tugot17 Follow LiquidAI Leonie Monigatti…"
   },
   {
    "src": "GitHub",
@@ -101,7 +128,7 @@
    "topic": "agents",
    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 6 Oluwaseun Doherty seun…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 12 +6 Oluwaseun Doherty…"
   },
   {
    "src": "Meta Engineering",
@@ -146,7 +173,8 @@
    "topic": "research",
    "title": "Anthropic debuts new models with controversial restrictions on AI research",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "sum": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI…"
+   "sum": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI…",
+   "also": "Analytics India Mag"
   },
   {
    "src": "OpenAI",
@@ -228,6 +256,15 @@
    "title": "GPT-Ada helps physicists make progress on decades-old problems",
    "url": "https://openai.com/index/gpt-ada-physics",
    "sum": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-21T00:00+00:00",
+   "topic": "prod",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "sum": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
   },
   {
    "src": "OpenAI",
@@ -496,15 +533,6 @@
    "sum": "Rattle uses a dependent type system and a proof assistant called AnTT to mathematically verify programs. Anthropic warns against deploying it in production."
   },
   {
-   "src": "TechCrunch",
-   "ab": "TC",
-   "at": "2026-12-18T22:19+00:00",
-   "topic": "agents",
-   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-   "sum": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
-  },
-  {
    "src": "Google Research",
    "ab": "GR",
    "at": "2026-12-18T22:05+00:00",
@@ -715,10 +743,10 @@
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-18T00:00+00:00",
-   "topic": "research",
-   "title": "Market beyond your means",
-   "url": "https://openai.com/index/market-beyond-your-means",
-   "sum": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+   "topic": "infer",
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "sum": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
   },
   {
    "src": "OpenAI",
@@ -733,19 +761,19 @@
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-18T00:00+00:00",
-   "topic": "infer",
-   "title": "From better models to faster inference with Etched",
-   "url": "https://openai.com/index/faster-inference-with-etched",
-   "sum": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+   "topic": "prod",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "sum": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
   },
   {
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-18T00:00+00:00",
-   "topic": "prod",
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "sum": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+   "topic": "research",
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "sum": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
   },
   {
    "src": "Hugging Face",
@@ -836,7 +864,7 @@
    "topic": "infer",
    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch Enterprise Article Published December 17, 2026 Upvote 9 +3 Abraham Daniels abedaniels Follow ibm-…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch Enterprise Article Published December 17, 2026 Upvote 10 +4 Abraham Daniels abedaniels Follow ibm…"
   },
   {
    "src": "Google",
@@ -1011,24 +1039,6 @@
    "sum": "Background Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race."
   },
   {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-17T06:22+00:00",
-   "topic": "tools",
-   "title": "MapmyIndia Maker Launches 3D AI World Platform on Mappls",
-   "url": "https://analyticsindiamag.com/ai-news/ce-info-systems-takes-mappls-beyond-maps-with-3d-world-ai-platform",
-   "sum": "Mappls World combines a 3D digital representation of the Earth with navigation tools and APIs for developers. It is initially rolling it out on the web."
-  },
-  {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-17T05:58+00:00",
-   "topic": "models",
-   "title": "Google Launches Gemini Titanium to Outsmart Cybercriminals",
-   "url": "https://analyticsindiamag.com/ai-news/google-launches-gemini-titanium-to-outsmart-cybercriminals",
-   "sum": "The model discovered 140 previously unknown vulnerabilities in Chromium during testing by Google's Chrome security team."
-  },
-  {
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-17T00:00+00:00",
@@ -1053,7 +1063,7 @@
    "topic": "agents",
    "title": "SmolSwarm: learning to collaborate through self-distillation",
    "url": "https://huggingface.co/blog/smolswarm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 89 +83 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 93 +87 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
   },
   {
    "src": "Vercel",
@@ -1181,7 +1191,7 @@
    "topic": "infer",
    "title": "Hugging Face Memo Series",
    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Hugging Face Memo Series Team Article Published December 16, 2026 Upvote 39 +33 Ian Reynolds IJ-Reynolds Follow huggingface Irene Solaiman irenesolaiman Follow huggin…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Hugging Face Memo Series Team Article Published December 16, 2026 Upvote 40 +34 Ian Reynolds IJ-Reynolds Follow huggingface Irene Solaiman irenesolaiman Follow huggin…"
   },
   {
    "src": "Anthropic",
@@ -1342,19 +1352,19 @@
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-15T18:00+00:00",
-   "topic": "models",
-   "title": "Dynamic Weird Machine Programming",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "sum": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+   "topic": "tools",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "sum": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
   },
   {
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-15T18:00+00:00",
-   "topic": "tools",
-   "title": "The judgement bubble",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "sum": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+   "topic": "models",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "sum": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
   },
   {
    "src": "Google DeepMind",
