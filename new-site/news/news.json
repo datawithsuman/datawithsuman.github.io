@@ -1,9 +1,153 @@
 {
- "updated": "2026-12-21T15:17+00:00",
+ "updated": "2026-12-22T00:34+00:00",
  "days": 7,
- "count": 166,
+ "count": 165,
  "sources": 24,
  "items": [
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-21T21:20+00:00",
+   "topic": "agents",
+   "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+   "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+   "sum": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore."
+  },
+  {
+   "src": "Latent Space",
+   "ab": "LS",
+   "at": "2026-12-21T19:58+00:00",
+   "topic": "agents",
+   "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+   "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+   "sum": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans"
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-21T19:48+00:00",
+   "topic": "agents",
+   "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+   "sum": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle."
+  },
+  {
+   "src": "TechCrunch",
+   "ab": "TC",
+   "at": "2026-12-21T19:30+00:00",
+   "topic": "agents",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "sum": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills Russell Brandom 11:30 AM PST · December 21, 2026 On Monday, Anthropic updated its Sonnet and Opus models to version 5.6. The update comes roughly three months after the release of the 5.5 versions of Sonnet and Opus in September."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-21T19:01+00:00",
+   "topic": "infer",
+   "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+   "sum": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-21T19:00+00:00",
+   "topic": "tools",
+   "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+   "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+   "sum": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-21T18:57+00:00",
+   "topic": "infer",
+   "title": "Cyber security LLM training and long-context inference at TrendAI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+   "sum": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-21T18:55+00:00",
+   "topic": "infer",
+   "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+   "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+   "sum": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference."
+  },
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-12-21T18:12+00:00",
+   "topic": "infer",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 17 +11 xx tugot17 Follow LiquidAI Leonie Monigatti…"
+  },
+  {
+   "src": "GitHub",
+   "ab": "GH",
+   "at": "2026-12-21T17:30+00:00",
+   "topic": "tools",
+   "title": "Highlights from Git 2.98",
+   "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "sum": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0."
+  },
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-12-21T17:08+00:00",
+   "topic": "agents",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 6 Oluwaseun Doherty seun…"
+  },
+  {
+   "src": "Meta Engineering",
+   "ab": "M",
+   "at": "2026-12-21T17:00+00:00",
+   "topic": "tools",
+   "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+   "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+   "sum": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection."
+  },
+  {
+   "src": "TechCrunch",
+   "ab": "TC",
+   "at": "2026-12-21T17:00+00:00",
+   "topic": "agents",
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "sum": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
+  },
+  {
+   "src": "Google",
+   "ab": "G",
+   "at": "2026-12-21T16:00+00:00",
+   "topic": "tools",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "sum": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
+  },
+  {
+   "src": "GitHub",
+   "ab": "GH",
+   "at": "2026-12-21T16:00+00:00",
+   "topic": "agents",
+   "title": "These are the Copilot skills GitHub employees use every day",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+   "sum": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own."
+  },
+  {
+   "src": "The Verge",
+   "ab": "VG",
+   "at": "2026-12-21T14:00-05:00",
+   "topic": "research",
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "sum": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI…"
+  },
   {
    "src": "OpenAI",
    "ab": "OAI",
@@ -12,6 +156,60 @@
    "title": "Introducing OpenAI Voyager",
    "url": "https://openai.com/index/voyager",
    "sum": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-21T12:00+00:00",
+   "topic": "agents",
+   "title": "How AI is changing AI research",
+   "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+   "sum": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-21T12:00+00:00",
+   "topic": "tools",
+   "title": "Updating Claude’s constitution",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "sum": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-21T12:00+00:00",
+   "topic": "research",
+   "title": "Piloting a speed limit on AI self-improvement",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "sum": "What we learned from holding a new frontier model back from capabilities research for 14 days."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-21T12:00+00:00",
+   "topic": "models",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "sum": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-21T12:00+00:00",
+   "topic": "research",
+   "title": "Sharing our current approach to aligning Claude",
+   "url": "https://www.anthropic.com/research/aligning-claude",
+   "sum": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-21T12:00+00:00",
+   "topic": "models",
+   "title": "Turn ideas into physical objects with Claude 3D Builds",
+   "url": "https://claude.com/resources/articles/claude-3d-builds",
+   "sum": "Go from idea to 3D model with Claude 3D Builds, now in beta."
   },
   {
    "src": "Analytics India Mag",
@@ -30,6 +228,52 @@
    "title": "GPT-Ada helps physicists make progress on decades-old problems",
    "url": "https://openai.com/index/gpt-ada-physics",
    "sum": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-21T00:00+00:00",
+   "topic": "research",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "sum": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-21T00:00+00:00",
+   "topic": "tools",
+   "title": "GPT-Live 1.2 now available on AI Gateway",
+   "url": "https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway",
+   "sum": "Run OpenAI's GPT-Live 1.2 voice sessions through Vercel AI Gateway with one API key: speech eagerness control, per-second billing, and usage on every session."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-21T00:00+00:00",
+   "topic": "tools",
+   "title": "SubQ Savant 1.5 now available on AI Gateway",
+   "url": "https://vercel.com/changelog/subq-savant-1-5-now-available-on-ai-gateway",
+   "sum": "Call SubQ Savant 1.5 through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and traces on every request."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-21T00:00+00:00",
+   "topic": "tools",
+   "title": "Deepgram now available on AI Gateway",
+   "url": "https://vercel.com/changelog/deepgram-now-available-on-ai-gateway",
+   "sum": "Call Deepgram speech-to-text and text-to-speech, including streaming, through Vercel AI Gateway with one API key, no provider account, and spend tracking."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-21T00:00+00:00",
+   "topic": "models",
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 now available on AI Gateway",
+   "url": "https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway",
+   "sum": "Call Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 through Vercel AI Gateway with one API key: adaptive thinking, effort from low to max, and model fallbacks.",
+   "also": "AWS"
   },
   {
    "src": "LangChain",
@@ -290,6 +534,15 @@
   {
    "src": "AWS",
    "ab": "AWS",
+   "at": "2026-12-18T19:10+00:00",
+   "topic": "models",
+   "title": "Introducing GLM 5.4 on Amazon Bedrock",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+   "sum": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
    "at": "2026-12-18T18:44+00:00",
    "topic": "infer",
    "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
@@ -459,24 +712,6 @@
    "sum": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
   },
   {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-12-18T05:00+00:00",
-   "topic": "infer",
-   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters Enterprise + Article Published December 18, 2026 Upvote 31 +25 Meshari Alaeena malaeen…"
-  },
-  {
-   "src": "TechCrunch",
-   "ab": "TC",
-   "at": "2026-12-18T01:32+00:00",
-   "topic": "models",
-   "title": "Thinking Machines launches its real-time AI model in limited preview",
-   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-   "sum": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
-  },
-  {
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-18T00:00+00:00",
@@ -484,15 +719,6 @@
    "title": "Market beyond your means",
    "url": "https://openai.com/index/market-beyond-your-means",
    "sum": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-18T00:00+00:00",
-   "topic": "prod",
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "sum": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
   },
   {
    "src": "OpenAI",
@@ -513,13 +739,22 @@
    "sum": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
   },
   {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-18T00:00+00:00",
+   "topic": "prod",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "sum": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+  },
+  {
    "src": "Hugging Face",
    "ab": "HF",
    "at": "2026-12-18T00:00+00:00",
    "topic": "agents",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 45…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 47…"
   },
   {
    "src": "Vercel",
@@ -564,7 +799,7 @@
    "topic": "infer",
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Adding segmentation and text-free pointing to vLLM for Molmo 3 Enterprise Article Published December 17, 2026 Upvote 13 +7 Christopher Clark chrisc36 Follow allenai K…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Adding segmentation and text-free pointing to vLLM for Molmo 3 Enterprise Article Published December 17, 2026 Upvote 14 +8 Christopher Clark chrisc36 Follow allenai K…"
   },
   {
    "src": "MCP TypeScript SDK",
@@ -601,7 +836,7 @@
    "topic": "infer",
    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch Enterprise Article Published December 17, 2026 Upvote 8 +2 Abraham Daniels abedaniels Follow ibm-…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch Enterprise Article Published December 17, 2026 Upvote 9 +3 Abraham Daniels abedaniels Follow ibm-…"
   },
   {
    "src": "Google",
@@ -648,6 +883,15 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
    "sum": "Serving a large model across GPU nodes exposes the network on every token.",
    "also": "AWS"
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-17T16:02+00:00",
+   "topic": "agents",
+   "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
+   "sum": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning."
   },
   {
    "src": "NVIDIA",
@@ -701,8 +945,7 @@
    "topic": "research",
    "title": "Expanding our safeguards on AI research",
    "url": "https://www.anthropic.com/news/safeguards",
-   "sum": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-   "also": "Anthropic"
+   "sum": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
   },
   {
    "src": "Anthropic",
@@ -810,7 +1053,16 @@
    "topic": "agents",
    "title": "SmolSwarm: learning to collaborate through self-distillation",
    "url": "https://huggingface.co/blog/smolswarm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 87 +81 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 89 +83 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-17T00:00+00:00",
+   "topic": "models",
+   "title": "Mistral 5 Flash and Nano now available on AI Gateway",
+   "url": "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
+   "sum": "Call Mistral 5 Flash and Nano through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and request traces."
   },
   {
    "src": "Google Research",
@@ -929,16 +1181,7 @@
    "topic": "infer",
    "title": "Hugging Face Memo Series",
    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Hugging Face Memo Series Team Article Published December 16, 2026 Upvote 38 +32 Ian Reynolds IJ-Reynolds Follow huggingface Irene Solaiman irenesolaiman Follow huggin…"
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-12-16T12:00+00:00",
-   "topic": "agents",
-   "title": "Advancing the Model Hardware Standard with Arm",
-   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-   "sum": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Hugging Face Memo Series Team Article Published December 16, 2026 Upvote 39 +33 Ian Reynolds IJ-Reynolds Follow huggingface Irene Solaiman irenesolaiman Follow huggin…"
   },
   {
    "src": "Anthropic",
@@ -1069,24 +1312,13 @@
    "sum": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale."
   },
   {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-15T19:38+00:00",
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-15T19:09+00:00",
    "topic": "models",
-   "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
-   "sum": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
-   "also": "AWS"
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-15T19:22+00:00",
-   "topic": "models",
-   "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
-   "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
-   "sum": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels.",
-   "also": "AWS"
+   "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
+   "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
+   "sum": "DeepSeek V4.1 Flash 1214 is now available in Vercel Token Pass. Pro teams get $150 in monthly Token Pass credit for featured models for $30 per month, with more models to come."
   },
   {
    "src": "Netflix",
@@ -1132,24 +1364,6 @@
    "title": "How Gemini 4 is helping scientists accelerate their research",
    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
    "sum": "Gemini 4 in Google Antigravity speeds up scientific research across quantum physics, protein design, and simulation. Read the full report."
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-15T16:34+00:00",
-   "topic": "agents",
-   "title": "Harness engineering in practice: moving Deep Insight from development to production",
-   "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
-   "sum": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet."
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-15T16:32+00:00",
-   "topic": "agents",
-   "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
-   "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
-   "sum": "Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts."
   },
   {
    "src": "NVIDIA",
@@ -1202,37 +1416,9 @@
    "ab": "A",
    "at": "2026-12-15T12:00+00:00",
    "topic": "tools",
-   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-   "sum": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-12-15T12:00+00:00",
-   "topic": "research",
-   "title": "Anthropic Economic Index report: Undercurrents",
-   "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
-   "sum": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
-   "also": "Anthropic"
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-12-15T12:00+00:00",
-   "topic": "tools",
    "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
    "url": "https://www.anthropic.com/news/security",
    "sum": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded."
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-12-15T12:00+00:00",
-   "topic": "tools",
-   "title": "Making Claude Science easier to use and share",
-   "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
-   "sum": "Researchers can now use Claude Science alongside their other projects and tools in Claude."
   },
   {
    "src": "Anthropic",
@@ -1250,8 +1436,7 @@
    "topic": "infer",
    "title": "Gemini Decision 2: A frontier decision model",
    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "sum": "Google releases Gemini Decision 2, delivering faster multimodal routing, lower latency, and 256K context support. See what's new.",
-   "also": "Google"
+   "sum": "Google releases Gemini Decision 2, delivering faster multimodal routing, lower latency, and 256K context support. See what's new."
   },
   {
    "src": "OpenAI",
@@ -1316,205 +1501,6 @@
    "title": "QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free",
    "url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
    "sum": "Call QuiverAI's Arrow 2.5 and Arrow 2.5 Telos free through December 18 on Vercel AI Gateway with one API key: no provider account, spend tracking, and traces.",
-   "also": "Vercel"
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-14T22:34+00:00",
-   "topic": "agents",
-   "title": "The Runtime Behind Production Deep Agents",
-   "url": "https://www.langchain.com/blog/runtime-behind-production-deep-agents",
-   "sum": "Deploying long horizon agents in production requires purpose-built infrastructure. This guide covers durable execution, memory, HITL, observability, and how deepagents deploy ships it all to production."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-14T22:34+00:00",
-   "topic": "agents",
-   "title": "How we build evals for Deep Agents",
-   "url": "https://www.langchain.com/blog/how-we-build-evals-for-deep-agents",
-   "sum": "Build targeted evals for Deep Agents that measure real behaviors. Discover data curation, metrics, and testing strategies to improve agent accuracy."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-14T22:34+00:00",
-   "topic": "agents",
-   "title": "Agent Evaluation Readiness Checklist",
-   "url": "https://www.langchain.com/blog/agent-evaluation-readiness-checklist",
-   "sum": "A practical checklist for agent evaluation: error analysis, dataset construction, grader design, offline & online evals, and production readiness."
-  },
-  {
-   "src": "LangGraph",
-   "ab": "LG",
-   "at": "2026-12-14T22:29+00:00",
-   "topic": "tools",
-   "title": "LangGraph langgraph-checkpoint==4.4.0 released",
-   "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0",
-   "sum": "Changes since checkpoint==4.3.2 release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 ( #10136 ) chore(deps-dev): bump ty from 0.0.94 to 1.2.0 in /libs/checkpoint in the ty group across 1 directory ( #10052 ) chore(deps): bump langsmith to 0.16.12 to drop orjson from the locks ( #10116 ) chore(deps-dev): bump the ma…"
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-14T21:51+00:00",
-   "topic": "agents",
-   "title": "Debugging Deep Agents with LangSmith",
-   "url": "https://www.langchain.com/blog/debugging-deep-agents-with-langsmith",
-   "sum": "Debug deep agents with LangSmith's tracing and analysis. Analyze complex traces, optimize prompts with Polly, and improve performance."
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-14T20:02+00:00",
-   "topic": "tools",
-   "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
-   "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
-   "sum": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-14T18:19+00:00",
-   "topic": "agents",
-   "title": "How we rebuilt LangSmith Chat into a persistent agent",
-   "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
-   "sum": "We rebuilt LangSmith Chat as a persistent agent. Here's how we handled ongoing work, identity, tool access, and evals, with patterns you can reuse."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-14T18:00+00:00",
-   "topic": "tools",
-   "title": "Meet Skydive",
-   "url": "https://openai.com/index/meet-skydive",
-   "sum": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-14T18:00+00:00",
-   "topic": "agents",
-   "title": "Is insurance the answer?",
-   "url": "https://openai.com/index/is-insurance-the-answer",
-   "sum": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-12-14T17:18+00:00",
-   "topic": "agents",
-   "title": "Vercel Agent can now clean up Vercel Flags",
-   "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
-   "sum": "Vercel Agent can now remove rolled-out flags from your code by opening a pull request. Flags Cleanup Automation is in public beta."
-  },
-  {
-   "src": "Cloudflare",
-   "ab": "CF",
-   "at": "2026-12-14T17:16+00:00",
-   "topic": "tools",
-   "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
-   "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
-   "sum": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact."
-  },
-  {
-   "src": "Microsoft Research",
-   "ab": "MSR",
-   "at": "2026-12-14T17:01+00:00",
-   "topic": "research",
-   "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
-   "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
-   "sum": "The ability to avoid giving actionable answers to harmful requests is important for AI safety."
-  },
-  {
-   "src": "NVIDIA",
-   "ab": "NV",
-   "at": "2026-12-14T17:00+00:00",
-   "topic": "models",
-   "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
-   "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
-   "sum": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and..."
-  },
-  {
-   "src": "NVIDIA",
-   "ab": "NV",
-   "at": "2026-12-14T17:00+00:00",
-   "topic": "agents",
-   "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
-   "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
-   "sum": "Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver parameters, and developing..."
-  },
-  {
-   "src": "Meta Engineering",
-   "ab": "M",
-   "at": "2026-12-14T17:00+00:00",
-   "topic": "tools",
-   "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
-   "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
-   "sum": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against."
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-12-14T16:49+00:00",
-   "topic": "tools",
-   "title": "Vercel Terraform provider supports OIDC token exchange",
-   "url": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
-   "sum": "The Vercel Terraform provider now supports OIDC token exchange, so CI/CD jobs can authenticate with short-lived Vercel access tokens instead of storing long-lived API tokens."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-14T12:00+00:00",
-   "topic": "research",
-   "title": "Preserving human understanding in the age of superintelligence",
-   "url": "https://openai.com/index/preserving-human-understanding",
-   "sum": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
-  },
-  {
-   "src": "Thinking Machines",
-   "ab": "TM",
-   "at": "2026-12-14T12:00+00:00",
-   "topic": "infer",
-   "title": "Zero Train-Inference Mismatch on Tinker",
-   "url": "https://thinkingmachines.ai/news/zero-train-inference-mismatch/",
-   "sum": "Train-inference numerical mismatch is now eliminated by default (KL0) across major models on Tinker, improving RL stability and catching subtle correctness bugs."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-14T00:00+00:00",
-   "topic": "prod",
-   "title": "How teams across MIXI build software with Codex",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
-   "sum": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-14T00:00+00:00",
-   "topic": "prod",
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "sum": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-14T00:00+00:00",
-   "topic": "prod",
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "sum": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-12-14T00:00+00:00",
-   "topic": "tools",
-   "title": "DeepSeek V4.1 Flash 1214 now available on AI Gateway",
-   "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway",
-   "sum": "Call DeepSeek V4.1 Flash 1214 through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and request traces.",
    "also": "Vercel"
   }
  ]
