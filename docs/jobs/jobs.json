@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21",
- "updated_at": "2026-12-21T21:18:57+00:00",
+ "updated": "2026-12-22",
+ "updated_at": "2026-12-22T06:57:37+00:00",
  "sources": 106,
- "failed_sources": 36,
+ "failed_sources": 37,
  "days": 7,
- "count": 49,
+ "count": 44,
  "jobs": [
   {
    "title": "Staff Data Scientist",
@@ -59,6 +59,33 @@
    }
   },
   {
+   "title": "Lead AI or ML Engineer",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Bengaluru",
+   "posted": "2026-12-21",
+   "url": "https://careers.unitedhealthgroup.com/job/bengaluru/lead-ai-or-ml-engineer/34088/104906142528",
+   "jd": {
+    "skills": [
+     "Azure",
+     "LLMs",
+     "Agents",
+     "AWS",
+     "Vector databases",
+     "Fine-tuning"
+    ],
+    "needs": [
+     "8+ years of software, full-stack, data, ML, or AI engineering experience, with deep hands-on backend, front-end, and AI/GenAI delivery, including production ownership at…",
+     "Agentic frameworks: deep experience with LangGraph, Semantic Kernel, LangChain, AutoGen, OpenAI Agents SDK, or comparable, plus MCP or similar tool-integration patterns…",
+     "Front-end architecture: Knowledge of setting React/TypeScript architecture and component standards, state management, performance, and accessibility (WCAG) for…"
+    ]
+   },
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
    "title": "Senior Data Scientist",
    "company": "Microsoft",
    "location": "Hyderabad",
@@ -89,7 +116,7 @@
    "company": "Mercedes-Benz R&D India",
    "location": "Bengaluru",
    "posted": "2026-12-21",
-   "url": "https://jobs.mercedes-benz.com/ai-engineer-252676-MER0004BXV",
+   "url": "https://jobs.mercedes-benz.com/ai-engineer-252679-MER0004BXV",
    "exp": [
     5,
     null
@@ -116,7 +143,7 @@
    "company": "Mercedes-Benz R&D India",
    "location": "Bengaluru",
    "posted": "2026-12-21",
-   "url": "https://jobs.mercedes-benz.com/ai-engineer-252679-MER0004BXV",
+   "url": "https://jobs.mercedes-benz.com/ai-engineer-252676-MER0004BXV",
    "exp": [
     5,
     null
@@ -198,6 +225,11 @@
    "location": "Noida",
    "posted": "2026-12-21",
    "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23931",
+   "exp": [
+    15,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Azure",
@@ -212,12 +244,7 @@
      "Hands-on work with RDBMS (Oracle, SQL Server, PostgreSQL) and NoSQL databases (MongoDB, Cosmos DB, DynamoDB, Cassandra), plus vector databases.",
      "Strong domain knowledge of at least one healthcare segment: provider, payer, or life sciences, and working knowledge of the others."
     ]
-   },
-   "exp": [
-    15,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Associate AI/ML Engineer - golang, python, agentic AI",
@@ -271,33 +298,6 @@
     null
    ],
    "exp_from": "jd"
-  },
-  {
-   "title": "Senior AI/ML Applied Scientist - architect, python, agentic AI",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Bengaluru",
-   "posted": "2026-12-18",
-   "url": "https://careers.unitedhealthgroup.com/job/bengaluru/senior-ai-ml-applied-scientist-architect-python-agentic-ai/34088/104751993616",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "NLP",
-     "Deep learning",
-     "LLMs",
-     "Statistics",
-     "Time series",
-     "Optimisation"
-    ],
-    "needs": [
-     "MTech or PhD in Computer Science with 5+ years of experience in AI ML Applied Science",
-     "5+ years of industry/academic experience in data science, machine learning or a related field",
-     "3+ years of experience with Machine Learning and Deep Learning modeling"
-    ]
-   }
   },
   {
    "title": "AI/ML Engineer – Mainframe Modernization",
@@ -917,60 +917,6 @@
    "jd": {}
   },
   {
-   "title": "AI DevOps Engineer",
-   "company": "Siemens Healthineers",
-   "location": "India",
-   "posted": "2026-12-14",
-   "url": "https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/PUN-MIC-T-4/AI-DevOps-Engineer_R-31066",
-   "jd": {
-    "skills": [
-     "MLOps",
-     "Kubernetes",
-     "Docker",
-     "Python",
-     "AWS",
-     "GCP"
-    ],
-    "needs": [
-     "Bachelor's or Master's degree in Computer Science, Engineering, Data Science/related field.",
-     "3+ years of software engineering experience.",
-     "2+ years of experience working on DevOps or Generative AI solutions."
-    ]
-   },
-   "exp": [
-    3,
-    null
-   ],
-   "exp_from": "jd"
-  },
-  {
-   "title": "AI/ML Technical Architect/Senior Technical Architect",
-   "company": "Salesforce",
-   "location": "Bengaluru",
-   "posted": "2026-12-14",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
-   "exp": [
-    12,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "RAG",
-     "Agents",
-     "Fine-tuning",
-     "Python",
-     "AWS"
-    ],
-    "needs": [
-     "12+ years of experience in software, security or platform engineering, with 4+ years in AI/ML or AI security.",
-     "Strong hands-on engineering skills in Python and at least one of Java, Go or TypeScript. You can build, debug and review production code.",
-     "Experience with Secure SDLC and DevSecOps tooling (SAST, DAST, SCA), vulnerability management and penetration testing."
-    ]
-   }
-  },
-  {
    "title": "Data Scientist (ML) - 3 to 5 years",
    "company": "PhonePe",
    "location": "Bengaluru",
@@ -995,70 +941,6 @@
      "Experience: A minimum of 3 to 5 years of professional experience in a Data Scientist or ML Engineer capacity, with a track record of deploying machine learning…"
     ]
    }
-  },
-  {
-   "title": "AI/ML Engineer",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Hyderabad",
-   "posted": "2026-12-14",
-   "url": "https://careers.unitedhealthgroup.com/job/hyderabad/ai-ml-engineer/34088/104617377712",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "Generative AI",
-     "RAG",
-     "Python",
-     "AWS",
-     "Agents"
-    ],
-    "needs": [
-     "5+ years of software development experience with hands-on expertise in GenAI and AI-driven application development"
-    ]
-   }
-  },
-  {
-   "title": "Principal Applied Scientist",
-   "company": "Microsoft",
-   "location": "Hyderabad",
-   "posted": "2026-12-14",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557107726",
-   "exp": [
-    6,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "LLMs",
-     "Generative AI",
-     "Agents",
-     "A/B testing",
-     "Search and ranking"
-    ],
-    "needs": [
-     "Bachelor's Degree in Statistics, Econometrics, Computer Science, Electrical or Computer Engineering, or related field AND 6+ years related experience (e.g., statistics…",
-     "OR Master's Degree in Statistics, Econometrics, Computer Science, Electrical or Computer Engineering, or related field AND 4+ years related experience (e.g., statistics…"
-    ]
-   }
-  },
-  {
-   "title": "Senior Applied Scientist, Alexa Ads",
-   "company": "Amazon",
-   "location": "Bengaluru",
-   "posted": "2026-12-14",
-   "url": "https://www.amazon.jobs/en/jobs/10627615/senior-applied-scientist-alexa-ads",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "title",
-   "jd": {}
   }
  ]
 }
