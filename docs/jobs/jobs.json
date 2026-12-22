@@ -1,11 +1,42 @@
 {
  "updated": "2026-12-22",
- "updated_at": "2026-12-22T06:57:37+00:00",
+ "updated_at": "2026-12-22T14:34:18+00:00",
  "sources": 106,
- "failed_sources": 37,
+ "failed_sources": 38,
  "days": 7,
- "count": 44,
+ "count": 45,
  "jobs": [
+  {
+   "title": "ML System Software Engineer",
+   "company": "Apple",
+   "location": "Bengaluru",
+   "posted": "2026-12-22",
+   "url": "https://jobs.apple.com/en-in/details/200702422/ml-system-software-engineer",
+   "jd": {},
+   "exp_from": "none"
+  },
+  {
+   "title": "Applied Scientist I, Prime Video Experiences Technology",
+   "company": "Amazon",
+   "location": "Bengaluru",
+   "posted": "2026-12-22",
+   "url": "https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology",
+   "jd": {},
+   "exp": [
+    0,
+    2
+   ],
+   "exp_from": "title"
+  },
+  {
+   "title": "Applied Scientist II, Prime Video X-Ray",
+   "company": "Amazon",
+   "location": "Bengaluru",
+   "posted": "2026-12-22",
+   "url": "https://www.amazon.jobs/en/jobs/10635076/applied-scientist-ii-prime-video-x-ray",
+   "jd": {},
+   "exp_from": "none"
+  },
   {
    "title": "Staff Data Scientist",
    "company": "Swiggy",
@@ -377,27 +408,6 @@
      "Bachelor's degree in Computer Science, Artificial Intelligence, Machine Learning, Data Science, Information Technology, Software Engineering, or a related engineering…",
      "1–3 years of professional experience in AI/ML, Generative AI, software engineering, data science or a related technical field.",
      "Fresh postgraduate candidates with a strong Master's specialization in AI/ML and relevant internships or substantial hands-on project experience may also be considered."
-    ]
-   }
-  },
-  {
-   "title": "Data Scientist Associate",
-   "company": "JPMorgan Chase",
-   "location": "Bengaluru",
-   "posted": "2026-12-18",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818232",
-   "exp_from": "none",
-   "jd": {
-    "skills": [
-     "A/B testing",
-     "Statistics",
-     "Python",
-     "SQL"
-    ],
-    "needs": [
-     "Demonstrated experience in customer analytics (behavioural analysis, funnels/journeys, cohorting, campaign measurement) and commercial thinking (profitability / unit…",
-     "Familiarity with quasi-experimental/causal approaches when randomisation isn’t feasible (e.g., diff-in-diff, matching/propensity approaches), and knowing when not to use…",
-     "Experience building interpretable predictive models (e.g., logistic/linear regression, tree-based methods) with disciplined evaluation (leakage checks, calibration…"
     ]
    }
   },
@@ -915,32 +925,6 @@
    "url": "https://www.amazon.jobs/en/jobs/10630090/data-scientist-ii-ecommerce-services-data-engineering-and-analytics",
    "exp_from": "none",
    "jd": {}
-  },
-  {
-   "title": "Data Scientist (ML) - 3 to 5 years",
-   "company": "PhonePe",
-   "location": "Bengaluru",
-   "posted": "2026-12-14",
-   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008594",
-   "exp": [
-    3,
-    5
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "MLOps",
-     "Statistics",
-     "Docker",
-     "Computer vision",
-     "Deep learning",
-     "Python"
-    ],
-    "needs": [
-     "Required Qualifications Education: Bachelor's or Master's degree in Computer Science, Data Science, Statistics, Applied Mathematics, or a closely related quantitative…",
-     "Experience: A minimum of 3 to 5 years of professional experience in a Data Scientist or ML Engineer capacity, with a track record of deploying machine learning…"
-    ]
-   }
   }
  ]
 }
