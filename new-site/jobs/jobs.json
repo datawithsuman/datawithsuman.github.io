@@ -1,10 +1,10 @@
 {
  "updated": "2026-12-23",
- "updated_at": "2026-12-23T14:20:22+00:00",
+ "updated_at": "2026-12-23T19:14:57+00:00",
  "sources": 106,
  "failed_sources": 37,
  "days": 7,
- "count": 47,
+ "count": 45,
  "jobs": [
   {
    "title": "Senior AI/ML Applied Scientist - deep learning, neural networks, LLM, model development",
@@ -12,6 +12,11 @@
    "location": "Bengaluru",
    "posted": "2026-12-23",
    "url": "https://careers.unitedhealthgroup.com/job/bengaluru/senior-ai-ml-applied-scientist-deep-learning-neural-networks-llm-model-development/34088/104751993616",
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "NLP",
@@ -26,12 +31,7 @@
      "5+ years of industry/academic experience in data science, machine learning or a related field",
      "3+ years of experience with Machine Learning and Deep Learning modeling"
     ]
-   },
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Assistant Manager - Forward Deployed Engineer / AI Engineer",
@@ -39,6 +39,11 @@
    "location": "Bengaluru",
    "posted": "2026-12-23",
    "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30050264",
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Python",
@@ -53,12 +58,7 @@
      "Deep expertise in applied AI/ML, including generative AI, LLMs, and agent-based frameworks.",
      "Proficiency in Python, JavaScript, or similar languages, and experience with APIs, microservices, and enterprise integration."
     ]
-   },
-   "exp": [
-    3,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Lead Software Engineer - Full Stack/AI Engineer",
@@ -66,6 +66,11 @@
    "location": "Mumbai",
    "posted": "2026-12-23",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819225",
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Agents",
@@ -80,12 +85,7 @@
      "Strong hands-on software engineering experience building production-grade full-stack applications.",
      "Strong backend development and REST/API integration experience, with proficiency in Python and/or Java."
     ]
-   },
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Data and AI Engineer",
@@ -93,6 +93,7 @@
    "location": "Bengaluru, Hyderabad",
    "posted": "2026-12-23",
    "url": "https://www.google.com/about/careers/applications/jobs/results/88935756050899654",
+   "exp_from": "none",
    "jd": {
     "skills": [
      "GCP",
@@ -106,34 +107,6 @@
      "Bachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience",
      "Experience in cloud-native architectures, enterprise solutions architecting, consulting, or technical pre-sales solution-selling roles, including experience in software…",
      "Experience with Generative AI (e.g. (LLMs), diffusion models), development workflows and use cases."
-    ]
-   },
-   "exp_from": "none"
-  },
-  {
-   "title": "AI/ML Engineer - golang, AI/ML",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Bengaluru",
-   "posted": "2026-12-22",
-   "url": "https://careers.unitedhealthgroup.com/job/bengaluru/ai-ml-engineer-golang-ai-ml/34088/104922413232",
-   "exp": [
-    6,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Azure",
-     "Agents",
-     "Python",
-     "Spark",
-     "RAG",
-     "Kafka"
-    ],
-    "needs": [
-     "Bachelor's degree(Full time) in Computer Science or similar field",
-     "6+ years of software engineering experience, including hands-on experience building AI/GenAI or LLM-based applications (e.g., RAG systems, agentic workflows/Digital…",
-     "Hands-on experience with Go Lang for backend/domain-service development"
     ]
    }
   },
@@ -958,33 +931,6 @@
    "url": "https://www.amazon.jobs/en/jobs/10630587/machine-learning-engineer-ii-enki",
    "exp_from": "none",
    "jd": {}
-  },
-  {
-   "title": "Senior Staff Software Engineer, ML/Quality Search",
-   "company": "Google",
-   "location": "Bengaluru",
-   "posted": "2026-12-15",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/121940230373548742",
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "NLP",
-     "Generative AI",
-     "MLOps",
-     "Recommender systems",
-     "Search and ranking"
-    ],
-    "needs": [
-     "8 years of experience in software development.",
-     "5 years of experience with one or more of the following: Speech/audio (e.g., technology duplicating and responding to the human voice), reinforcement learning (e.g.…",
-     "5 years of experience with design and architecture; and testing/launching software products."
-    ]
-   }
   }
  ]
 }
