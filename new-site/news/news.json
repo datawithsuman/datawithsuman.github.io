@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T05:59+00:00",
+ "updated": "2026-12-23T13:47+00:00",
  "days": 7,
- "count": 155,
+ "count": 151,
  "sources": 22,
  "items": [
   {
@@ -284,7 +284,7 @@
    "topic": "infer",
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 30 +24 xx tugot17 Follow LiquidAI Leonie Monigatti…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 34 +28 xx tugot17 Follow LiquidAI Leonie Monigatti…"
   },
   {
    "src": "LangChain",
@@ -312,7 +312,7 @@
    "topic": "agents",
    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 20 +14 Oluwaseun Doherty…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 23 +17 Oluwaseun Doherty…"
   },
   {
    "src": "Meta Engineering",
@@ -698,15 +698,6 @@
    "sum": "From autonomous debugging to one-line deploys, here's every product LangChain launched at Interrupt 2026 to help teams build, test, and ship agents in production."
   },
   {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-19T05:26+00:00",
-   "topic": "tools",
-   "title": "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
-   "url": "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code",
-   "sum": "Rattle uses a dependent type system and a proof assistant called AnTT to mathematically verify programs. Anthropic warns against deploying it in production."
-  },
-  {
    "src": "Google Research",
    "ab": "GR",
    "at": "2026-12-18T22:05+00:00",
@@ -815,33 +806,6 @@
    "sum": "Learn how to configure options in the advanced setup and add custom CodeQL queries."
   },
   {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-18T12:45+00:00",
-   "topic": "agents",
-   "title": "E2E Networks Enters AI Agent Compute Market with BlazeBox Launch",
-   "url": "https://analyticsindiamag.com/ai-news/e2e-networks-enters-ai-agent-compute-market-with-blazebox-launch",
-   "sum": "The platform supports Python 3.12 and Node 22 templates, with computing configurations ranging from one virtual CPU and 1 GB of memory to four virtual CPUs and"
-  },
-  {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-18T12:37+00:00",
-   "topic": "agents",
-   "title": "The Open-Source AI Tools That Changed How Developers Built in 2026",
-   "url": "https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026",
-   "sum": "From autonomous agents and coding assistants to inference engines, persistent memory and decision models, a new generation of developer-built tools is reshaping"
-  },
-  {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-18T12:33+00:00",
-   "topic": "models",
-   "title": "BharatGen Launches 1.42B-Parameter Embedding Model for Search Across 23 Languages",
-   "url": "https://analyticsindiamag.com/ai-news/bharatgen-launches-142b-parameter-embedding-model-for-search-across-23-languages",
-   "sum": "The open-weight model can match queries in one language with documents written in another and is available for commercial use under an Apache 2.0 licence."
-  },
-  {
    "src": "Anthropic",
    "ab": "A",
    "at": "2026-12-18T12:00+00:00",
@@ -947,7 +911,7 @@
    "topic": "agents",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 51…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 56…"
   },
   {
    "src": "Vercel",
@@ -1218,7 +1182,7 @@
    "topic": "agents",
    "title": "SmolSwarm: learning to collaborate through self-distillation",
    "url": "https://huggingface.co/blog/smolswarm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 95 +89 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 99 +93 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
   },
   {
    "src": "Vercel",
