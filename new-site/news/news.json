@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T23:05+00:00",
+ "updated": "2026-12-23T05:59+00:00",
  "days": 7,
- "count": 178,
- "sources": 24,
+ "count": 155,
+ "sources": 22,
  "items": [
   {
    "src": "AWS",
@@ -47,7 +47,8 @@
    "topic": "agents",
    "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
    "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
-   "sum": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent."
+   "sum": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent.",
+   "also": "AWS"
   },
   {
    "src": "Cloudflare",
@@ -283,7 +284,17 @@
    "topic": "infer",
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 28 +22 xx tugot17 Follow LiquidAI Leonie Monigatti…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 30 +24 xx tugot17 Follow LiquidAI Leonie Monigatti…"
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-21T17:50+00:00",
+   "topic": "agents",
+   "title": "Patterns for building persistent agents",
+   "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+   "sum": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.",
+   "also": "LangChain"
   },
   {
    "src": "GitHub",
@@ -301,7 +312,7 @@
    "topic": "agents",
    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 17 +11 Oluwaseun Doherty…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 20 +14 Oluwaseun Doherty…"
   },
   {
    "src": "Meta Engineering",
@@ -512,16 +523,6 @@
    "title": "",
    "url": "https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
    "sum": "Expedia Group helps millions of travelers plan, book and manage trips across our brands, and AI agents are becoming part of how that work gets done. Travelers meet them as trip planners that help discover and compare options, answer questions about a booking, or step in when plans change."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-20T21:47+00:00",
-   "topic": "agents",
-   "title": "Building Persistent Agents",
-   "url": "https://www.langchain.com/blog/building-persistent-agents",
-   "sum": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.",
-   "also": "LangChain"
   },
   {
    "src": "LangChain",
@@ -886,15 +887,6 @@
    "sum": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
   },
   {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-18T10:15+00:00",
-   "topic": "tools",
-   "title": "TCS to Build Maharashtra's Rental Portal With DigiBOLT AI Platform",
-   "url": "https://analyticsindiamag.com/ai-news/tcs-to-build-maharashtras-rental-portal-with-future-ai-features",
-   "sum": "TCS' platform will cover property discovery, documentation, and rental payments, while giving MHADA data on housing demand and occupancy."
-  },
-  {
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-18T08:00+00:00",
@@ -955,7 +947,7 @@
    "topic": "agents",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 49…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 51…"
   },
   {
    "src": "Vercel",
@@ -974,6 +966,15 @@
    "title": "Seedance 2.6 now available on AI Gateway",
    "url": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
    "sum": "Generate video with ByteDance's Seedance 2.6 through Vercel AI Gateway with one API key: no provider account, spend tracking, and request traces."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-18T00:00+00:00",
+   "topic": "tools",
+   "title": "raven-1 now available on AI Gateway for free",
+   "url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
+   "sum": "Try LangChain's raven-1 free through December 31 on Vercel AI Gateway with one API key: no provider account, spend tracking, and request traces."
   },
   {
    "src": "GitHub",
@@ -1031,6 +1032,15 @@
    "sum": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer."
   },
   {
+   "src": "NVIDIA",
+   "ab": "NV",
+   "at": "2026-12-17T18:00+00:00",
+   "topic": "agents",
+   "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+   "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+   "sum": "Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a..."
+  },
+  {
    "src": "Hugging Face",
    "ab": "HF",
    "at": "2026-12-17T17:52+00:00",
@@ -1074,15 +1084,6 @@
    "title": "Audited ZDR is now live on AI Gateway",
    "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
    "sum": "Audited ZDR on Vercel AI Gateway lets teams route and fail over model requests to providers with published, independent zero data retention audits."
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-17T16:07+00:00",
-   "topic": "agents",
-   "title": "Where to split large models across GPU nodes, Part 1: Training",
-   "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
-   "sum": "When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network."
   },
   {
    "src": "NVIDIA",
@@ -1208,7 +1209,7 @@
    "topic": "infer",
    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness Published December 17, 2026 Update on GitHub Upvote 19 +13 Avijit Ghosh evijit Follow hfpolicy Ire…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness Published December 17, 2026 Update on GitHub Upvote 20 +14 Avijit Ghosh evijit Follow hfpolicy Ire…"
   },
   {
    "src": "Hugging Face",
@@ -1217,7 +1218,7 @@
    "topic": "agents",
    "title": "SmolSwarm: learning to collaborate through self-distillation",
    "url": "https://huggingface.co/blog/smolswarm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 93 +87 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 95 +89 Loubna Ben Allal loubnabnl Follow Lewis Tunsta…"
   },
   {
    "src": "Vercel",
@@ -1245,16 +1246,6 @@
    "title": "Agent Plugins 1.1 brings portable hooks to agents",
    "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
    "sum": "Agent Plugins 1.1 adds portable hooks. Write a hook once, package it with your skills and MCP servers, and run it in each client that supports hooks."
-  },
-  {
-   "src": "Google",
-   "ab": "G",
-   "at": "2026-12-16T20:00+00:00",
-   "topic": "research",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "sum": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
-   "also": "Google DeepMind"
   },
   {
    "src": "Google",
@@ -1397,6 +1388,16 @@
    "ab": "V",
    "at": "2026-12-16T00:00+00:00",
    "topic": "tools",
+   "title": "Gemini Live 1 and Gemini Live Duplex 1 now available on AI Gateway",
+   "url": "https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway",
+   "sum": "Run Google's Gemini Live 1 and Gemini Live Duplex 1 voice sessions through Vercel AI Gateway with one API key, no provider account, and spend tracking.",
+   "also": "Google"
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-16T00:00+00:00",
+   "topic": "tools",
    "title": "TypeSafe AI's Jev 1.16 50% off on AI Gateway",
    "url": "https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway",
    "sum": "Call TypeSafe AI's Jev 1.16 through Vercel AI Gateway with one API key: no provider account, spend tracking, and traces on every request."
@@ -1410,216 +1411,6 @@
    "url": "https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel",
    "sum": "Sign in with Claude adds your Claude account as an authentication option for Vercel. Sign in or sign up on the Vercel and v0 sign-in pages with no new password to create.",
    "also": "Anthropic"
-  },
-  {
-   "src": "Simon Willison",
-   "ab": "SW",
-   "at": "2026-12-15T23:54+00:00",
-   "topic": "agents",
-   "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-   "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-   "sum": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January ."
-  },
-  {
-   "src": "Google Research",
-   "ab": "GR",
-   "at": "2026-12-15T20:59+00:00",
-   "topic": "research",
-   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
-   "sum": "In 2026, Google Research teams delivered pioneering breakthroughs at an accelerated pace and turned them into real-world impact across products, science, and society."
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-12-15T19:09+00:00",
-   "topic": "models",
-   "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
-   "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
-   "sum": "DeepSeek V4.1 Flash 1214 is now available in Vercel Token Pass. Pro teams get $150 in monthly Token Pass credit for featured models for $30 per month, with more models to come."
-  },
-  {
-   "src": "Netflix",
-   "ab": "N",
-   "at": "2026-12-15T18:05+00:00",
-   "topic": "agents",
-   "title": "How Netflix Sees Inside GenAI Requests",
-   "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
-   "sum": "By Dharamendra Kumar , Luis Pollo and David Leen . Introduction At Netflix, understanding a GenAI interaction requires more than its latency or status code. Engineers need to inspect what an application sent to a model or tool and what came back."
-  },
-  {
-   "src": "Netflix",
-   "ab": "N",
-   "at": "2026-12-15T18:05+00:00",
-   "topic": "agents",
-   "title": "Isolating, observing and controlling AI agents",
-   "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
-   "sum": "How Netflix sandboxed agents without slowing developers down Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens At Netflix we embrace AI agents for tasks ranging from internal productivity to member-facing workflows. Our infrastructure trusts developers."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-15T18:00+00:00",
-   "topic": "models",
-   "title": "Dynamic Weird Machine Programming",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "sum": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-15T18:00+00:00",
-   "topic": "tools",
-   "title": "The judgement bubble",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "sum": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
-  },
-  {
-   "src": "Google DeepMind",
-   "ab": "GDM",
-   "at": "2026-12-15T17:53+00:00",
-   "topic": "research",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "sum": "Gemini 4 in Google Antigravity speeds up scientific research across quantum physics, protein design, and simulation. Read the full report."
-  },
-  {
-   "src": "NVIDIA",
-   "ab": "NV",
-   "at": "2026-12-15T16:00+00:00",
-   "topic": "agents",
-   "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-   "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-   "sum": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
-   "also": "NVIDIA"
-  },
-  {
-   "src": "GitHub",
-   "ab": "GH",
-   "at": "2026-12-15T16:00+00:00",
-   "topic": "agents",
-   "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-   "sum": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-12-15T15:47+00:00",
-   "topic": "agents",
-   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation Team Article Published December 15, 2026 Upvote 18 +12 Antonio Tiene AntonioTN Foll…"
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-12-15T15:13+00:00",
-   "topic": "infer",
-   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Building Robust and Domain-Adapted Tabular Foundation Models Enterprise Article Published December 15, 2026 Upvote 25 +19 Matthew Peroni mhperoni Follow ibm-research…"
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-12-15T13:00+00:00",
-   "topic": "agents",
-   "title": "Making the web agent-native with WebMCP",
-   "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
-   "sum": "WebMCP lets pages expose actions to browser agents as structured tools. See how it differs from MCP, which browsers support it, and how to add it to Next.js."
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-12-15T12:00+00:00",
-   "topic": "tools",
-   "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-   "url": "https://www.anthropic.com/news/security",
-   "sum": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded."
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-12-15T12:00+00:00",
-   "topic": "research",
-   "title": "Bringing Salesforce into Claude",
-   "url": "https://claude.com/resources/articles/salesforce-in-claude",
-   "sum": "Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin."
-  },
-  {
-   "src": "Google DeepMind",
-   "ab": "GDM",
-   "at": "2026-12-15T09:55+00:00",
-   "topic": "infer",
-   "title": "Gemini Decision 2: A frontier decision model",
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "sum": "Google releases Gemini Decision 2, delivering faster multimodal routing, lower latency, and 256K context support. See what's new."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-15T08:00+00:00",
-   "topic": "prod",
-   "title": "How Meesho lets AI clear low-risk pull requests",
-   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "sum": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-15T06:00+00:00",
-   "topic": "agents",
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "url": "https://openai.com/index/enterprise-ai-in-2027",
-   "sum": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-15T01:56+00:00",
-   "topic": "agents",
-   "title": "Introducing Polly: Your AI Agent Engineer",
-   "url": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer",
-   "sum": "Meet Polly, your AI agent engineer in LangSmith. Debug traces, analyze conversations, and optimize prompts to ship better agents faster."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-15T01:56+00:00",
-   "topic": "agents",
-   "title": "Polly is generally available everywhere you work in LangSmith",
-   "url": "https://www.langchain.com/blog/polly-langsmith-ga",
-   "sum": "Polly LangSmith integration now available everywhere. Debug complex agent traces, write evaluators, compare experiments, and get insights instantly."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-12-15T00:00+00:00",
-   "topic": "agents",
-   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-   "url": "https://huggingface.co/blog/phonon-small",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB Published December 15, 2026 Update on GitHub Upvote 24 +18 Olesia Krizhevich olesia…"
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-12-15T00:00+00:00",
-   "topic": "tools",
-   "title": "Gemini Decision 2 now available on AI Gateway",
-   "url": "https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway",
-   "sum": "Call Google's Gemini Decision 2 through Vercel AI Gateway with one API key: no provider account, decision fallbacks, budgets, and request logs.",
-   "also": "Vercel"
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-12-15T00:00+00:00",
-   "topic": "tools",
-   "title": "QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free",
-   "url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
-   "sum": "Call QuiverAI's Arrow 2.5 and Arrow 2.5 Telos free through December 18 on Vercel AI Gateway with one API key: no provider account, spend tracking, and traces.",
-   "also": "Vercel"
   }
  ]
 }
