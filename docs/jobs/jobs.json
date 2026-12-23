@@ -1,17 +1,126 @@
 {
  "updated": "2026-12-23",
- "updated_at": "2026-12-23T06:27:00+00:00",
+ "updated_at": "2026-12-23T14:20:22+00:00",
  "sources": 106,
- "failed_sources": 34,
+ "failed_sources": 37,
  "days": 7,
- "count": 45,
+ "count": 47,
  "jobs": [
+  {
+   "title": "Senior AI/ML Applied Scientist - deep learning, neural networks, LLM, model development",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Bengaluru",
+   "posted": "2026-12-23",
+   "url": "https://careers.unitedhealthgroup.com/job/bengaluru/senior-ai-ml-applied-scientist-deep-learning-neural-networks-llm-model-development/34088/104751993616",
+   "jd": {
+    "skills": [
+     "NLP",
+     "Deep learning",
+     "LLMs",
+     "Statistics",
+     "Time series",
+     "Optimisation"
+    ],
+    "needs": [
+     "MTech or PhD in Computer Science with 5+ years of experience in AI ML Applied Science",
+     "5+ years of industry/academic experience in data science, machine learning or a related field",
+     "3+ years of experience with Machine Learning and Deep Learning modeling"
+    ]
+   },
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Assistant Manager - Forward Deployed Engineer / AI Engineer",
+   "company": "KPMG",
+   "location": "Bengaluru",
+   "posted": "2026-12-23",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30050264",
+   "jd": {
+    "skills": [
+     "Python",
+     "LLMs",
+     "LangChain",
+     "Generative AI",
+     "PyTorch",
+     "TensorFlow"
+    ],
+    "needs": [
+     "3+ years of experience delivering impactful AI/ML solutions in production environments, including experience as a founding or forward-deployed engineer in 0-to-1 product…",
+     "Deep expertise in applied AI/ML, including generative AI, LLMs, and agent-based frameworks.",
+     "Proficiency in Python, JavaScript, or similar languages, and experience with APIs, microservices, and enterprise integration."
+    ]
+   },
+   "exp": [
+    3,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Lead Software Engineer - Full Stack/AI Engineer",
+   "company": "JPMorgan Chase",
+   "location": "Mumbai",
+   "posted": "2026-12-23",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819225",
+   "jd": {
+    "skills": [
+     "Agents",
+     "Generative AI",
+     "Python",
+     "SQL",
+     "AWS",
+     "Databricks"
+    ],
+    "needs": [
+     "Formal training or certification on software engineering concepts and 5+ years applied experience",
+     "Strong hands-on software engineering experience building production-grade full-stack applications.",
+     "Strong backend development and REST/API integration experience, with proficiency in Python and/or Java."
+    ]
+   },
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Data and AI Engineer",
+   "company": "Google",
+   "location": "Bengaluru, Hyderabad",
+   "posted": "2026-12-23",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/88935756050899654",
+   "jd": {
+    "skills": [
+     "GCP",
+     "LLMs",
+     "SQL",
+     "TensorFlow",
+     "Generative AI",
+     "NLP"
+    ],
+    "needs": [
+     "Bachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience",
+     "Experience in cloud-native architectures, enterprise solutions architecting, consulting, or technical pre-sales solution-selling roles, including experience in software…",
+     "Experience with Generative AI (e.g. (LLMs), diffusion models), development workflows and use cases."
+    ]
+   },
+   "exp_from": "none"
+  },
   {
    "title": "AI/ML Engineer - golang, AI/ML",
    "company": "Optum (UnitedHealth Group)",
    "location": "Bengaluru",
    "posted": "2026-12-22",
    "url": "https://careers.unitedhealthgroup.com/job/bengaluru/ai-ml-engineer-golang-ai-ml/34088/104922413232",
+   "exp": [
+    6,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Azure",
@@ -26,12 +135,7 @@
      "6+ years of software engineering experience, including hands-on experience building AI/GenAI or LLM-based applications (e.g., RAG systems, agentic workflows/Digital…",
      "Hands-on experience with Go Lang for backend/domain-service development"
     ]
-   },
-   "exp": [
-    6,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Lead AI or ML Engineer",
@@ -39,6 +143,11 @@
    "location": "Gurugram",
    "posted": "2026-12-22",
    "url": "https://careers.unitedhealthgroup.com/job/gurgaon/lead-ai-or-ml-engineer/34088/104947022496",
+   "exp": [
+    12,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Statistics",
@@ -53,12 +162,7 @@
      "5+ years of hands-on experience building AI/ML solutions, including LLMs, Generative AI, and traditional ML models",
      "5+ years of experience with Web and API development"
     ]
-   },
-   "exp": [
-    12,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Applied Scientist II - Machine Learning",
@@ -172,6 +276,11 @@
    "location": "Bengaluru",
    "posted": "2026-12-21",
    "url": "https://careers.unitedhealthgroup.com/job/bengaluru/lead-ai-ml-engineer/34088/104906142528",
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Azure",
@@ -186,12 +295,7 @@
      "Agentic frameworks: deep experience with LangGraph, Semantic Kernel, LangChain, AutoGen, OpenAI Agents SDK, or comparable, plus MCP or similar tool-integration patterns…",
      "Front-end architecture: Knowledge of setting React/TypeScript architecture and component standards, state management, performance, and accessibility (WCAG) for…"
     ]
-   },
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Data Analytics Manager (AI Engineer)",
@@ -376,33 +480,6 @@
      "Deep hands-on experience implementing and executing agentic AI projects in production (agent frameworks such as LangGraph, AutoGen, CrewAI, Semantic Kernel; MCP and…",
      "Hands-on work with RDBMS (Oracle, SQL Server, PostgreSQL) and NoSQL databases (MongoDB, Cosmos DB, DynamoDB, Cassandra), plus vector databases.",
      "Strong domain knowledge of at least one healthcare segment: provider, payer, or life sciences, and working knowledge of the others."
-    ]
-   }
-  },
-  {
-   "title": "Associate AI/ML Engineer - golang, python, agentic AI",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Hyderabad",
-   "posted": "2026-12-20",
-   "url": "https://careers.unitedhealthgroup.com/job/hyderabad/associate-ai-ml-engineer-golang-python-agentic-ai/34088/104864815216",
-   "exp": [
-    3,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Azure",
-     "Agents",
-     "Python",
-     "Spark",
-     "RAG",
-     "Kafka"
-    ],
-    "needs": [
-     "Bachelor's degree(Full time) in Computer Science or similar field.",
-     "3+ years of software engineering experience, including hands-on experience building AI/GenAI or LLM-based applications (e.g., RAG systems, agentic workflows/Digital…",
-     "Hands-on experience with Go Lang for backend/domain-service development"
     ]
    }
   },
@@ -607,15 +684,6 @@
    "location": "Bengaluru",
    "posted": "2026-12-18",
    "url": "https://www.amazon.jobs/en/jobs/10632950/applied-scientist-ii-international-machine-learning",
-   "exp_from": "none",
-   "jd": {}
-  },
-  {
-   "title": "Data Scientist II, Risk and Compliance Solutions (RCS)",
-   "company": "Amazon",
-   "location": "Bengaluru",
-   "posted": "2026-12-18",
-   "url": "https://www.amazon.jobs/en/jobs/10632946/data-scientist-ii-risk-and-compliance-solutions-rcs",
    "exp_from": "none",
    "jd": {}
   },
