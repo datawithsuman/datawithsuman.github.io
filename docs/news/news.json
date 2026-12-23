@@ -1,9 +1,99 @@
 {
- "updated": "2026-12-23T13:47+00:00",
+ "updated": "2026-12-23T22:55+00:00",
  "days": 7,
- "count": 151,
- "sources": 22,
+ "count": 158,
+ "sources": 21,
  "items": [
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-23T21:52+00:00",
+   "topic": "agents",
+   "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+   "sum": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session."
+  },
+  {
+   "src": "Cloudflare",
+   "ab": "CF",
+   "at": "2026-12-23T20:11+00:00",
+   "topic": "infer",
+   "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+   "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+   "sum": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-23T18:32+00:00",
+   "topic": "agents",
+   "title": "Everything You Need to Take an Agent to Production",
+   "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+   "sum": "A pre-build checklist for serving agents in production, with seven design questions and the infrastructure each one calls for."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-23T18:18+00:00",
+   "topic": "agents",
+   "title": "What classic machine learning finds in your eval scores",
+   "url": "https://www.langchain.com/blog/machine-learning-eval-scores",
+   "sum": "Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-23T18:07+00:00",
+   "topic": "agents",
+   "title": "How current models misbehave",
+   "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+   "sum": "We ran 13 models through four realistic agent scenarios and recorded when they used a teammate's credentials or money, and when their reports left it out."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-23T15:39+00:00",
+   "topic": "agents",
+   "title": "MCP Observability now shows response sizes",
+   "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+   "sum": "MCP Observability now shows response sizes for each tool and method, so you can find the responses that use the most of an agent's context window."
+  },
+  {
+   "src": "Google Research",
+   "ab": "GR",
+   "at": "2026-12-23T15:21+00:00",
+   "topic": "agents",
+   "title": "Transforming raw NMR spectra into precise molecular structures",
+   "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+   "sum": "We introduce a scientist-guided AI system that combines rule-based chemistry, 3D machine learning, and Antigravity’s /teamwork multi-agent harness to decode raw NMR spectra into precise molecular structures."
+  },
+  {
+   "src": "Latent Space",
+   "ab": "LS",
+   "at": "2026-12-23T15:00+00:00",
+   "topic": "agents",
+   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "url": "https://latent.space/p/openai-agentic-modes/",
+   "sum": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding."
+  },
+  {
+   "src": "Anthropic",
+   "ab": "A",
+   "at": "2026-12-23T12:00+00:00",
+   "topic": "research",
+   "title": "Tools for building a golden library for all of mathematics",
+   "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+   "sum": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians."
+  },
+  {
+   "src": "OpenAI",
+   "ab": "OAI",
+   "at": "2026-12-23T00:00+00:00",
+   "topic": "tools",
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "sum": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+  },
   {
    "src": "AWS",
    "ab": "AWS",
@@ -75,7 +165,8 @@
    "topic": "agents",
    "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
    "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
-   "sum": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data."
+   "sum": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data.",
+   "also": "AWS"
   },
   {
    "src": "Google",
@@ -205,6 +296,15 @@
    "sum": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
   },
   {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-22T00:00+00:00",
+   "topic": "tools",
+   "title": "Seedance 2.6 Flash now available on AI Gateway",
+   "url": "https://vercel.com/changelog/seedance-2-6-flash-now-available-on-ai-gateway",
+   "sum": "Generate video with ByteDance's Seedance 2.6 Flash through Vercel AI Gateway with one API key: no provider account, spend tracking, and request traces."
+  },
+  {
    "src": "AWS",
    "ab": "AWS",
    "at": "2026-12-21T21:20+00:00",
@@ -239,7 +339,8 @@
    "topic": "agents",
    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "sum": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills Russell Brandom 11:30 AM PST · December 21, 2026 On Monday, Anthropic updated its Sonnet and Opus models to version 5.6. The update comes roughly three months after the release of the 5.5 versions of Sonnet and Opus in September."
+   "sum": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills Russell Brandom 11:30 AM PST · December 21, 2026 On Monday, Anthropic updated its Sonnet and Opus models to version 5.6. The update comes roughly three months after the release of the 5.5 versions of Sonnet and Opus in September.",
+   "also": "Analytics India Mag"
   },
   {
    "src": "AWS",
@@ -284,7 +385,7 @@
    "topic": "infer",
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 34 +28 xx tugot17 Follow LiquidAI Leonie Monigatti…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 38 +32 xx tugot17 Follow LiquidAI Leonie Monigatti…"
   },
   {
    "src": "LangChain",
@@ -312,7 +413,7 @@
    "topic": "agents",
    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 23 +17 Oluwaseun Doherty…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 27 +21 Oluwaseun Doherty…"
   },
   {
    "src": "Meta Engineering",
@@ -351,16 +452,6 @@
    "sum": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own."
   },
   {
-   "src": "The Verge",
-   "ab": "VG",
-   "at": "2026-12-21T14:00-05:00",
-   "topic": "research",
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "sum": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI…",
-   "also": "Analytics India Mag"
-  },
-  {
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-21T14:00+00:00",
@@ -377,15 +468,6 @@
    "title": "How AI is changing AI research",
    "url": "https://www.anthropic.com/research/ai-changing-ai-research",
    "sum": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated."
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-12-21T12:00+00:00",
-   "topic": "tools",
-   "title": "Updating Claude’s constitution",
-   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-   "sum": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude."
   },
   {
    "src": "Anthropic",
@@ -445,19 +527,19 @@
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-21T00:00+00:00",
-   "topic": "prod",
-   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "sum": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
+   "topic": "research",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "sum": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
   },
   {
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-21T00:00+00:00",
-   "topic": "research",
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "sum": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
+   "topic": "prod",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "sum": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
   },
   {
    "src": "Vercel",
@@ -911,7 +993,7 @@
    "topic": "agents",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 56…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 59…"
   },
   {
    "src": "Vercel",
@@ -965,7 +1047,7 @@
    "topic": "infer",
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Adding segmentation and text-free pointing to vLLM for Molmo 3 Enterprise Article Published December 17, 2026 Upvote 14 +8 Christopher Clark chrisc36 Follow allenai K…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Adding segmentation and text-free pointing to vLLM for Molmo 3 Enterprise Article Published December 17, 2026 Upvote 15 +9 Christopher Clark chrisc36 Follow allenai K…"
   },
   {
    "src": "MCP TypeScript SDK",
@@ -976,24 +1058,6 @@
    "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fserver%402.6.0",
    "sum": "Minor Changes #3209 abf757e Thanks @KKonstantinov ! - Add the Events extension (SEP-3415), reachable through new ext/events subpaths; package root exports are unchanged. The whole Events API is experimental and may change in a minor release.",
    "also": "MCP TypeScript SDK"
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-17T18:31+00:00",
-   "topic": "agents",
-   "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
-   "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
-   "sum": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours."
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-17T18:12+00:00",
-   "topic": "agents",
-   "title": "How operations teams use AWS Quick to achieve operational excellence",
-   "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
-   "sum": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer."
   },
   {
    "src": "NVIDIA",
@@ -1173,7 +1237,7 @@
    "topic": "infer",
    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness Published December 17, 2026 Update on GitHub Upvote 20 +14 Avijit Ghosh evijit Follow hfpolicy Ire…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness Published December 17, 2026 Update on GitHub Upvote 22 +16 Avijit Ghosh evijit Follow hfpolicy Ire…"
   },
   {
    "src": "Hugging Face",
@@ -1272,7 +1336,7 @@
    "topic": "infer",
    "title": "Hugging Face Memo Series",
    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Hugging Face Memo Series Team Article Published December 16, 2026 Upvote 40 +34 Ian Reynolds IJ-Reynolds Follow huggingface Irene Solaiman irenesolaiman Follow huggin…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Hugging Face Memo Series Team Article Published December 16, 2026 Upvote 41 +35 Ian Reynolds IJ-Reynolds Follow huggingface Irene Solaiman irenesolaiman Follow huggin…"
   },
   {
    "src": "Anthropic",
