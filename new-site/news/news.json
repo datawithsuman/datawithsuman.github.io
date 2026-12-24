@@ -1,9 +1,18 @@
 {
- "updated": "2026-12-24T06:02+00:00",
+ "updated": "2026-12-24T13:51+00:00",
  "days": 7,
  "count": 140,
  "sources": 20,
  "items": [
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-24T10:54+00:00",
+   "topic": "tools",
+   "title": "Coforge Rolls Out AI Context Layer Built Specifically for Banks",
+   "url": "https://analyticsindiamag.com/ai-news/coforge-launches-lexicon-knowledge-layer-for-ai-systems-in-banking",
+   "sum": "Coforge's Lexicon uses a knowledge graph built on the Banking Industry Architecture Network and Financial Industry Business Ontology."
+  },
   {
    "src": "AWS",
    "ab": "AWS",
@@ -412,7 +421,7 @@
    "topic": "infer",
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 42 +36 xx tugot17 Follow LiquidAI Leonie Monigatti…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 44 +38 xx tugot17 Follow LiquidAI Leonie Monigatti…"
   },
   {
    "src": "LangChain",
@@ -531,15 +540,6 @@
    "title": "Turn ideas into physical objects with Claude 3D Builds",
    "url": "https://claude.com/resources/articles/claude-3d-builds",
    "sum": "Go from idea to 3D model with Claude 3D Builds, now in beta."
-  },
-  {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-21T10:35+00:00",
-   "topic": "models",
-   "title": "upGrad Backs Lymph Labs with ₹38 Cr to Build AI for Indian Doctors",
-   "url": "https://analyticsindiamag.com/ai-news/upgrad-invests-38-crore-411-million-in-lymph-labs-to-build-medical-ai-platform-for-indian-doctors",
-   "sum": "The investment marks upGrad’s first venture investment and will fund the startup’s proprietary medical retrieval systems, AI models, and clinical teams."
   },
   {
    "src": "OpenAI",
@@ -1002,7 +1002,7 @@
    "topic": "agents",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 62…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 66…"
   },
   {
    "src": "Vercel",
@@ -1085,7 +1085,7 @@
    "topic": "infer",
    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch Enterprise Article Published December 17, 2026 Upvote 11 +5 Abraham Daniels abedaniels Follow ibm…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch Enterprise Article Published December 17, 2026 Upvote 13 +7 Abraham Daniels abedaniels Follow ibm…"
   },
   {
    "src": "Google",
@@ -1256,7 +1256,7 @@
    "topic": "agents",
    "title": "SmolSwarm: learning to collaborate through self-distillation",
    "url": "https://huggingface.co/blog/smolswarm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 100 +94 Loubna Ben Allal loubnabnl Follow Lewis Tunst…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 103 +97 Loubna Ben Allal loubnabnl Follow Lewis Tunst…"
   },
   {
    "src": "Vercel",
