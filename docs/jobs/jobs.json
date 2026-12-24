@@ -1,10 +1,10 @@
 {
  "updated": "2026-12-24",
- "updated_at": "2026-12-24T14:16:55+00:00",
+ "updated_at": "2026-12-24T19:10:18+00:00",
  "sources": 106,
  "failed_sources": 38,
  "days": 7,
- "count": 40,
+ "count": 38,
  "jobs": [
   {
    "title": "Manager – AI Engineering FDE Lead",
@@ -12,12 +12,12 @@
    "location": "Bengaluru",
    "posted": "2026-12-24",
    "url": "https://tredence.ripplehire.com/candidate/?token=rzuz0vttMaz0VxxVzDiY&source=CAREERSITE#detail/job/934032",
-   "jd": {},
    "exp": [
     7,
     null
    ],
-   "exp_from": "title"
+   "exp_from": "title",
+   "jd": {}
   },
   {
    "title": "Senior Data Scientist",
@@ -25,12 +25,12 @@
    "location": "Bengaluru",
    "posted": "2026-12-24",
    "url": "https://tredence.ripplehire.com/candidate/?token=rzuz0vttMaz0VxxVzDiY&source=CAREERSITE#detail/job/893564",
-   "jd": {},
    "exp": [
     5,
     null
    ],
-   "exp_from": "title"
+   "exp_from": "title",
+   "jd": {}
   },
   {
    "title": "Senior GEN AI Engineer",
@@ -38,12 +38,12 @@
    "location": "Bengaluru",
    "posted": "2026-12-24",
    "url": "https://tredence.ripplehire.com/candidate/?token=rzuz0vttMaz0VxxVzDiY&source=CAREERSITE#detail/job/893544",
-   "jd": {},
    "exp": [
     5,
     null
    ],
-   "exp_from": "title"
+   "exp_from": "title",
+   "jd": {}
   },
   {
    "title": "Data Scientist II, AWS - Quick",
@@ -66,60 +66,6 @@
    ],
    "exp_from": "title",
    "jd": {}
-  },
-  {
-   "title": "Senior AI/ML Applied Scientist - deep learning, neural networks, LLM, model development",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Bengaluru",
-   "posted": "2026-12-23",
-   "url": "https://careers.unitedhealthgroup.com/job/bengaluru/senior-ai-ml-applied-scientist-deep-learning-neural-networks-llm-model-development/34088/104751993616",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "NLP",
-     "Deep learning",
-     "LLMs",
-     "Statistics",
-     "Time series",
-     "Optimisation"
-    ],
-    "needs": [
-     "MTech or PhD in Computer Science with 5+ years of experience in AI ML Applied Science",
-     "5+ years of industry/academic experience in data science, machine learning or a related field",
-     "3+ years of experience with Machine Learning and Deep Learning modeling"
-    ]
-   }
-  },
-  {
-   "title": "Assistant Manager - Forward Deployed Engineer / AI Engineer",
-   "company": "KPMG",
-   "location": "Bengaluru",
-   "posted": "2026-12-23",
-   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30050264",
-   "exp": [
-    3,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Python",
-     "LLMs",
-     "LangChain",
-     "Generative AI",
-     "PyTorch",
-     "TensorFlow"
-    ],
-    "needs": [
-     "3+ years of experience delivering impactful AI/ML solutions in production environments, including experience as a founding or forward-deployed engineer in 0-to-1 product…",
-     "Deep expertise in applied AI/ML, including generative AI, LLMs, and agent-based frameworks.",
-     "Proficiency in Python, JavaScript, or similar languages, and experience with APIs, microservices, and enterprise integration."
-    ]
-   }
   },
   {
    "title": "Lead Software Engineer - Full Stack/AI Engineer",
