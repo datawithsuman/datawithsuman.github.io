@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-23",
- "updated_at": "2026-12-23T19:14:57+00:00",
+ "updated": "2026-12-24",
+ "updated_at": "2026-12-24T06:33:24+00:00",
  "sources": 106,
- "failed_sources": 37,
+ "failed_sources": 38,
  "days": 7,
- "count": 45,
+ "count": 40,
  "jobs": [
+  {
+   "title": "Data Scientist II, AWS - Quick",
+   "company": "Amazon",
+   "location": "Chennai",
+   "posted": "2026-12-24",
+   "url": "https://www.amazon.jobs/en/jobs/10636965/data-scientist-ii-aws-quick",
+   "jd": {},
+   "exp_from": "none"
+  },
+  {
+   "title": "Sr Data Scientist, AWS Quick",
+   "company": "Amazon",
+   "location": "Chennai",
+   "posted": "2026-12-24",
+   "url": "https://www.amazon.jobs/en/jobs/10637091/sr-data-scientist-aws-quick",
+   "jd": {},
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "title"
+  },
   {
    "title": "Senior AI/ML Applied Scientist - deep learning, neural networks, LLM, model development",
    "company": "Optum (UnitedHealth Group)",
@@ -793,106 +815,6 @@
    }
   },
   {
-   "title": "Director, Data Science",
-   "company": "Walmart Global Tech",
-   "location": "Bengaluru",
-   "posted": "2026-12-16",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/Director--Data-Science_R-2728016-1",
-   "exp": [
-    15,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Optimisation",
-     "LLMs",
-     "Statistics",
-     "RAG",
-     "Deep learning",
-     "Python"
-    ],
-    "needs": [
-     "Hands-on experience with distributed GPU training, including data, tensor, and pipeline parallelism, FSDP/DeepSpeed/Megatron-style frameworks, and mixed precision.",
-     "Experience with low-latency inference serving (e.g. vLLM, TensorRT-LLM, Triton Inference Server) and model compression."
-    ]
-   }
-  },
-  {
-   "title": "(IND) DISTINGUISHED, DATA SCIENTIST",
-   "company": "Walmart Global Tech",
-   "location": "Bengaluru",
-   "posted": "2026-12-16",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--DISTINGUISHED--DATA-SCIENTIST_R-2732490-1",
-   "exp": [
-    4,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Computer vision",
-     "Generative AI",
-     "Statistics",
-     "Agents"
-    ],
-    "needs": [
-     "Minimum Qualifications:Option 1: Bachelor's degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 6…",
-     "Option 2: Master's degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 4 years' experience in an…"
-    ]
-   }
-  },
-  {
-   "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
-   "company": "Salesforce",
-   "location": "2 locations in India",
-   "posted": "2026-12-16",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
-   "exp": [
-    10,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Fine-tuning",
-     "LLMs",
-     "Optimisation",
-     "Agents",
-     "Python",
-     "PyTorch"
-    ],
-    "needs": [
-     "10+ years of software engineering experience, including technical leadership on production systems.",
-     "Strong Python engineering experience building and maintaining reliable production systems.",
-     "Hands-on ownership of LLM post-training. You have trained or materially improved open-weight language models through SFT and LoRA/QLoRA. Experience with preference…"
-    ]
-   }
-  },
-  {
-   "title": "AI or ML Engineer",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Hyderabad",
-   "posted": "2026-12-16",
-   "url": "https://careers.unitedhealthgroup.com/job/hyderabad/ai-or-ml-engineer/34088/104451018768",
-   "exp_from": "none",
-   "jd": {
-    "skills": [
-     "Fine-tuning",
-     "LLMs",
-     "Agents",
-     "Prompt engineering",
-     "Vector databases",
-     "Optimisation"
-    ],
-    "needs": [
-     "Full-time Bachelor's Degree",
-     "Knowledge of Agentic AI, Gen AI & LLMs: GPT based solutions, prompt engineering, agentic AI, AI Agents, Multi agent frameworks",
-     "Knowledge of Programming: Python (primary); (Preferred : React Based UI developer)"
-    ]
-   }
-  },
-  {
    "title": "Software Engineering - Data, Lakehouse and AI Data Platform Engineer-Bangalore-Associate",
    "company": "Goldman Sachs",
    "location": "Bengaluru",
@@ -903,33 +825,6 @@
     null
    ],
    "exp_from": "jd",
-   "jd": {}
-  },
-  {
-   "title": "Machine Learning Engineer II, Field AI Inference",
-   "company": "Amazon",
-   "location": "Bengaluru",
-   "posted": "2026-12-16",
-   "url": "https://www.amazon.jobs/en/jobs/10628689/machine-learning-engineer-ii-field-ai-inference",
-   "exp_from": "none",
-   "jd": {}
-  },
-  {
-   "title": "Applied Scientist II, International Seller Services",
-   "company": "Amazon",
-   "location": "Hyderabad",
-   "posted": "2026-12-16",
-   "url": "https://www.amazon.jobs/en/jobs/10630642/applied-scientist-ii-international-seller-services",
-   "exp_from": "none",
-   "jd": {}
-  },
-  {
-   "title": "Machine Learning Engineer II, Enki",
-   "company": "Amazon",
-   "location": "Bengaluru",
-   "posted": "2026-12-16",
-   "url": "https://www.amazon.jobs/en/jobs/10630587/machine-learning-engineer-ii-enki",
-   "exp_from": "none",
    "jd": {}
   }
  ]
