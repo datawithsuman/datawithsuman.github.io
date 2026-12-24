@@ -1,19 +1,58 @@
 {
  "updated": "2026-12-24",
- "updated_at": "2026-12-24T06:33:24+00:00",
+ "updated_at": "2026-12-24T14:16:55+00:00",
  "sources": 106,
  "failed_sources": 38,
  "days": 7,
  "count": 40,
  "jobs": [
   {
+   "title": "Manager – AI Engineering FDE Lead",
+   "company": "Tredence",
+   "location": "Bengaluru",
+   "posted": "2026-12-24",
+   "url": "https://tredence.ripplehire.com/candidate/?token=rzuz0vttMaz0VxxVzDiY&source=CAREERSITE#detail/job/934032",
+   "jd": {},
+   "exp": [
+    7,
+    null
+   ],
+   "exp_from": "title"
+  },
+  {
+   "title": "Senior Data Scientist",
+   "company": "Tredence",
+   "location": "Bengaluru",
+   "posted": "2026-12-24",
+   "url": "https://tredence.ripplehire.com/candidate/?token=rzuz0vttMaz0VxxVzDiY&source=CAREERSITE#detail/job/893564",
+   "jd": {},
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "title"
+  },
+  {
+   "title": "Senior GEN AI Engineer",
+   "company": "Tredence",
+   "location": "Bengaluru",
+   "posted": "2026-12-24",
+   "url": "https://tredence.ripplehire.com/candidate/?token=rzuz0vttMaz0VxxVzDiY&source=CAREERSITE#detail/job/893544",
+   "jd": {},
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "title"
+  },
+  {
    "title": "Data Scientist II, AWS - Quick",
    "company": "Amazon",
    "location": "Chennai",
    "posted": "2026-12-24",
    "url": "https://www.amazon.jobs/en/jobs/10636965/data-scientist-ii-aws-quick",
-   "jd": {},
-   "exp_from": "none"
+   "exp_from": "none",
+   "jd": {}
   },
   {
    "title": "Sr Data Scientist, AWS Quick",
@@ -21,12 +60,12 @@
    "location": "Chennai",
    "posted": "2026-12-24",
    "url": "https://www.amazon.jobs/en/jobs/10637091/sr-data-scientist-aws-quick",
-   "jd": {},
    "exp": [
     5,
     null
    ],
-   "exp_from": "title"
+   "exp_from": "title",
+   "jd": {}
   },
   {
    "title": "Senior AI/ML Applied Scientist - deep learning, neural networks, LLM, model development",
@@ -647,33 +686,6 @@
    "jd": {}
   },
   {
-   "title": "ServiceNow AI Developer",
-   "company": "Bosch",
-   "location": "Bengaluru",
-   "posted": "2026-12-18",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167808616",
-   "exp": [
-    7,
-    12
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Agents",
-     "Generative AI",
-     "GCP",
-     "Azure",
-     "RAG",
-     "Python"
-    ],
-    "needs": [
-     "Experience: 7–12 years overall with strong hands-on ServiceNow development and delivery of AI-enabled solutions or enterprise integrations.",
-     "Core AI: Working knowledge of LLMs, prompts, RAG, embeddings, AI agents, tool calling and AI evaluation.",
-     "AI Integration: Experience with enterprise AI APIs, authentication, logging, resilience and production support."
-    ]
-   }
-  },
-  {
    "title": "Applied Scientist II, International Machine Learning",
    "company": "Amazon",
    "location": "Bengaluru",
@@ -746,33 +758,6 @@
    }
   },
   {
-   "title": "Senior AI/ML Engineer",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Noida",
-   "posted": "2026-12-17",
-   "url": "https://careers.unitedhealthgroup.com/job/noida/senior-ai-ml-engineer/34088/103229769088",
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "RAG",
-     "LangChain",
-     "Python",
-     "SQL",
-     "PyTorch"
-    ],
-    "needs": [
-     "8+ years of hands-on software development experience using Java, SQL, Git, APIs, and automated testing",
-     "5+ years of software engineering experience",
-     "2+ years of experience in developing and supporting AI/ML applications, LLM"
-    ]
-   }
-  },
-  {
    "title": "GenAI Engineer",
    "company": "Fractal Analytics",
    "location": "Bengaluru",
@@ -813,19 +798,6 @@
      "Knowledge of predictive analytics and model development lifecycle."
     ]
    }
-  },
-  {
-   "title": "Software Engineering - Data, Lakehouse and AI Data Platform Engineer-Bangalore-Associate",
-   "company": "Goldman Sachs",
-   "location": "Bengaluru",
-   "posted": "2026-12-16",
-   "url": "https://higher.gs.com/roles/169324",
-   "exp": [
-    3,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {}
   }
  ]
 }
