@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-24T13:51+00:00",
+ "updated": "2026-12-24T22:53+00:00",
  "days": 7,
- "count": 140,
- "sources": 20,
+ "count": 142,
+ "sources": 21,
  "items": [
+  {
+   "src": "vLLM",
+   "ab": "vL",
+   "at": "2026-12-24T22:26+00:00",
+   "topic": "infer",
+   "title": "vLLM v0.36.0 released",
+   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+   "sum": "[CI/Build] Mirror release images to the Hugging Face container regist…"
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-24T19:00+00:00",
+   "topic": "agents",
+   "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+   "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+   "sum": "GLM 5.4, Z.ai's flagship coding and agentic model, is now in Vercel Token Pass: up to $25 of monthly usage for $5/month, or $50 on Token Pass Plus, with ZDR."
+  },
   {
    "src": "Analytics India Mag",
    "ab": "AIM",
@@ -12,6 +30,15 @@
    "title": "Coforge Rolls Out AI Context Layer Built Specifically for Banks",
    "url": "https://analyticsindiamag.com/ai-news/coforge-launches-lexicon-knowledge-layer-for-ai-systems-in-banking",
    "sum": "Coforge's Lexicon uses a knowledge graph built on the Banking Industry Architecture Network and Financial Industry Business Ontology."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-24T07:00+00:00",
+   "topic": "agents",
+   "title": "Building vgpu, a WebGPU library designed by and for agents",
+   "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+   "sum": "How vgpu lets coding agents render and test WebGPU shaders in the browser and Node.js, and how their use of the library shaped its API and documentation."
   },
   {
    "src": "AWS",
@@ -421,7 +448,7 @@
    "topic": "infer",
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 44 +38 xx tugot17 Follow LiquidAI Leonie Monigatti…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 43 +37 xx tugot17 Follow LiquidAI Leonie Monigatti…"
   },
   {
    "src": "LangChain",
@@ -449,7 +476,7 @@
    "topic": "agents",
    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 30 +24 Oluwaseun Doherty…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 28 +22 Oluwaseun Doherty…"
   },
   {
    "src": "Meta Engineering",
@@ -459,15 +486,6 @@
    "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
    "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
    "sum": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection."
-  },
-  {
-   "src": "TechCrunch",
-   "ab": "TC",
-   "at": "2026-12-21T17:00+00:00",
-   "topic": "agents",
-   "title": "Earendil releases Pi Roam, an open source agentic operating system",
-   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-   "sum": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
   },
   {
    "src": "Google",
@@ -1002,7 +1020,7 @@
    "topic": "agents",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 66…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 67…"
   },
   {
    "src": "Vercel",
@@ -1256,7 +1274,7 @@
    "topic": "agents",
    "title": "SmolSwarm: learning to collaborate through self-distillation",
    "url": "https://huggingface.co/blog/smolswarm",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 103 +97 Loubna Ben Allal loubnabnl Follow Lewis Tunst…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> SmolSwarm: learning to collaborate through self-distillation Published December 17, 2026 Update on GitHub Upvote 102 +96 Loubna Ben Allal loubnabnl Follow Lewis Tunst…"
   },
   {
    "src": "Vercel",
