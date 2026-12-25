@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:45+00:00",
+ "updated": "2026-12-25T22:53+00:00",
  "days": 7,
  "count": 117,
  "sources": 20,
@@ -356,7 +356,8 @@
    "topic": "tools",
    "title": "Seedance 2.6 Flash now available on AI Gateway",
    "url": "https://vercel.com/changelog/seedance-2-6-flash-now-available-on-ai-gateway",
-   "sum": "Generate video with ByteDance's Seedance 2.6 Flash through Vercel AI Gateway with one API key: no provider account, spend tracking, and request traces."
+   "sum": "Generate video with ByteDance's Seedance 2.6 Flash through Vercel AI Gateway with one API key: no provider account, spend tracking, and request traces.",
+   "also": "Vercel"
   },
   {
    "src": "AWS",
@@ -438,7 +439,7 @@
    "topic": "infer",
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 49 +43 xx tugot17 Follow LiquidAI Leonie Monigatti…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 52 +46 xx tugot17 Follow LiquidAI Leonie Monigatti…"
   },
   {
    "src": "LangChain",
@@ -466,7 +467,7 @@
    "topic": "agents",
    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 32 +26 Oluwaseun Doherty…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 34 +28 Oluwaseun Doherty…"
   },
   {
    "src": "Meta Engineering",
