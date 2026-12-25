@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:58+00:00",
+ "updated": "2026-12-25T13:45+00:00",
  "days": 7,
  "count": 117,
  "sources": 20,
@@ -7,11 +7,11 @@
   {
    "src": "vLLM",
    "ab": "vL",
-   "at": "2026-12-24T22:26+00:00",
+   "at": "2026-12-25T10:21+00:00",
    "topic": "infer",
    "title": "vLLM v0.36.0 released",
    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-   "sum": "[CI/Build] Mirror release images to the Hugging Face container regist…"
+   "sum": "v0.36.0 Highlights This release features 1,055 commits from 427 contributors (107 new)!"
   },
   {
    "src": "Vercel",
@@ -393,8 +393,7 @@
    "topic": "agents",
    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "sum": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills Russell Brandom 11:30 AM PST · December 21, 2026 On Monday, Anthropic updated its Sonnet and Opus models to version 5.6. The update comes roughly three months after the release of the 5.5 versions of Sonnet and Opus in September.",
-   "also": "Analytics India Mag"
+   "sum": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills Russell Brandom 11:30 AM PST · December 21, 2026 On Monday, Anthropic updated its Sonnet and Opus models to version 5.6. The update comes roughly three months after the release of the 5.5 versions of Sonnet and Opus in September."
   },
   {
    "src": "AWS",
@@ -439,7 +438,7 @@
    "topic": "infer",
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 45 +39 xx tugot17 Follow LiquidAI Leonie Monigatti…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 49 +43 xx tugot17 Follow LiquidAI Leonie Monigatti…"
   },
   {
    "src": "LangChain",
@@ -467,7 +466,7 @@
    "topic": "agents",
    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 29 +23 Oluwaseun Doherty…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 32 +26 Oluwaseun Doherty…"
   },
   {
    "src": "Meta Engineering",
@@ -1029,7 +1028,7 @@
    "topic": "agents",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 67…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 72…"
   },
   {
    "src": "Vercel",
