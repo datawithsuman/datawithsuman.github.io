@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24",
- "updated_at": "2026-12-24T19:10:18+00:00",
+ "updated": "2026-12-25",
+ "updated_at": "2026-12-25T06:43:28+00:00",
  "sources": 106,
- "failed_sources": 38,
+ "failed_sources": 37,
  "days": 7,
- "count": 38,
+ "count": 33,
  "jobs": [
   {
    "title": "Manager – AI Engineering FDE Lead",
@@ -517,12 +517,12 @@
    "location": "Bengaluru",
    "posted": "2026-12-18",
    "url": "https://quantiphi.wd1.myworkdayjobs.com/Careers_at_Quantiphi/job/IN-KA-Bengaluru/Associate-Architect---Machine-Learning-Engineer_JR12371",
-   "jd": {},
    "exp": [
     8,
     null
    ],
-   "exp_from": "title"
+   "exp_from": "title",
+   "jd": {}
   },
   {
    "title": "AI/ML Engineer – Mainframe Modernization",
@@ -648,102 +648,6 @@
    "url": "https://www.amazon.jobs/en/jobs/10633235/machine-learning-engineer-ii-amazon-freight",
    "exp_from": "none",
    "jd": {}
-  },
-  {
-   "title": "Principal ML Engineer",
-   "company": "Sprinklr",
-   "location": "Gurugram",
-   "posted": "2026-12-17",
-   "url": "https://sprinklr.wd1.myworkdayjobs.com/careers/job/India---Haryana---Gurgaon/Principal-ML-Engineer_113674-JOB",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "Agents",
-     "Optimisation",
-     "Kubernetes",
-     "PyTorch",
-     "Docker"
-    ],
-    "needs": [
-     "Degree in Computer Science or a related quantitative field from a Tier 1 college.",
-     "At least 7 years of experience in machine learning, with a distinguished track record as a senior individual contributor driving technically fast-paced, high-impact AI…",
-     "Deep hands-on experience with modern LLMs (both frontier APIs and open-weight models such as Llama, Qwen, Gemma, or Mistral) and post-training techniques—including fine-…"
-    ]
-   },
-   "exp": [
-    7,
-    null
-   ],
-   "exp_from": "jd"
-  },
-  {
-   "title": "Lead AI/ML Engineer",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Gurugram",
-   "posted": "2026-12-17",
-   "url": "https://careers.unitedhealthgroup.com/job/gurgaon/lead-ai-ml-engineer/34088/104742672624",
-   "exp": [
-    12,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Generative AI",
-     "Agents",
-     "Deep learning",
-     "RAG",
-     "LangChain",
-     "MLOps"
-    ],
-    "needs": [
-     "Bachelor's degree in Computer Science, Engineering, Data Science, Artificial Intelligence, Mathematics or a related field; master's degree preferred",
-     "12+ years of experience in AI/ML engineering, software engineering or data engineering, with a track record of delivering enterprise AI solutions to production",
-     "Experience with cloud platforms such as Azure, AWS and/or GCP"
-    ]
-   }
-  },
-  {
-   "title": "GenAI Engineer",
-   "company": "Fractal Analytics",
-   "location": "Bengaluru",
-   "posted": "2026-12-17",
-   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/GenAI-Engineer_SR-49310",
-   "jd": {},
-   "exp_from": "none"
-  },
-  {
-   "title": "Senior AI Engineer – Agents & Recommendation Systems",
-   "company": "Fractal Analytics",
-   "location": "Bengaluru",
-   "posted": "2026-12-17",
-   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Senior-AI-Engineer---Agents---Recommendation-Systems_SR-48083-1",
-   "jd": {},
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "title"
-  },
-  {
-   "title": "Data Scientist",
-   "company": "EXL",
-   "location": "Gurugram",
-   "posted": "2026-12-17",
-   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/22200",
-   "exp_from": "none",
-   "jd": {
-    "skills": [
-     "Python",
-     "SQL",
-     "Statistics"
-    ],
-    "needs": [
-     "Experience in Data Science, Machine Learning, and Statistical Modeling.",
-     "Strong proficiency in Python, SQL, and data visualization tools.",
-     "Knowledge of predictive analytics and model development lifecycle."
-    ]
-   }
   }
  ]
 }
