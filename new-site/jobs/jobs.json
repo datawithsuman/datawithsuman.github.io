@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25",
- "updated_at": "2026-12-25T18:57:20+00:00",
+ "updated": "2026-12-26",
+ "updated_at": "2026-12-26T06:25:31+00:00",
  "sources": 106,
- "failed_sources": 37,
+ "failed_sources": 39,
  "days": 7,
- "count": 32,
+ "count": 24,
  "jobs": [
   {
    "title": "Manager – AI Engineering FDE Lead",
@@ -484,157 +484,6 @@
    "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/Mumbai/MLOps-Engineer_SR-42584",
    "jd": {},
    "exp_from": "none"
-  },
-  {
-   "title": "(IND) SENIOR, DATA SCIENTIST",
-   "company": "Walmart Global Tech",
-   "location": "Bengaluru",
-   "posted": "2026-12-18",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--SENIOR--DATA-SCIENTIST_R-2731229-1",
-   "jd": {
-    "skills": [
-     "Time series",
-     "Statistics",
-     "Python",
-     "scikit-learn",
-     "GCP"
-    ],
-    "needs": [
-     "M.Tech with 9+ years of relevant experience in AI time series forecasting and machine learning / artificial intelligence",
-     "Problem solver at heart with experience in Time Series Forecasting, Machine learning and Data Science",
-     "Proficiency with Python/PySpark/BiqQuery etc"
-    ]
-   },
-   "exp": [
-    9,
-    null
-   ],
-   "exp_from": "jd"
-  },
-  {
-   "title": "AI/ML Engineer – Mainframe Modernization",
-   "company": "Mercedes-Benz R&D India",
-   "location": "Bengaluru",
-   "posted": "2026-12-18",
-   "url": "https://jobs.mercedes-benz.com/ai-ml-engineer-mainframe-modernization-252326-MER0004B5R",
-   "exp": [
-    1,
-    3
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "Generative AI",
-     "Agents",
-     "RAG",
-     "Prompt engineering",
-     "LangChain"
-    ],
-    "needs": [
-     "Bachelor's degree in Computer Science, Artificial Intelligence, Machine Learning, Data Science, Information Technology, Software Engineering, or a related engineering…",
-     "1–3 years of professional experience in AI/ML, Generative AI, software engineering, data science or a related technical field.",
-     "Fresh postgraduate candidates with a strong Master's specialization in AI/ML and relevant internships or substantial hands-on project experience may also be considered."
-    ]
-   }
-  },
-  {
-   "title": "AI/ML Engineer – Mainframe Modernization",
-   "company": "Mercedes-Benz R&D India",
-   "location": "Bengaluru",
-   "posted": "2026-12-18",
-   "url": "https://jobs.mercedes-benz.com/ai-ml-engineer-mainframe-modernization-252325-MER0004B5R",
-   "exp": [
-    1,
-    3
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "Generative AI",
-     "Agents",
-     "RAG",
-     "Prompt engineering",
-     "LangChain"
-    ],
-    "needs": [
-     "Bachelor's degree in Computer Science, Artificial Intelligence, Machine Learning, Data Science, Information Technology, Software Engineering, or a related engineering…",
-     "1–3 years of professional experience in AI/ML, Generative AI, software engineering, data science or a related technical field.",
-     "Fresh postgraduate candidates with a strong Master's specialization in AI/ML and relevant internships or substantial hands-on project experience may also be considered."
-    ]
-   }
-  },
-  {
-   "title": "AI/ML Engineer – Mainframe Modernization",
-   "company": "Mercedes-Benz R&D India",
-   "location": "Bengaluru",
-   "posted": "2026-12-18",
-   "url": "https://jobs.mercedes-benz.com/ai-ml-engineer-mainframe-modernization-252319-MER0004B5R",
-   "exp": [
-    1,
-    3
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "Generative AI",
-     "Agents",
-     "RAG",
-     "Prompt engineering",
-     "LangChain"
-    ],
-    "needs": [
-     "Bachelor's degree in Computer Science, Artificial Intelligence, Machine Learning, Data Science, Information Technology, Software Engineering, or a related engineering…",
-     "1–3 years of professional experience in AI/ML, Generative AI, software engineering, data science or a related technical field.",
-     "Fresh postgraduate candidates with a strong Master's specialization in AI/ML and relevant internships or substantial hands-on project experience may also be considered."
-    ]
-   }
-  },
-  {
-   "title": "Lead LLMOps Engineer",
-   "company": "Fractal Analytics",
-   "location": "Bengaluru",
-   "posted": "2026-12-18",
-   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Lead-LLMOps-Engineer_SR-49426",
-   "jd": {},
-   "exp": [
-    7,
-    null
-   ],
-   "exp_from": "title"
-  },
-  {
-   "title": "Senior AI Architect",
-   "company": "EXL",
-   "location": "Noida",
-   "posted": "2026-12-18",
-   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23867",
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {}
-  },
-  {
-   "title": "Applied Scientist II, International Machine Learning",
-   "company": "Amazon",
-   "location": "Bengaluru",
-   "posted": "2026-12-18",
-   "url": "https://www.amazon.jobs/en/jobs/10632950/applied-scientist-ii-international-machine-learning",
-   "exp_from": "none",
-   "jd": {}
-  },
-  {
-   "title": "Machine Learning Engineer II, Amazon Freight",
-   "company": "Amazon",
-   "location": "Gurugram",
-   "posted": "2026-12-18",
-   "url": "https://www.amazon.jobs/en/jobs/10633235/machine-learning-engineer-ii-amazon-freight",
-   "exp_from": "none",
-   "jd": {}
   }
  ]
 }
