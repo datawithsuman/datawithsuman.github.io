@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-26T21:49+00:00",
+ "updated": "2026-12-27T05:43+00:00",
  "days": 7,
- "count": 91,
- "sources": 17,
+ "count": 90,
+ "sources": 16,
  "items": [
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-27T01:30+00:00",
+   "topic": "agents",
+   "title": "What 1,214 Approach Notes Reveal About How Indian Developers Build AI Apps",
+   "url": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-ai-apps-developers-built",
+   "sum": "Code Kitchen 2026 audition notes show Firestore as the default database, scheduled jobs in half of designs, retrieval in a quarter and agents in one in twenty."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-26T23:44+00:00",
+   "topic": "models",
+   "title": "Auto Routing is now available on AI Gateway",
+   "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+   "sum": "You can enable Auto Routing on AI Gateway to automatically balance quality with cost and stay up to date with the latest models on the pareto frontier."
+  },
   {
    "src": "LangChain",
    "ab": "LC",
@@ -342,15 +360,6 @@
    "sum": "OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts."
   },
   {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-22T08:10+00:00",
-   "topic": "agents",
-   "title": "Cognizant Launches Oracle Finance Service With OpenAI Models",
-   "url": "https://analyticsindiamag.com/ai-news/cognizant-launches-oracle-finance-service-with-openai-models",
-   "sum": "The offering spans five finance functions, with agent autonomy configured around enterprise policies, risk limits and regulatory requirements."
-  },
-  {
    "src": "OpenAI",
    "ab": "OAI",
    "at": "2026-12-22T00:00+00:00",
@@ -449,7 +458,7 @@
    "topic": "infer",
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 68 +62 xx tugot17 Follow LiquidAI Leonie Monigatti…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 73 +67 xx tugot17 Follow LiquidAI Leonie Monigatti…"
   },
   {
    "src": "GitHub",
@@ -467,7 +476,7 @@
    "topic": "agents",
    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 39 +33 Oluwaseun Doherty…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 40 +34 Oluwaseun Doherty…"
   },
   {
    "src": "Meta Engineering",
@@ -814,24 +823,6 @@
    "title": "Everything we shipped at Interrupt",
    "url": "https://www.langchain.com/blog/interrupt-2026-overview",
    "sum": "From autonomous debugging to one-line deploys, here's every product LangChain launched at Interrupt 2026 to help teams build, test, and ship agents in production."
-  },
-  {
-   "src": "MCP Python SDK",
-   "ab": "MCP",
-   "at": "2026-12-19T12:58+00:00",
-   "topic": "agents",
-   "title": "MCP Python SDK v2.4.0 - New OAuth client, Skills, extensions API, and middleware released",
-   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
-   "sum": "🔐 New OAuth client, Skills, extensions API, and middleware mcp 2.4.0 introduces a batteries-included OAuth client ( mcp.client.oauth ), provisional Agent Skills support, public extension points for custom protocol methods and middleware, and Python 3.15 support while dropping Python 3.10."
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-12-19T00:00+00:00",
-   "topic": "tools",
-   "title": "Muse Glimmer 1.5 now available on AI Gateway",
-   "url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
-   "sum": "Call Meta's Muse Glimmer 1.5 through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and request traces."
   }
  ]
 }
