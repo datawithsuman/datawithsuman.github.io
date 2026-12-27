@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26",
- "updated_at": "2026-12-26T17:49:06+00:00",
+ "updated": "2026-12-27",
+ "updated_at": "2026-12-27T06:19:06+00:00",
  "sources": 106,
- "failed_sources": 38,
+ "failed_sources": 36,
  "days": 7,
- "count": 24,
+ "count": 22,
  "jobs": [
   {
    "title": "Manager – AI Engineering FDE Lead",
@@ -68,9 +68,35 @@
    "jd": {}
   },
   {
+   "title": "Senior AI Engineer",
+   "company": "Microsoft",
+   "location": "Bengaluru",
+   "posted": "2026-12-23",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140203",
+   "jd": {
+    "skills": [
+     "Azure",
+     "Agents",
+     "Python",
+     "Databricks",
+     "LLMs",
+     "RAG"
+    ],
+    "needs": [
+     "Bachelor's degree in Computer Science or a related field and 6+ years of software, data or ML engineering experience, or a Master's degree or equivalent.",
+     "5+ years building and shipping LLM applications in production: RAG, tool calling and agent orchestration."
+    ]
+   },
+   "exp": [
+    6,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
    "title": "Lead Software Engineer - Full Stack/AI Engineer",
    "company": "JPMorgan Chase",
-   "location": "Mumbai",
+   "location": "Bengaluru",
    "posted": "2026-12-23",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819225",
    "exp": [
@@ -150,6 +176,11 @@
    "location": "Hyderabad",
    "posted": "2026-12-22",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557045191",
+   "exp": [
+    2,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Statistics",
@@ -160,12 +191,7 @@
      "Bachelor's Degree in Statistics, Econometrics, Computer Science, Electrical or Computer Engineering, or related field AND 2+ years related experience (e.g., statistics…",
      "OR Master's Degree in Statistics, Econometrics, Computer Science, Electrical or Computer Engineering, or related field AND 1+ year(s) related experience (e.g.…"
     ]
-   },
-   "exp": [
-    2,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "ML System Software Engineer",
@@ -283,6 +309,11 @@
    "location": "Bengaluru, Hyderabad",
    "posted": "2026-12-21",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557138275",
+   "exp": [
+    4,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Azure",
@@ -294,37 +325,6 @@
     "needs": [
      "Required Bachelor's degree in Computer Science, Engineering, Data Science or a related field, and 4+ years of technical engineering experience coding in Python, C# or…",
      "6+ years of technical engineering experience, including 2+ years in AI or machine learning engineering."
-    ]
-   },
-   "exp": [
-    4,
-    null
-   ],
-   "exp_from": "jd"
-  },
-  {
-   "title": "Senior Data Scientist",
-   "company": "Microsoft",
-   "location": "Hyderabad",
-   "posted": "2026-12-21",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557139119",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "A/B testing",
-     "Azure",
-     "LLMs",
-     "Generative AI",
-     "RAG"
-    ],
-    "needs": [
-     "Bachelor's, Master's or Doctorate degree in Data Science, Computer Science, Statistics, Mathematics, Economics, Engineering or a related quantitative field, or…",
-     "5+ years of hands-on experience in data science, machine learning or applied analytics, including leading projects end to end and shipping models to production that…"
     ]
    }
   },
@@ -462,28 +462,6 @@
      "Strong domain knowledge of at least one healthcare segment: provider, payer, or life sciences, and working knowledge of the others."
     ]
    }
-  },
-  {
-   "title": "Senior Data Scientist",
-   "company": "Fractal Analytics",
-   "location": "Mumbai",
-   "posted": "2026-12-19",
-   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/Mumbai/Senior-Data-Scientist_SR-49453",
-   "jd": {},
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "title"
-  },
-  {
-   "title": "ML Ops Engineer (Core ML + MLOps)",
-   "company": "Fractal Analytics",
-   "location": "6 locations in India",
-   "posted": "2026-12-19",
-   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/Mumbai/MLOps-Engineer_SR-42584",
-   "jd": {},
-   "exp_from": "none"
   }
  ]
 }
