@@ -1,17 +1,76 @@
 {
  "updated": "2026-12-28",
- "updated_at": "2026-12-28T07:12:16+00:00",
+ "updated_at": "2026-12-28T17:15:52+00:00",
  "sources": 106,
  "failed_sources": 37,
  "days": 7,
- "count": 23,
+ "count": 25,
  "jobs": [
+  {
+   "title": "Senior AI/ML Engineer",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Bengaluru",
+   "posted": "2026-12-28",
+   "url": "https://careers.unitedhealthgroup.com/job/bengaluru/senior-ai-ml-engineer/34088/100749573392",
+   "jd": {
+    "skills": [
+     "Fine-tuning",
+     "LLMs",
+     "Vector databases",
+     "Optimisation",
+     "NLP",
+     "Transformers"
+    ],
+    "needs": [
+     "Graduate degree or equivalent experience",
+     "PhD or Master's degree in computer science, Machine Learning, or related field",
+     "10+ years of experience in applied AI/ML with statistics, with a Solid track record of delivering production-grade models"
+    ]
+   },
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Senior Data Scientist",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Gurugram",
+   "posted": "2026-12-28",
+   "url": "https://careers.unitedhealthgroup.com/job/gurgaon/senior-data-scientist/34088/105157358208",
+   "jd": {
+    "skills": [
+     "Azure",
+     "LLMs",
+     "Generative AI",
+     "Python",
+     "RAG",
+     "SQL"
+    ],
+    "needs": [
+     "Bachelor's or Master's degree in Computer Science, Data Science, Engineering, Mathematics, or a related field",
+     "Relevant hands-on experience delivering data engineering, analytics, or AI/ML solutions",
+     "Hands-on experience in data engineering, ETL/ELT development, and data transformation"
+    ]
+   },
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "title"
+  },
   {
    "title": "Senior Director AI or ML Engineering",
    "company": "Optum (UnitedHealth Group)",
    "location": "Gurugram",
    "posted": "2026-12-28",
    "url": "https://careers.unitedhealthgroup.com/job/gurgaon/senior-director-ai-or-ml-engineering/34088/105153472704",
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "LLMs",
@@ -26,12 +85,7 @@
      "10+ years of hands-on software engineering experience in deploying distributed systems and cloud-native solutions",
      "9+ years of experience operating in a consulting or advisory capacity, including structuring ambiguous problems, developing solution recommendations, and delivering…"
     ]
-   },
-   "exp": [
-    10,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Associate - Data Scientist",
@@ -39,6 +93,11 @@
    "location": "Mumbai",
    "posted": "2026-12-28",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819436",
+   "exp": [
+    4,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "LLMs",
@@ -46,12 +105,7 @@
      "Python",
      "Statistics"
     ]
-   },
-   "exp": [
-    4,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Manager – AI Engineering FDE Lead",
