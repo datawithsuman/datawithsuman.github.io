@@ -1,9 +1,90 @@
 {
- "updated": "2026-12-28T06:29+00:00",
+ "updated": "2026-12-28T22:27+00:00",
  "days": 7,
- "count": 67,
- "sources": 15,
+ "count": 75,
+ "sources": 16,
  "items": [
+  {
+   "src": "TechCrunch",
+   "ab": "TC",
+   "at": "2026-12-28T20:33+00:00",
+   "topic": "tools",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "sum": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-28T18:05+00:00",
+   "topic": "agents",
+   "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+   "sum": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-28T17:08+00:00",
+   "topic": "agents",
+   "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "sum": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control."
+  },
+  {
+   "src": "Meta Engineering",
+   "ab": "M",
+   "at": "2026-12-28T17:00+00:00",
+   "topic": "agents",
+   "title": "Astryx: Building a Design System With the Community",
+   "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+   "sum": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-28T16:30+00:00",
+   "topic": "research",
+   "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+   "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+   "sum": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands."
+  },
+  {
+   "src": "GitHub",
+   "ab": "GH",
+   "at": "2026-12-28T16:00+00:00",
+   "topic": "tools",
+   "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+   "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+   "sum": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…"
+  },
+  {
+   "src": "Latent Space",
+   "ab": "LS",
+   "at": "2026-12-28T15:00+00:00",
+   "topic": "models",
+   "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+   "url": "https://latent.space/p/ai-media-2026/",
+   "sum": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time."
+  },
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-28T08:57+00:00",
+   "topic": "models",
+   "title": "Telegram Just Open-Sourced a Family of Tiny Speech Models",
+   "url": "https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models",
+   "sum": "The models support 75 languages and run directly on smartphones, desktops, and web browsers without relying on cloud infrastructure."
+  },
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-28T06:46+00:00",
+   "topic": "tools",
+   "title": "NVIDIA Backs L&T’s Plan to Build Gigawatt-Scale AI Factory in India",
+   "url": "https://analyticsindiamag.com/ai-news/lts-ltn-compute-plans-gigawatt-scale-ai-factory-in-india-backed-by-nvidia",
+   "sum": "The announcement follows NVIDIA's ₹218.6 crore investment in LTN, through which the US-based chipmaker acquired a 14.04% stake in the company."
+  },
   {
    "src": "Google DeepMind",
    "ab": "GDM",
@@ -434,22 +515,13 @@
    "sum": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task."
   },
   {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-21T18:55+00:00",
-   "topic": "infer",
-   "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-   "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
-   "sum": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference."
-  },
-  {
    "src": "Hugging Face",
    "ab": "HF",
    "at": "2026-12-21T18:12+00:00",
    "topic": "infer",
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 84 +78 xx tugot17 Follow LiquidAI Leonie Monigatti…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 88 +82 xx tugot17 Follow LiquidAI Leonie Monigatti…"
   },
   {
    "src": "GitHub",
@@ -467,7 +539,7 @@
    "topic": "agents",
    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 49 +43 Oluwaseun Doherty…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 53 +47 Oluwaseun Doherty…"
   },
   {
    "src": "Meta Engineering",
