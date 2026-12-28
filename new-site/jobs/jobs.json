@@ -1,11 +1,58 @@
 {
- "updated": "2026-12-27",
- "updated_at": "2026-12-27T18:15:56+00:00",
+ "updated": "2026-12-28",
+ "updated_at": "2026-12-28T07:12:16+00:00",
  "sources": 106,
- "failed_sources": 38,
+ "failed_sources": 37,
  "days": 7,
- "count": 22,
+ "count": 23,
  "jobs": [
+  {
+   "title": "Senior Director AI or ML Engineering",
+   "company": "Optum (UnitedHealth Group)",
+   "location": "Gurugram",
+   "posted": "2026-12-28",
+   "url": "https://careers.unitedhealthgroup.com/job/gurgaon/senior-director-ai-or-ml-engineering/34088/105153472704",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "AWS",
+     "GCP",
+     "Azure",
+     "Agents",
+     "Prompt engineering"
+    ],
+    "needs": [
+     "Bachelor's degree in Computer Science, Engineering, Data Science, or related field",
+     "10+ years of hands-on software engineering experience in deploying distributed systems and cloud-native solutions",
+     "9+ years of experience operating in a consulting or advisory capacity, including structuring ambiguous problems, developing solution recommendations, and delivering…"
+    ]
+   },
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Associate - Data Scientist",
+   "company": "JPMorgan Chase",
+   "location": "Mumbai",
+   "posted": "2026-12-28",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819436",
+   "jd": {
+    "skills": [
+     "LLMs",
+     "Agents",
+     "Python",
+     "Statistics"
+    ]
+   },
+   "exp": [
+    4,
+    null
+   ],
+   "exp_from": "jd"
+  },
   {
    "title": "Manager – AI Engineering FDE Lead",
    "company": "Tredence",
@@ -140,33 +187,6 @@
      "Bachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience",
      "Experience in cloud-native architectures, enterprise solutions architecting, consulting, or technical pre-sales solution-selling roles, including experience in software…",
      "Experience with Generative AI (e.g. (LLMs), diffusion models), development workflows and use cases."
-    ]
-   }
-  },
-  {
-   "title": "Lead AI or ML Engineer",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Gurugram",
-   "posted": "2026-12-22",
-   "url": "https://careers.unitedhealthgroup.com/job/gurgaon/lead-ai-or-ml-engineer/34088/104947022496",
-   "exp": [
-    12,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "Generative AI",
-     "NLP",
-     "Deep learning",
-     "Optimisation",
-     "Python"
-    ],
-    "needs": [
-     "12+ years of software engineering experience",
-     "5+ years of hands-on experience building AI/ML solutions, including LLMs, Generative AI, and traditional ML models",
-     "5+ years of experience with Web and API development"
     ]
    }
   },
