@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-28T22:27+00:00",
+ "updated": "2026-12-29T07:05+00:00",
  "days": 7,
- "count": 75,
- "sources": 16,
+ "count": 53,
+ "sources": 15,
  "items": [
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-29T03:13+00:00",
+   "topic": "agents",
+   "title": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
+   "url": "https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines",
+   "sum": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines"
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-29T03:12+00:00",
+   "topic": "agents",
+   "title": "Eval Engineering Skill: Build Evals From Repo Context and Traces",
+   "url": "https://www.langchain.com/blog/towards-automating-eval-engineering",
+   "sum": "LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks."
+  },
   {
    "src": "TechCrunch",
    "ab": "TC",
@@ -386,6 +404,15 @@
    "sum": "Vercel AI Gateway batch processing is now in beta with zero payload storage and drop-in support for AI SDK, Anthropic Messages, and OpenAI Batch APIs."
   },
   {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-22T16:48+00:00",
+   "topic": "agents",
+   "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+   "sum": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores."
+  },
+  {
    "src": "GitHub",
    "ab": "GH",
    "at": "2026-12-22T16:00+00:00",
@@ -458,233 +485,6 @@
    "url": "https://vercel.com/changelog/seedance-2-6-flash-now-available-on-ai-gateway",
    "sum": "Generate video with ByteDance's Seedance 2.6 Flash through Vercel AI Gateway with one API key: no provider account, spend tracking, and request traces.",
    "also": "Vercel"
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-21T21:20+00:00",
-   "topic": "agents",
-   "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-   "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
-   "sum": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore."
-  },
-  {
-   "src": "Latent Space",
-   "ab": "LS",
-   "at": "2026-12-21T19:58+00:00",
-   "topic": "agents",
-   "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-   "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
-   "sum": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans"
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-21T19:48+00:00",
-   "topic": "agents",
-   "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-   "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-   "sum": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle.",
-   "also": "AWS"
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-21T19:01+00:00",
-   "topic": "infer",
-   "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
-   "sum": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4."
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-21T19:00+00:00",
-   "topic": "tools",
-   "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
-   "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
-   "sum": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier."
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-21T18:57+00:00",
-   "topic": "infer",
-   "title": "Cyber security LLM training and long-context inference at TrendAI",
-   "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
-   "sum": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-12-21T18:12+00:00",
-   "topic": "infer",
-   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters Team Article Published December 21, 2026 Upvote 88 +82 xx tugot17 Follow LiquidAI Leonie Monigatti…"
-  },
-  {
-   "src": "GitHub",
-   "ab": "GH",
-   "at": "2026-12-21T17:30+00:00",
-   "topic": "tools",
-   "title": "Highlights from Git 2.98",
-   "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-   "sum": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-12-21T17:08+00:00",
-   "topic": "agents",
-   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano Enterprise + Article Published December 21, 2026 Upvote 53 +47 Oluwaseun Doherty…"
-  },
-  {
-   "src": "Meta Engineering",
-   "ab": "M",
-   "at": "2026-12-21T17:00+00:00",
-   "topic": "tools",
-   "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
-   "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
-   "sum": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection."
-  },
-  {
-   "src": "Google",
-   "ab": "G",
-   "at": "2026-12-21T16:00+00:00",
-   "topic": "tools",
-   "title": "70 of our most helpful tips and prompts of 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-   "sum": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
-  },
-  {
-   "src": "GitHub",
-   "ab": "GH",
-   "at": "2026-12-21T16:00+00:00",
-   "topic": "agents",
-   "title": "These are the Copilot skills GitHub employees use every day",
-   "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-   "sum": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-21T14:00+00:00",
-   "topic": "tools",
-   "title": "Introducing OpenAI Voyager",
-   "url": "https://openai.com/index/voyager",
-   "sum": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-12-21T12:00+00:00",
-   "topic": "agents",
-   "title": "How AI is changing AI research",
-   "url": "https://www.anthropic.com/research/ai-changing-ai-research",
-   "sum": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated."
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-12-21T12:00+00:00",
-   "topic": "models",
-   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "sum": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards."
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-12-21T12:00+00:00",
-   "topic": "research",
-   "title": "Sharing our current approach to aligning Claude",
-   "url": "https://www.anthropic.com/research/aligning-claude",
-   "sum": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations."
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-12-21T12:00+00:00",
-   "topic": "research",
-   "title": "Piloting a speed limit on AI self-improvement",
-   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-   "sum": "What we learned from holding a new frontier model back from capabilities research for 14 days."
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-12-21T12:00+00:00",
-   "topic": "models",
-   "title": "Turn ideas into physical objects with Claude 3D Builds",
-   "url": "https://claude.com/resources/articles/claude-3d-builds",
-   "sum": "Go from idea to 3D model with Claude 3D Builds, now in beta."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-21T06:00+00:00",
-   "topic": "models",
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "url": "https://openai.com/index/gpt-ada-physics",
-   "sum": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-21T00:00+00:00",
-   "topic": "prod",
-   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "sum": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-21T00:00+00:00",
-   "topic": "research",
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "sum": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-12-21T00:00+00:00",
-   "topic": "tools",
-   "title": "GPT-Live 1.2 now available on AI Gateway",
-   "url": "https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway",
-   "sum": "Run OpenAI's GPT-Live 1.2 voice sessions through Vercel AI Gateway with one API key: speech eagerness control, per-second billing, and usage on every session."
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-12-21T00:00+00:00",
-   "topic": "tools",
-   "title": "SubQ Savant 1.5 now available on AI Gateway",
-   "url": "https://vercel.com/changelog/subq-savant-1-5-now-available-on-ai-gateway",
-   "sum": "Call SubQ Savant 1.5 through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and traces on every request."
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-12-21T00:00+00:00",
-   "topic": "tools",
-   "title": "Deepgram now available on AI Gateway",
-   "url": "https://vercel.com/changelog/deepgram-now-available-on-ai-gateway",
-   "sum": "Call Deepgram speech-to-text and text-to-speech, including streaming, through Vercel AI Gateway with one API key, no provider account, and spend tracking."
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-12-21T00:00+00:00",
-   "topic": "models",
-   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 now available on AI Gateway",
-   "url": "https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway",
-   "sum": "Call Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 through Vercel AI Gateway with one API key: adaptive thinking, effort from low to max, and model fallbacks.",
-   "also": "AWS"
   }
  ]
 }
