@@ -1,19 +1,50 @@
 {
  "updated": "2026-12-29",
- "updated_at": "2026-12-29T15:23:01+00:00",
+ "updated_at": "2026-12-29T20:37:34+00:00",
  "sources": 106,
- "failed_sources": 38,
+ "failed_sources": 23,
  "days": 7,
- "count": 16,
+ "count": 23,
  "jobs": [
+  {
+   "title": "Data Scientist",
+   "company": "PayPal",
+   "location": "2 locations in India",
+   "posted": "2026-12-29",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Data-Scientist_R0137569",
+   "jd": {},
+   "exp_from": "none"
+  },
+  {
+   "title": "AI Model Optimization Engineer",
+   "company": "Intel",
+   "location": "Bengaluru",
+   "posted": "2026-12-29",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0290481-1",
+   "jd": {},
+   "exp_from": "none"
+  },
   {
    "title": "Data Scientist, International Seller Services",
    "company": "Amazon",
    "location": "Bengaluru",
    "posted": "2026-12-29",
    "url": "https://www.amazon.jobs/en/jobs/10637635/data-scientist-international-seller-services",
+   "exp_from": "none",
+   "jd": {}
+  },
+  {
+   "title": "Staff Machine Learning Engineer",
+   "company": "PayPal",
+   "location": "2 locations in India",
+   "posted": "2026-12-28",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Staff-Machine-Learning-Engineer_R0139559-1",
    "jd": {},
-   "exp_from": "none"
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "title"
   },
   {
    "title": "Senior AI/ML Engineer",
@@ -97,6 +128,15 @@
    }
   },
   {
+   "title": "AI Platform Engineer/ LLM",
+   "company": "Fractal Analytics",
+   "location": "5 locations in India",
+   "posted": "2026-12-28",
+   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/Mumbai/AI-Platform-Engineer--LLM_SR-49744",
+   "jd": {},
+   "exp_from": "none"
+  },
+  {
    "title": "Manager – AI Engineering FDE Lead",
    "company": "Tredence",
    "location": "Bengaluru",
@@ -134,6 +174,19 @@
    ],
    "exp_from": "title",
    "jd": {}
+  },
+  {
+   "title": "Staff Data Scientist",
+   "company": "PayPal",
+   "location": "Chennai",
+   "posted": "2026-12-24",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Staff-Data-Scientist_R0138621",
+   "jd": {},
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "title"
   },
   {
    "title": "Data Scientist II, AWS - Quick",
@@ -232,6 +285,32 @@
      "Experience with Generative AI (e.g. (LLMs), diffusion models), development workflows and use cases."
     ]
    }
+  },
+  {
+   "title": "AI/ML Technical Architect/Senior Technical Architect",
+   "company": "Salesforce",
+   "location": "Bengaluru",
+   "posted": "2026-12-22",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
+   "jd": {},
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "title"
+  },
+  {
+   "title": "Sr Data Scientist",
+   "company": "PayPal",
+   "location": "Bengaluru",
+   "posted": "2026-12-22",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Data-Scientist_R0139187",
+   "jd": {},
+   "exp": [
+    5,
+    null
+   ],
+   "exp_from": "title"
   },
   {
    "title": "Applied Scientist II - Machine Learning",
