@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28",
- "updated_at": "2026-12-28T22:56:55+00:00",
+ "updated": "2026-12-29",
+ "updated_at": "2026-12-29T07:34:30+00:00",
  "sources": 106,
- "failed_sources": 36,
+ "failed_sources": 37,
  "days": 7,
- "count": 25,
+ "count": 17,
  "jobs": [
   {
    "title": "Senior AI/ML Engineer",
@@ -84,26 +84,6 @@
      "Bachelor's degree in Computer Science, Engineering, Data Science, or related field",
      "10+ years of hands-on software engineering experience in deploying distributed systems and cloud-native solutions",
      "9+ years of experience operating in a consulting or advisory capacity, including structuring ambiguous problems, developing solution recommendations, and delivering…"
-    ]
-   }
-  },
-  {
-   "title": "Associate - Data Scientist",
-   "company": "JPMorgan Chase",
-   "location": "Mumbai",
-   "posted": "2026-12-28",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819436",
-   "exp": [
-    4,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "LLMs",
-     "Agents",
-     "Python",
-     "Statistics"
     ]
    }
   },
@@ -347,193 +327,6 @@
     "needs": [
      "Must-Have Skills 3+ years taking ML models to production, not only building them.",
      "2+ years leading engineers in client-facing delivery."
-    ]
-   }
-  },
-  {
-   "title": "Lead AI/ML Engineer",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Bengaluru",
-   "posted": "2026-12-21",
-   "url": "https://careers.unitedhealthgroup.com/job/bengaluru/lead-ai-ml-engineer/34088/104906142528",
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Azure",
-     "LLMs",
-     "Agents",
-     "AWS",
-     "Vector databases",
-     "Fine-tuning"
-    ],
-    "needs": [
-     "8+ years of software, full-stack, data, ML, or AI engineering experience, with deep hands-on backend, front-end, and AI/GenAI delivery, including production ownership at…",
-     "Agentic frameworks: deep experience with LangGraph, Semantic Kernel, LangChain, AutoGen, OpenAI Agents SDK, or comparable, plus MCP or similar tool-integration patterns…",
-     "Front-end architecture: Knowledge of setting React/TypeScript architecture and component standards, state management, performance, and accessibility (WCAG) for…"
-    ]
-   }
-  },
-  {
-   "title": "Data Analytics Manager (AI Engineer)",
-   "company": "Microsoft",
-   "location": "Bengaluru, Hyderabad",
-   "posted": "2026-12-21",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138275",
-   "exp": [
-    4,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Azure",
-     "Python",
-     "LLMs",
-     "RAG",
-     "Agents"
-    ],
-    "needs": [
-     "Required Bachelor's degree in Computer Science, Engineering, Data Science or a related field, and 4+ years of technical engineering experience coding in Python, C# or…",
-     "6+ years of technical engineering experience, including 2+ years in AI or machine learning engineering."
-    ]
-   }
-  },
-  {
-   "title": "AI Engineer",
-   "company": "Mercedes-Benz R&D India",
-   "location": "Bengaluru",
-   "posted": "2026-12-21",
-   "url": "https://jobs.mercedes-benz.com/ai-engineer-252679-MER0004BXV",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Azure",
-     "LLMs",
-     "Agents",
-     "Databricks",
-     "RAG",
-     "Vector databases"
-    ],
-    "needs": [
-     "Experience with Databricks (Mosaic AI, Vector Search, MLflow) or Azure AI Foundry / Copilot Studio.",
-     "Experience with MCP servers, agent-to-agent protocols and enterprise agent platforms.",
-     "Knowledge of fine-tuning, model distillation and small language models."
-    ]
-   }
-  },
-  {
-   "title": "AI Engineer",
-   "company": "Mercedes-Benz R&D India",
-   "location": "Bengaluru",
-   "posted": "2026-12-21",
-   "url": "https://jobs.mercedes-benz.com/ai-engineer-252676-MER0004BXV",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Azure",
-     "LLMs",
-     "Agents",
-     "Databricks",
-     "RAG",
-     "Vector databases"
-    ],
-    "needs": [
-     "Experience with Databricks (Mosaic AI, Vector Search, MLflow) or Azure AI Foundry / Copilot Studio.",
-     "Experience with MCP servers, agent-to-agent protocols and enterprise agent platforms.",
-     "Knowledge of fine-tuning, model distillation and small language models."
-    ]
-   }
-  },
-  {
-   "title": "AI Engineer",
-   "company": "Mercedes-Benz R&D India",
-   "location": "Bengaluru",
-   "posted": "2026-12-21",
-   "url": "https://jobs.mercedes-benz.com/ai-engineer-252675-MER0004BXV",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Azure",
-     "LLMs",
-     "Agents",
-     "Databricks",
-     "RAG",
-     "Vector databases"
-    ],
-    "needs": [
-     "Experience with Databricks (Mosaic AI, Vector Search, MLflow) or Azure AI Foundry / Copilot Studio.",
-     "Experience with MCP servers, agent-to-agent protocols and enterprise agent platforms.",
-     "Knowledge of fine-tuning, model distillation and small language models."
-    ]
-   }
-  },
-  {
-   "title": "Data Scientist Lead - Agentic Solutions",
-   "company": "JPMorgan Chase",
-   "location": "Bengaluru",
-   "posted": "2026-12-21",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818678",
-   "exp": [
-    7,
-    null
-   ],
-   "exp_from": "title",
-   "jd": {
-    "skills": [
-     "Agents",
-     "AWS",
-     "LangChain",
-     "LLMs",
-     "Python",
-     "Kubernetes"
-    ],
-    "needs": [
-     "BE/B. Tech, ME/MS or PhD degree in Computer Science, or Machine learning related field.",
-     "Strong hands-on skills in Python, Pydantic, FastAPI, LangGraph, and Vector Databases for building RAG based AI agent solutions integrating with multi-agent orchestration…",
-     "Experience with LLMs integration, prompt/context engineering, AI Agent frameworks like Langchain/LangGraph, Autogen, MCPs, A2A."
-    ]
-   }
-  },
-  {
-   "title": "Senior AI Architect",
-   "company": "EXL",
-   "location": "Noida",
-   "posted": "2026-12-21",
-   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23931",
-   "exp": [
-    15,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Azure",
-     "AWS",
-     "Agents",
-     "Vector databases",
-     "SQL",
-     "Kubernetes"
-    ],
-    "needs": [
-     "Deep hands-on experience implementing and executing agentic AI projects in production (agent frameworks such as LangGraph, AutoGen, CrewAI, Semantic Kernel; MCP and…",
-     "Hands-on work with RDBMS (Oracle, SQL Server, PostgreSQL) and NoSQL databases (MongoDB, Cosmos DB, DynamoDB, Cassandra), plus vector databases.",
-     "Strong domain knowledge of at least one healthcare segment: provider, payer, or life sciences, and working knowledge of the others."
     ]
    }
   }
