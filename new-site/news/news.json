@@ -1,9 +1,90 @@
 {
- "updated": "2026-12-29T07:05+00:00",
+ "updated": "2026-12-29T19:57+00:00",
  "days": 7,
- "count": 53,
+ "count": 60,
  "sources": 15,
  "items": [
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-29T17:45+00:00",
+   "topic": "agents",
+   "title": "What classic machine learning finds in your eval scores",
+   "url": "https://www.langchain.com/blog/machine-learning-eval-scores",
+   "sum": "Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-29T17:40+00:00",
+   "topic": "agents",
+   "title": "How we built raven-1 to evaluate million-token agent trajectories",
+   "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+   "sum": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-29T16:52+00:00",
+   "topic": "agents",
+   "title": "Reuse Layer: What compounds when AI engineers leave the room",
+   "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+   "sum": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-29T16:50+00:00",
+   "topic": "agents",
+   "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+   "sum": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in."
+  },
+  {
+   "src": "GitHub",
+   "ab": "GH",
+   "at": "2026-12-29T16:00+00:00",
+   "topic": "agents",
+   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+   "sum": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-29T16:00+00:00",
+   "topic": "agents",
+   "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+   "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+   "sum": "Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend."
+  },
+  {
+   "src": "TechCrunch",
+   "ab": "TC",
+   "at": "2026-12-29T15:45+00:00",
+   "topic": "tools",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "sum": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
+  },
+  {
+   "src": "Google",
+   "ab": "G",
+   "at": "2026-12-29T15:00+00:00",
+   "topic": "models",
+   "title": "60 of our biggest announcements in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "sum": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more."
+  },
+  {
+   "src": "Google",
+   "ab": "G",
+   "at": "2026-12-29T15:00+00:00",
+   "topic": "models",
+   "title": "The latest AI news we announced in December 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "sum": "Read Google's December 2026 AI news, featuring the efficient Gemini Helium model and Gemini Titanium cyber defense. See what's new."
+  },
   {
    "src": "LangChain",
    "ab": "LC",
@@ -144,15 +225,6 @@
    "ab": "LC",
    "at": "2026-12-26T00:14+00:00",
    "topic": "agents",
-   "title": "What classic machine learning finds in your eval scores",
-   "url": "https://www.langchain.com/blog/machine-learning-eval-scores",
-   "sum": "Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-26T00:14+00:00",
-   "topic": "agents",
    "title": "How current models misbehave",
    "url": "https://www.langchain.com/blog/how-current-models-misbehave",
    "sum": "We ran 13 models through four realistic agent scenarios and recorded when they used a teammate's credentials or money, and when their reports left it out."
@@ -174,15 +246,6 @@
    "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
    "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
    "sum": "GLM 5.4, Z.ai's flagship coding and agentic model, is now in Vercel Token Pass: up to $25 of monthly usage for $5/month, or $50 on Token Pass Plus, with ZDR."
-  },
-  {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-24T10:54+00:00",
-   "topic": "tools",
-   "title": "Coforge Rolls Out AI Context Layer Built Specifically for Banks",
-   "url": "https://analyticsindiamag.com/ai-news/coforge-launches-lexicon-knowledge-layer-for-ai-systems-in-banking",
-   "sum": "Coforge's Lexicon uses a knowledge graph built on the Banking Industry Architecture Network and Financial Industry Business Ontology."
   },
   {
    "src": "Vercel",
