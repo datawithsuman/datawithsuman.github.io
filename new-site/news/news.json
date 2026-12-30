@@ -1,17 +1,62 @@
 {
- "updated": "2026-12-30T06:23+00:00",
+ "updated": "2026-12-30T19:30+00:00",
  "days": 7,
- "count": 41,
- "sources": 15,
+ "count": 44,
+ "sources": 16,
  "items": [
   {
    "src": "LangChain",
    "ab": "LC",
-   "at": "2026-12-29T20:05+00:00",
+   "at": "2026-12-30T18:09+00:00",
    "topic": "agents",
    "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
    "url": "https://www.langchain.com/blog/engineering-leaders-roi",
    "sum": "Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-30T16:32+00:00",
+   "topic": "tools",
+   "title": "Dropbox transforms product launch process with AWS Quick",
+   "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+   "sum": "Learn how Dropbox used AWS Quick to automate product launch readiness."
+  },
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-30T16:30+00:00",
+   "topic": "agents",
+   "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+   "sum": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon."
+  },
+  {
+   "src": "GitHub",
+   "ab": "GH",
+   "at": "2026-12-30T16:00+00:00",
+   "topic": "agents",
+   "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+   "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "sum": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork."
+  },
+  {
+   "src": "Analytics India Mag",
+   "ab": "AIM",
+   "at": "2026-12-30T10:35+00:00",
+   "topic": "agents",
+   "title": "Instead of QA Team, Eternal Builds AI Agent for Zomato, Blinkit App Checks",
+   "url": "https://analyticsindiamag.com/ai-news/eternal-builds-ai-agent-to-test-zomato-blinkit-apps-without-a-qa-team",
+   "sum": "Eternal's Aspida works through three components: an AI agent that interacts with the app, a memory layer that records its screens and navigation paths, and a"
+  },
+  {
+   "src": "The Verge",
+   "ab": "VG",
+   "at": "2026-12-30T06:00-05:00",
+   "topic": "tools",
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "sum": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos."
   },
   {
    "src": "LangChain",
@@ -119,7 +164,8 @@
    "topic": "agents",
    "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
    "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-   "sum": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore."
+   "sum": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore.",
+   "also": "AWS"
   },
   {
    "src": "AWS",
@@ -176,15 +222,6 @@
    "sum": "The models support 75 languages and run directly on smartphones, desktops, and web browsers without relying on cloud infrastructure."
   },
   {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-28T06:46+00:00",
-   "topic": "tools",
-   "title": "NVIDIA Backs L&T’s Plan to Build Gigawatt-Scale AI Factory in India",
-   "url": "https://analyticsindiamag.com/ai-news/lts-ltn-compute-plans-gigawatt-scale-ai-factory-in-india-backed-by-nvidia",
-   "sum": "The announcement follows NVIDIA's ₹218.6 crore investment in LTN, through which the US-based chipmaker acquired a 14.04% stake in the company."
-  },
-  {
    "src": "Google DeepMind",
    "ab": "GDM",
    "at": "2026-12-27T14:50+00:00",
@@ -192,15 +229,6 @@
    "title": "Dedicated cryptanalysis safeguards for Gemini",
    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
    "sum": "Modern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure."
-  },
-  {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-27T01:30+00:00",
-   "topic": "agents",
-   "title": "What 1,214 Approach Notes Reveal About How Indian Developers Build AI Apps",
-   "url": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-ai-apps-developers-built",
-   "sum": "Code Kitchen 2026 audition notes show Firestore as the default database, scheduled jobs in half of designs, retrieval in a quarter and agents in one in twenty."
   },
   {
    "src": "Vercel",
