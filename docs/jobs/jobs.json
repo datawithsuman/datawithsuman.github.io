@@ -1,11 +1,37 @@
 {
  "updated": "2026-12-30",
- "updated_at": "2026-12-30T06:59:35+00:00",
+ "updated_at": "2026-12-30T14:43:08+00:00",
  "sources": 106,
  "failed_sources": 38,
  "days": 7,
  "count": 16,
  "jobs": [
+  {
+   "title": "Senior Manager - Applied Science",
+   "company": "Swiggy",
+   "location": "Bengaluru",
+   "posted": "2026-12-30",
+   "url": "https://jobs.smartrecruiters.com/swiggy/6000000001675976",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "MLOps",
+     "Recommender systems",
+     "Time series",
+     "Optimisation",
+     "Generative AI"
+    ],
+    "needs": [
+     "Experience: 10+ years of hands-on experience in Data Science, Applied Science or a Machine Learning-focused role.",
+     "2+ years of experience in a formal leadership capacity, managing and mentoring data scientists ."
+    ]
+   },
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd"
+  },
   {
    "title": "Data Scientist",
    "company": "PayPal",
@@ -45,33 +71,6 @@
     null
    ],
    "exp_from": "title"
-  },
-  {
-   "title": "Senior AI/ML Engineer",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Bengaluru",
-   "posted": "2026-12-28",
-   "url": "https://careers.unitedhealthgroup.com/job/bengaluru/senior-ai-ml-engineer/34088/100749573392",
-   "exp": [
-    10,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Fine-tuning",
-     "LLMs",
-     "Vector databases",
-     "Optimisation",
-     "NLP",
-     "Transformers"
-    ],
-    "needs": [
-     "Graduate degree or equivalent experience",
-     "PhD or Master's degree in computer science, Machine Learning, or related field",
-     "10+ years of experience in applied AI/ML with statistics, with a Solid track record of delivering production-grade models"
-    ]
-   }
   },
   {
    "title": "Senior Director AI or ML Engineering",
