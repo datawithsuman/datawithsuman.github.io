@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "updated_at": "2026-12-30T14:43:08+00:00",
+ "updated_at": "2026-12-30T19:51:00+00:00",
  "sources": 106,
  "failed_sources": 38,
  "days": 7,
@@ -12,6 +12,11 @@
    "location": "Bengaluru",
    "posted": "2026-12-30",
    "url": "https://jobs.smartrecruiters.com/swiggy/6000000001675976",
+   "exp": [
+    10,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Statistics",
@@ -25,12 +30,7 @@
      "Experience: 10+ years of hands-on experience in Data Science, Applied Science or a Machine Learning-focused role.",
      "2+ years of experience in a formal leadership capacity, managing and mentoring data scientists ."
     ]
-   },
-   "exp": [
-    10,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Data Scientist",
