@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29",
- "updated_at": "2026-12-29T20:37:34+00:00",
+ "updated": "2026-12-30",
+ "updated_at": "2026-12-30T06:59:35+00:00",
  "sources": 106,
- "failed_sources": 23,
+ "failed_sources": 38,
  "days": 7,
- "count": 23,
+ "count": 16,
  "jobs": [
   {
    "title": "Data Scientist",
@@ -70,33 +70,6 @@
      "Graduate degree or equivalent experience",
      "PhD or Master's degree in computer science, Machine Learning, or related field",
      "10+ years of experience in applied AI/ML with statistics, with a Solid track record of delivering production-grade models"
-    ]
-   }
-  },
-  {
-   "title": "Senior Data Scientist",
-   "company": "Optum (UnitedHealth Group)",
-   "location": "Gurugram",
-   "posted": "2026-12-28",
-   "url": "https://careers.unitedhealthgroup.com/job/gurgaon/senior-data-scientist/34088/105157358208",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "title",
-   "jd": {
-    "skills": [
-     "Azure",
-     "LLMs",
-     "Generative AI",
-     "Python",
-     "RAG",
-     "SQL"
-    ],
-    "needs": [
-     "Bachelor's or Master's degree in Computer Science, Data Science, Engineering, Mathematics, or a related field",
-     "Relevant hands-on experience delivering data engineering, analytics, or AI/ML solutions",
-     "Hands-on experience in data engineering, ETL/ELT development, and data transformation"
     ]
    }
   },
@@ -285,86 +258,6 @@
      "Experience with Generative AI (e.g. (LLMs), diffusion models), development workflows and use cases."
     ]
    }
-  },
-  {
-   "title": "AI/ML Technical Architect/Senior Technical Architect",
-   "company": "Salesforce",
-   "location": "Bengaluru",
-   "posted": "2026-12-22",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
-   "jd": {},
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "title"
-  },
-  {
-   "title": "Sr Data Scientist",
-   "company": "PayPal",
-   "location": "Bengaluru",
-   "posted": "2026-12-22",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Data-Scientist_R0139187",
-   "jd": {},
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "title"
-  },
-  {
-   "title": "Applied Scientist II - Machine Learning",
-   "company": "Microsoft",
-   "location": "Hyderabad",
-   "posted": "2026-12-22",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557045191",
-   "exp": [
-    2,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Statistics",
-     "Python",
-     "MLOps"
-    ],
-    "needs": [
-     "Bachelor's Degree in Statistics, Econometrics, Computer Science, Electrical or Computer Engineering, or related field AND 2+ years related experience (e.g., statistics…",
-     "OR Master's Degree in Statistics, Econometrics, Computer Science, Electrical or Computer Engineering, or related field AND 1+ year(s) related experience (e.g.…"
-    ]
-   }
-  },
-  {
-   "title": "ML System Software Engineer",
-   "company": "Apple",
-   "location": "Bengaluru",
-   "posted": "2026-12-22",
-   "url": "https://jobs.apple.com/en-in/details/200702422/ml-system-software-engineer",
-   "exp_from": "none",
-   "jd": {}
-  },
-  {
-   "title": "Applied Scientist I, Prime Video Experiences Technology",
-   "company": "Amazon",
-   "location": "Bengaluru",
-   "posted": "2026-12-22",
-   "url": "https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology",
-   "exp": [
-    0,
-    2
-   ],
-   "exp_from": "title",
-   "jd": {}
-  },
-  {
-   "title": "Applied Scientist II, Prime Video X-Ray",
-   "company": "Amazon",
-   "location": "Bengaluru",
-   "posted": "2026-12-22",
-   "url": "https://www.amazon.jobs/en/jobs/10635076/applied-scientist-ii-prime-video-x-ray",
-   "exp_from": "none",
-   "jd": {}
   }
  ]
 }
