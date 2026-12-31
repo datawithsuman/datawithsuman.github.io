@@ -1,9 +1,18 @@
 {
- "updated": "2026-12-31T06:19+00:00",
+ "updated": "2026-12-31T19:49+00:00",
  "days": 7,
- "count": 35,
- "sources": 12,
+ "count": 37,
+ "sources": 13,
  "items": [
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-31T17:56+00:00",
+   "topic": "tools",
+   "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+   "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+   "sum": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space."
+  },
   {
    "src": "AWS",
    "ab": "AWS",
@@ -84,6 +93,15 @@
    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
    "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
    "sum": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos."
+  },
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-12-30T00:00+00:00",
+   "topic": "agents",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data Published December 30, 2026 Update on GitHub Upvote - shaun smith evalstate Foll…"
   },
   {
    "src": "LangChain",
