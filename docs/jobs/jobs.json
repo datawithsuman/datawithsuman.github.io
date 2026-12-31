@@ -1,11 +1,37 @@
 {
- "updated": "2026-12-30",
- "updated_at": "2026-12-30T19:51:00+00:00",
+ "updated": "2026-12-31",
+ "updated_at": "2026-12-31T07:01:41+00:00",
  "sources": 106,
  "failed_sources": 38,
  "days": 7,
- "count": 16,
+ "count": 15,
  "jobs": [
+  {
+   "title": "IN_RBIN_Assistant Manager - BidP1/TEF4_Data Scientist",
+   "company": "Bosch",
+   "location": "India",
+   "posted": "2026-12-31",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169491009",
+   "jd": {
+    "skills": [
+     "Statistics",
+     "Python",
+     "Generative AI",
+     "Agents",
+     "Optimisation",
+     "C++"
+    ],
+    "needs": [
+     "Knowledge and experience in statistical and data mining techniques: GLM/Regression, Random",
+     "Experience in visualizing/presenting data for stakeholders: Power BI, Tableau, Power Point."
+    ]
+   },
+   "exp": [
+    7,
+    null
+   ],
+   "exp_from": "title"
+  },
   {
    "title": "Senior Manager - Applied Science",
    "company": "Swiggy",
@@ -181,59 +207,6 @@
    ],
    "exp_from": "title",
    "jd": {}
-  },
-  {
-   "title": "Senior AI Engineer",
-   "company": "Microsoft",
-   "location": "Bengaluru",
-   "posted": "2026-12-23",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140203",
-   "exp": [
-    6,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Azure",
-     "Agents",
-     "Python",
-     "Databricks",
-     "LLMs",
-     "RAG"
-    ],
-    "needs": [
-     "Bachelor's degree in Computer Science or a related field and 6+ years of software, data or ML engineering experience, or a Master's degree or equivalent.",
-     "5+ years building and shipping LLM applications in production: RAG, tool calling and agent orchestration."
-    ]
-   }
-  },
-  {
-   "title": "Lead Software Engineer - Full Stack/AI Engineer",
-   "company": "JPMorgan Chase",
-   "location": "Bengaluru",
-   "posted": "2026-12-23",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819225",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "jd",
-   "jd": {
-    "skills": [
-     "Agents",
-     "Generative AI",
-     "Python",
-     "SQL",
-     "AWS",
-     "Databricks"
-    ],
-    "needs": [
-     "Formal training or certification on software engineering concepts and 5+ years applied experience",
-     "Strong hands-on software engineering experience building production-grade full-stack applications.",
-     "Strong backend development and REST/API integration experience, with proficiency in Python and/or Java."
-    ]
-   }
   },
   {
    "title": "Data and AI Engineer",
