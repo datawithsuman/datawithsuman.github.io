@@ -1,10 +1,10 @@
 {
  "updated": "2026-12-31",
- "updated_at": "2026-12-31T07:01:41+00:00",
+ "updated_at": "2026-12-31T14:52:19+00:00",
  "sources": 106,
- "failed_sources": 38,
+ "failed_sources": 37,
  "days": 7,
- "count": 15,
+ "count": 14,
  "jobs": [
   {
    "title": "IN_RBIN_Assistant Manager - BidP1/TEF4_Data Scientist",
@@ -12,6 +12,11 @@
    "location": "India",
    "posted": "2026-12-31",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169491009",
+   "exp": [
+    7,
+    null
+   ],
+   "exp_from": "title",
    "jd": {
     "skills": [
      "Statistics",
@@ -25,12 +30,7 @@
      "Knowledge and experience in statistical and data mining techniques: GLM/Regression, Random",
      "Experience in visualizing/presenting data for stakeholders: Power BI, Tableau, Power Point."
     ]
-   },
-   "exp": [
-    7,
-    null
-   ],
-   "exp_from": "title"
+   }
   },
   {
    "title": "Senior Manager - Applied Science",
@@ -207,29 +207,6 @@
    ],
    "exp_from": "title",
    "jd": {}
-  },
-  {
-   "title": "Data and AI Engineer",
-   "company": "Google",
-   "location": "Bengaluru, Hyderabad",
-   "posted": "2026-12-23",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/88935756050899654",
-   "exp_from": "none",
-   "jd": {
-    "skills": [
-     "GCP",
-     "LLMs",
-     "SQL",
-     "TensorFlow",
-     "Generative AI",
-     "NLP"
-    ],
-    "needs": [
-     "Bachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience",
-     "Experience in cloud-native architectures, enterprise solutions architecting, consulting, or technical pre-sales solution-selling roles, including experience in software…",
-     "Experience with Generative AI (e.g. (LLMs), diffusion models), development workflows and use cases."
-    ]
-   }
   }
  ]
 }
