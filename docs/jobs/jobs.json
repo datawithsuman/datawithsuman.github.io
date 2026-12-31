@@ -1,10 +1,10 @@
 {
  "updated": "2026-12-31",
- "updated_at": "2026-12-31T14:52:19+00:00",
+ "updated_at": "2026-12-31T20:13:56+00:00",
  "sources": 106,
  "failed_sources": 37,
  "days": 7,
- "count": 14,
+ "count": 13,
  "jobs": [
   {
    "title": "IN_RBIN_Assistant Manager - BidP1/TEF4_Data Scientist",
@@ -68,15 +68,6 @@
    "exp_from": "none"
   },
   {
-   "title": "AI Model Optimization Engineer",
-   "company": "Intel",
-   "location": "Bengaluru",
-   "posted": "2026-12-29",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0290481-1",
-   "jd": {},
-   "exp_from": "none"
-  },
-  {
    "title": "Data Scientist, International Seller Services",
    "company": "Amazon",
    "location": "Bengaluru",
@@ -131,8 +122,8 @@
    "location": "5 locations in India",
    "posted": "2026-12-28",
    "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/Mumbai/AI-Platform-Engineer--LLM_SR-49744",
-   "jd": {},
-   "exp_from": "none"
+   "exp_from": "none",
+   "jd": {}
   },
   {
    "title": "Manager – AI Engineering FDE Lead",
