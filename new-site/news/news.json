@@ -1,9 +1,36 @@
 {
- "updated": "2026-12-30T19:30+00:00",
+ "updated": "2026-12-31T06:19+00:00",
  "days": 7,
- "count": 44,
- "sources": 16,
+ "count": 35,
+ "sources": 12,
  "items": [
+  {
+   "src": "AWS",
+   "ab": "AWS",
+   "at": "2026-12-30T23:30+00:00",
+   "topic": "infer",
+   "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+   "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+   "sum": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2026-12-30T23:23+00:00",
+   "topic": "tools",
+   "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+   "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+   "sum": "Kimi 3.2 flash available on Zero Data retention via audited ZDR on Vercel ai gateway that goes beyond provider attested ZDR"
+  },
+  {
+   "src": "Latent Space",
+   "ab": "LS",
+   "at": "2026-12-30T22:45+00:00",
+   "topic": "agents",
+   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+   "sum": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own"
+  },
   {
    "src": "LangChain",
    "ab": "LC",
@@ -213,15 +240,6 @@
    "sum": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time."
   },
   {
-   "src": "Analytics India Mag",
-   "ab": "AIM",
-   "at": "2026-12-28T08:57+00:00",
-   "topic": "models",
-   "title": "Telegram Just Open-Sourced a Family of Tiny Speech Models",
-   "url": "https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models",
-   "sum": "The models support 75 languages and run directly on smartphones, desktops, and web browsers without relying on cloud infrastructure."
-  },
-  {
    "src": "Google DeepMind",
    "ab": "GDM",
    "at": "2026-12-27T14:50+00:00",
@@ -301,106 +319,6 @@
    "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
    "sum": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code."
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-23T23:54+00:00",
-   "topic": "tools",
-   "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
-   "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
-   "sum": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick."
-  },
-  {
-   "src": "Cloudflare",
-   "ab": "CF",
-   "at": "2026-12-23T20:11+00:00",
-   "topic": "infer",
-   "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
-   "url": "https://blog.cloudflare.com/tepd-disaggregation/",
-   "sum": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput."
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-23T16:21+00:00",
-   "topic": "agents",
-   "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
-   "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
-   "sum": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat.",
-   "also": "AWS"
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-12-23T15:39+00:00",
-   "topic": "agents",
-   "title": "MCP Observability now shows response sizes",
-   "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
-   "sum": "MCP Observability now shows response sizes for each tool and method, so you can find the responses that use the most of an agent's context window."
-  },
-  {
-   "src": "Google Research",
-   "ab": "GR",
-   "at": "2026-12-23T15:21+00:00",
-   "topic": "agents",
-   "title": "Transforming raw NMR spectra into precise molecular structures",
-   "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
-   "sum": "We introduce a scientist-guided AI system that combines rule-based chemistry, 3D machine learning, and Antigravity’s /teamwork multi-agent harness to decode raw NMR spectra into precise molecular structures."
-  },
-  {
-   "src": "Latent Space",
-   "ab": "LS",
-   "at": "2026-12-23T15:00+00:00",
-   "topic": "agents",
-   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-   "url": "https://latent.space/p/openai-agentic-modes/",
-   "sum": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding."
-  },
-  {
-   "src": "Anthropic",
-   "ab": "A",
-   "at": "2026-12-23T12:00+00:00",
-   "topic": "research",
-   "title": "Tools for building a golden library for all of mathematics",
-   "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
-   "sum": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-23T02:13+00:00",
-   "topic": "agents",
-   "title": "How to Build a Company Coding Agent with LangSmith",
-   "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
-   "sum": "A step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human approval."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-23T02:13+00:00",
-   "topic": "agents",
-   "title": "Building Persistent Agents",
-   "url": "https://www.langchain.com/blog/building-persistent-agents",
-   "sum": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-23T00:00+00:00",
-   "topic": "tools",
-   "title": "Animating worlds",
-   "url": "https://openai.com/index/animating-worlds",
-   "sum": "A deeper preview of how artists can use AI to create and refine fully editable animations."
-  },
-  {
-   "src": "OpenAI",
-   "ab": "OAI",
-   "at": "2026-12-23T00:00+00:00",
-   "topic": "agents",
-   "title": "A Sonnet for Another Machine",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-   "sum": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
   }
  ]
 }
