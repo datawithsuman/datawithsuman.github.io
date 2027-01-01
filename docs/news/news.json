@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T19:49+00:00",
+ "updated": "2027-01-01T06:53+00:00",
  "days": 7,
- "count": 37,
+ "count": 34,
  "sources": 13,
  "items": [
   {
@@ -12,6 +12,15 @@
    "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
    "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
    "sum": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-31T00:55+00:00",
+   "topic": "agents",
+   "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+   "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+   "sum": "Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend."
   },
   {
    "src": "AWS",
@@ -41,15 +50,6 @@
    "sum": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own"
   },
   {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-30T18:09+00:00",
-   "topic": "agents",
-   "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
-   "url": "https://www.langchain.com/blog/engineering-leaders-roi",
-   "sum": "Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend."
-  },
-  {
    "src": "AWS",
    "ab": "AWS",
    "at": "2026-12-30T16:32+00:00",
@@ -77,6 +77,24 @@
    "sum": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork."
   },
   {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-30T12:42+00:00",
+   "topic": "agents",
+   "title": "What classic machine learning finds in your eval scores",
+   "url": "https://www.langchain.com/blog/machine-learning-eval-scores",
+   "sum": "Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test."
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-30T12:42+00:00",
+   "topic": "agents",
+   "title": "How we built raven-1 to evaluate million-token agent trajectories",
+   "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+   "sum": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost."
+  },
+  {
    "src": "Analytics India Mag",
    "ab": "AIM",
    "at": "2026-12-30T10:35+00:00",
@@ -101,25 +119,7 @@
    "topic": "agents",
    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
    "url": "https://huggingface.co/blog/agentic-resource-discovery",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data Published December 30, 2026 Update on GitHub Upvote - shaun smith evalstate Foll…"
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-29T17:45+00:00",
-   "topic": "agents",
-   "title": "What classic machine learning finds in your eval scores",
-   "url": "https://www.langchain.com/blog/machine-learning-eval-scores",
-   "sum": "Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-29T17:40+00:00",
-   "topic": "agents",
-   "title": "How we built raven-1 to evaluate million-token agent trajectories",
-   "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
-   "sum": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost."
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data Published December 30, 2026 Update on GitHub Upvote 2 shaun smith evalstate Foll…"
   },
   {
    "src": "AWS",
@@ -158,6 +158,24 @@
    "sum": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
   },
   {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-29T15:15+00:00",
+   "topic": "agents",
+   "title": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
+   "url": "https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines",
+   "sum": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines"
+  },
+  {
+   "src": "LangChain",
+   "ab": "LC",
+   "at": "2026-12-29T15:15+00:00",
+   "topic": "agents",
+   "title": "Eval Engineering Skill: Build Evals From Repo Context and Traces",
+   "url": "https://www.langchain.com/blog/towards-automating-eval-engineering",
+   "sum": "LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks."
+  },
+  {
    "src": "Google",
    "ab": "G",
    "at": "2026-12-29T15:00+00:00",
@@ -174,24 +192,6 @@
    "title": "The latest AI news we announced in December 2026",
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
    "sum": "Read Google's December 2026 AI news, featuring the efficient Gemini Helium model and Gemini Titanium cyber defense. See what's new."
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-29T03:13+00:00",
-   "topic": "agents",
-   "title": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
-   "url": "https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines",
-   "sum": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines"
-  },
-  {
-   "src": "LangChain",
-   "ab": "LC",
-   "at": "2026-12-29T03:12+00:00",
-   "topic": "agents",
-   "title": "Eval Engineering Skill: Build Evals From Repo Context and Traces",
-   "url": "https://www.langchain.com/blog/towards-automating-eval-engineering",
-   "sum": "LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks."
   },
   {
    "src": "TechCrunch",
@@ -310,33 +310,6 @@
    "title": "Kimi K3.2 Flash now available on AI Gateway",
    "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
    "sum": "Call Moonshot AI's Kimi K3.2 Flash through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and request traces."
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-12-24T19:00+00:00",
-   "topic": "agents",
-   "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
-   "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
-   "sum": "GLM 5.4, Z.ai's flagship coding and agentic model, is now in Vercel Token Pass: up to $25 of monthly usage for $5/month, or $50 on Token Pass Plus, with ZDR."
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-12-24T07:00+00:00",
-   "topic": "agents",
-   "title": "Building vgpu, a WebGPU library designed by and for agents",
-   "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
-   "sum": "How vgpu lets coding agents render and test WebGPU shaders in the browser and Node.js, and how their use of the library shaped its API and documentation."
-  },
-  {
-   "src": "AWS",
-   "ab": "AWS",
-   "at": "2026-12-24T01:38+00:00",
-   "topic": "agents",
-   "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-   "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-   "sum": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code."
   }
  ]
 }
