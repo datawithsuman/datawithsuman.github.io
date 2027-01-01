@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31",
- "updated_at": "2026-12-31T20:13:56+00:00",
+ "updated": "2027-01-01",
+ "updated_at": "2027-01-01T07:28:42+00:00",
  "sources": 106,
  "failed_sources": 37,
  "days": 7,
- "count": 13,
+ "count": 9,
  "jobs": [
   {
    "title": "IN_RBIN_Assistant Manager - BidP1/TEF4_Data Scientist",
@@ -57,6 +57,57 @@
      "2+ years of experience in a formal leadership capacity, managing and mentoring data scientists ."
     ]
    }
+  },
+  {
+   "title": "Applied Science II",
+   "company": "Microsoft",
+   "location": "Bengaluru, Hyderabad",
+   "posted": "2026-12-30",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556979394",
+   "jd": {
+    "skills": [
+     "Python",
+     "Azure",
+     "LLMs",
+     "Generative AI",
+     "C++"
+    ],
+    "needs": [
+     "BS/MS/PhD Degree in CS/EE or related fields with strong focus in speech recognition systems, machine learning, and AI technology innovations.",
+     "6+ years of experience in speech or machine learning in academic or industrial setting, or 6+ years' experience in software development skills and aptitude for software…"
+    ]
+   },
+   "exp": [
+    6,
+    null
+   ],
+   "exp_from": "jd"
+  },
+  {
+   "title": "Principal Applied Sciences Manager - CoreAI",
+   "company": "Microsoft",
+   "location": "Bengaluru, Hyderabad",
+   "posted": "2026-12-30",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557043397",
+   "jd": {
+    "skills": [
+     "Optimisation",
+     "LLMs",
+     "Statistics",
+     "Python",
+     "PyTorch",
+     "JAX"
+    ],
+    "needs": [
+     "Strong Python and practical experience with PyTorch, JAX or comparable frameworks.",
+     "Experience with agent post-training, reward modeling, preference learning or RL systems that improve held-out task success."
+    ]
+   },
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "jd"
   },
   {
    "title": "Data Scientist",
@@ -123,80 +174,6 @@
    "posted": "2026-12-28",
    "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/Mumbai/AI-Platform-Engineer--LLM_SR-49744",
    "exp_from": "none",
-   "jd": {}
-  },
-  {
-   "title": "Manager – AI Engineering FDE Lead",
-   "company": "Tredence",
-   "location": "Bengaluru",
-   "posted": "2026-12-24",
-   "url": "https://tredence.ripplehire.com/candidate/?token=rzuz0vttMaz0VxxVzDiY&source=CAREERSITE#detail/job/934032",
-   "exp": [
-    7,
-    null
-   ],
-   "exp_from": "title",
-   "jd": {}
-  },
-  {
-   "title": "Senior Data Scientist",
-   "company": "Tredence",
-   "location": "Bengaluru",
-   "posted": "2026-12-24",
-   "url": "https://tredence.ripplehire.com/candidate/?token=rzuz0vttMaz0VxxVzDiY&source=CAREERSITE#detail/job/893564",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "title",
-   "jd": {}
-  },
-  {
-   "title": "Senior GEN AI Engineer",
-   "company": "Tredence",
-   "location": "Bengaluru",
-   "posted": "2026-12-24",
-   "url": "https://tredence.ripplehire.com/candidate/?token=rzuz0vttMaz0VxxVzDiY&source=CAREERSITE#detail/job/893544",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "title",
-   "jd": {}
-  },
-  {
-   "title": "Staff Data Scientist",
-   "company": "PayPal",
-   "location": "Chennai",
-   "posted": "2026-12-24",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Staff-Data-Scientist_R0138621",
-   "jd": {},
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "title"
-  },
-  {
-   "title": "Data Scientist II, AWS - Quick",
-   "company": "Amazon",
-   "location": "Chennai",
-   "posted": "2026-12-24",
-   "url": "https://www.amazon.jobs/en/jobs/10636965/data-scientist-ii-aws-quick",
-   "exp_from": "none",
-   "jd": {}
-  },
-  {
-   "title": "Sr Data Scientist, AWS Quick",
-   "company": "Amazon",
-   "location": "Chennai",
-   "posted": "2026-12-24",
-   "url": "https://www.amazon.jobs/en/jobs/10637091/sr-data-scientist-aws-quick",
-   "exp": [
-    5,
-    null
-   ],
-   "exp_from": "title",
    "jd": {}
   }
  ]
