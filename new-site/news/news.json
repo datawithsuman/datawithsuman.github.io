@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:53+00:00",
+ "updated": "2027-01-01T19:51+00:00",
  "days": 7,
  "count": 34,
  "sources": 13,
@@ -21,6 +21,15 @@
    "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
    "url": "https://www.langchain.com/blog/engineering-leaders-roi",
    "sum": "Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend."
+  },
+  {
+   "src": "Hugging Face",
+   "ab": "HF",
+   "at": "2026-12-31T00:00+00:00",
+   "topic": "agents",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data Published December 31, 2026 Update on GitHub Upvote 15 +9 shaun smith evalstate…"
   },
   {
    "src": "AWS",
@@ -111,15 +120,6 @@
    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
    "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
    "sum": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos."
-  },
-  {
-   "src": "Hugging Face",
-   "ab": "HF",
-   "at": "2026-12-30T00:00+00:00",
-   "topic": "agents",
-   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-   "url": "https://huggingface.co/blog/agentic-resource-discovery",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data Published December 30, 2026 Update on GitHub Upvote 2 shaun smith evalstate Foll…"
   },
   {
    "src": "AWS",
