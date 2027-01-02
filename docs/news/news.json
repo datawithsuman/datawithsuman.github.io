@@ -1,9 +1,27 @@
 {
- "updated": "2027-01-01T19:51+00:00",
+ "updated": "2027-01-02T06:11+00:00",
  "days": 7,
  "count": 34,
  "sources": 13,
  "items": [
+  {
+   "src": "Simon Willison",
+   "ab": "SW",
+   "at": "2027-01-01T23:58+00:00",
+   "topic": "agents",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "sum": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now."
+  },
+  {
+   "src": "Vercel",
+   "ab": "V",
+   "at": "2027-01-01T00:00+00:00",
+   "topic": "tools",
+   "title": "River-1-Base now available on AI Gateway",
+   "url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+   "sum": "Call River AI's River-1-Base through Vercel AI Gateway with one API key: no provider account, spend tracking, and traces on every request."
+  },
   {
    "src": "AWS",
    "ab": "AWS",
@@ -29,7 +47,7 @@
    "topic": "agents",
    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
    "url": "https://huggingface.co/blog/agentic-resource-discovery",
-   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data Published December 31, 2026 Update on GitHub Upvote 15 +9 shaun smith evalstate…"
+   "sum": "Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data Published December 31, 2026 Update on GitHub Upvote 21 +15 shaun smith evalstate…"
   },
   {
    "src": "AWS",
@@ -292,24 +310,6 @@
    "title": "How current models misbehave",
    "url": "https://www.langchain.com/blog/how-current-models-misbehave",
    "sum": "We ran 13 models through four realistic agent scenarios and recorded when they used a teammate's credentials or money, and when their reports left it out."
-  },
-  {
-   "src": "vLLM",
-   "ab": "vL",
-   "at": "2026-12-25T10:21+00:00",
-   "topic": "infer",
-   "title": "vLLM v0.36.0 released",
-   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-   "sum": "v0.36.0 Highlights This release features 1,055 commits from 427 contributors (107 new)!"
-  },
-  {
-   "src": "Vercel",
-   "ab": "V",
-   "at": "2026-12-25T00:00+00:00",
-   "topic": "tools",
-   "title": "Kimi K3.2 Flash now available on AI Gateway",
-   "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
-   "sum": "Call Moonshot AI's Kimi K3.2 Flash through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and request traces."
   }
  ]
 }
