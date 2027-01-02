@@ -1,8 +1,8 @@
 {
  "updated": "2027-01-02",
- "updated_at": "2027-01-02T06:57:53+00:00",
+ "updated_at": "2027-01-02T14:04:32+00:00",
  "sources": 106,
- "failed_sources": 37,
+ "failed_sources": 40,
  "days": 7,
  "count": 9,
  "jobs": [
@@ -64,6 +64,11 @@
    "location": "Bengaluru, Hyderabad",
    "posted": "2026-12-30",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393556979394",
+   "exp": [
+    6,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Python",
@@ -76,12 +81,7 @@
      "BS/MS/PhD Degree in CS/EE or related fields with strong focus in speech recognition systems, machine learning, and AI technology innovations.",
      "6+ years of experience in speech or machine learning in academic or industrial setting, or 6+ years' experience in software development skills and aptitude for software…"
     ]
-   },
-   "exp": [
-    6,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Principal Applied Sciences Manager - CoreAI",
@@ -89,6 +89,11 @@
    "location": "Bengaluru, Hyderabad",
    "posted": "2026-12-30",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557043397",
+   "exp": [
+    8,
+    null
+   ],
+   "exp_from": "jd",
    "jd": {
     "skills": [
      "Optimisation",
@@ -102,12 +107,7 @@
      "Strong Python and practical experience with PyTorch, JAX or comparable frameworks.",
      "Experience with agent post-training, reward modeling, preference learning or RL systems that improve held-out task success."
     ]
-   },
-   "exp": [
-    8,
-    null
-   ],
-   "exp_from": "jd"
+   }
   },
   {
    "title": "Data Scientist",
